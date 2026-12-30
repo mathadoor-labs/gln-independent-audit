@@ -1,6 +1,6 @@
 {
   "pbom_spec_version": "1.2.0",
-  "generated_utc": "2026-12-30T12:37:43Z",
+  "generated_utc": "2026-12-30T13:49:56Z",
   "in_toto_predicate_type": "https://mathadoor-labs.github.io/schemas/pbom/v1.2",
   "artifact": {
     "name": "cone_gln_riemann",
