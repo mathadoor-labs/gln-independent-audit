@@ -1,10 +1,12 @@
 # Independent Audit of `constantterm/gln`: Statement-Faithfulness Stratification, Forensic Cross-Lineage Analysis, and Multi-Checker Certification of Its 649-File Riemann Hypothesis Cone
 
+[![PBOM Standard (Concept DOI)](https://img.shields.io/badge/PBOM%20Standard-10.5281%2Fzenodo.25561538-teal)](https://doi.org/10.5281/zenodo.25561538)
 [![PBOM v1.2.0 CI](https://img.shields.io/badge/PBOM-v1.2.0%20Draft%202020--12-blue)](schemas/pbom_schema_v1_2.json)
+[![Checkers: 7/7 PASS](https://img.shields.io/badge/Cone%20Checkers-7%2F7%20PASS%20(incl.%20con--ron%20%26%20nanoda)-brightgreen)](manifests/GLN_RIEMANN_MULTI_CHECKER_CERT.json)
 [![License: Apache-2.0 / CC-BY-4.0](https://img.shields.io/badge/License-Apache--2.0%20%2F%20CC--BY--4.0-green)](LICENSE)
 [![Zero Upstream Lean Redistribution](https://img.shields.io/badge/Upstream%20.lean%20Files-0%20Redistributed-brightgreen)](ATTRIBUTION.md)
 
-> **Strict Three-Layer Attribution & Zero-Redistribution Notice:** This repository distributes **zero** `.lean` source files from `constantterm/gln`, `AndrewVSutherland/alpoge-anon-claude`, or `lsernau/abc-lean`. All mathematical theorems (Layer 1) and upstream Lean 4 formal proofs (Layer 2) belong strictly to their respective authors under their original licenses. This repository contains solely original audit scripts, statement-faithfulness maps, PBOM v1.2.0 provenance manifests, multi-checker verification certificates, and exposition (Layer 3).
+> **Strict Three-Layer Attribution & Zero-Redistribution Notice:** This repository distributes **zero** `.lean` source files from `constantterm/gln`, `AndrewVSutherland/alpoge-anon-claude`, or `lsernau/abc-lean`. All mathematical theorems (Layer 1) and upstream Lean 4 formal proofs (Layer 2) belong strictly to their respective authors under their original licenses. This repository contains solely original audit scripts, statement-faithfulness maps, PBOM v1.2.0 provenance manifests, multi-checker verification certificates, and exposition (Layer 3). It complements concurrent verification records at [`math.mit.edu/~drew/gln/`](https://math.mit.edu/~drew/gln/) and community analyses on `constantterm/gln`.
 
 ---
 
@@ -25,15 +27,16 @@
 3. **Three-Way Cryptographic Cross-Lineage Comparison (`129,497 × 100,752 × 2,515` blobs):**
    - `constantterm/gln@9924a353b78b` shares **exact Lean `v4.34.1`**, **`9/9` bit-identical `lake-manifest.json` package commits** (including Mathlib `d13f23b7`), and **`4` substantive bit-identical `.lean` git blobs** (`SerreUniformityQuestion.lean`, `OpenImmersion.lean`, `AffineOpens.lean`, `Crossing.lean`) with `AndrewVSutherland/alpoge-anon-claude@d4095ece07ab` (`0/9` pins and `0` blobs with `lsernau/abc-lean`).
 
-4. **649-File Minimal RH Cone (`0.50%`, `-99.50%`) — Local Build, Closing `enable_nanoda: false`, & PBOM v1.2.0 Seal:**
+4. **649-File Minimal RH Cone (`0.50%`, `-99.50%`) — Workstation Build, 7/7 Multi-Checker Replay (incl. `con-ron` & `nanoda_bin`), & PBOM v1.2.0 Seal:**
    - Root: `GaussianModel.Foundations.RiemannHypothesisAndCodes` (`649` upstream files, `74,580` LOC, BFS depth `13`, longest path `32` edges — `26.36%` fewer LOC and `53.57%` shallower than `lsernau/abc-lean`'s `542`-file `Theorems.Riemann`).
+   - **Complementary Cone Splitting:** Whereas monolithic `99.7 GB` export checks hit `con-ron`'s `arena: expr constructor at capacity` ceiling at 69% of declarations (`math.mit.edu/~drew/gln/`), isolating this `1,410.66 MB` minimal cone allows all `7/7` independent checkers—including `con-ron --verified` (`96.22s`) and Rust `nanoda_bin` (`136.89s`, disabled by default via `comparator.json`'s `enable_nanoda: false`)—to complete on a single `64 GiB` workstation (`0 MiB` GPU VRAM).
    - **Local From-Scratch Build (`v4.34.1`, `0 MiB` GPU VRAM):** `lake exe cache get` (`2.34s`), `lake build` (`264.67s`, `7,588.35 MiB` RSS), `0 B` mutated on `constantterm/gln@9924a353b78b`.
    - **7/7 Independent Multi-Checker Certification (`118,226` exported declarations = `118,222` non-`quot` + `4` `quot`, NDJSON `1,410.66 MB`, SHA-256 `18e1d51d8d4206b6...`, total `1,937.36s`):**
      - `lean4 v4.34.1`: **PASS** (`3.04s`, exact `_root_.RiemannHypothesis` identity + all 5 pure-Mathlib targets `riemann`, `hecke`, `hecke_ideles`, `hecke_line`, `primeSums`; standard axioms `{propext, Classical.choice, Quot.sound}` only)
      - `leanchecker --fresh` (`v4.34.1` whole closure): **PASS** (`1,228.70s`, `8,964.64 MiB`)
      - `leanchecker --from-export` (`v4.36.0`): **PASS** (`189.97s`, `2,047.86 MiB`)
      - `leanchecker-paranoid --from-export` (`v4.36.0`): **PASS** (`237.77s`, `2,375.48 MiB`)
-     - **Rust `nanoda_bin` (`num_threads=1`, closing `comparator.json`'s `enable_nanoda: false`):** **PASS** (`136.89s`, `1,414.61 MiB`)
+     - **Rust `nanoda_bin` (`num_threads=1`, exercising the Rust kernel disabled by `enable_nanoda: false`):** **PASS** (`136.89s`, `1,414.61 MiB`)
      - `con-leche --verified`: **PASS** (`44.77s`, exact `118,222` non-`quot` parity)
      - `con-ron --verified`: **PASS** (`96.22s`, exact `118,222` non-`quot` parity)
    - **PBOM v1.2.0 Live Seal (`manifests/pbom_cone_gln_riemann_v1_2.json`):** `650` hashed files (`649` upstream + `AuditCheck.lean`), `74,591` LOC, `tree_sha256 = 0e7907628efdf9c8...`, **0** JSON Schema Draft 2020-12 errors, **0/12** static anti-cheat hits, `CLEAN` vacuity, structured three-layer `upstream_mathematical_lineage`.
