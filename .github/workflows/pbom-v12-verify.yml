@@ -1,0 +1,70 @@
+name: PBOM v1.2.0 & GL(n) Audit Integrity CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify-pbom-v12-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install jsonschema for Draft 2020-12 validation
+        run: python3 -m pip install --quiet jsonschema
+
+      - name: Verify SHA256SUMS.txt
+        run: sha256sum -c SHA256SUMS.txt
+
+      - name: Verify zero upstream .lean redistribution and zero host-path leaks
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+          root = pathlib.Path(".")
+          lean_files = [str(p) for p in root.rglob("*.lean")]
+          assert not lean_files, f"Unexpected .lean files redistributed: {lean_files}"
+          host_re = re.compile(r"(?:/home/|/Users/)[A-Za-z0-9._-]+/")
+          bad = []
+          for p in root.rglob("*"):
+              if not p.is_file() or ".git" in p.parts or p.suffix in (".pdf", ".gz", ".png"):
+                  continue
+              txt = p.read_text(encoding="utf-8", errors="ignore")
+              m = host_re.search(txt)
+              if m:
+                  bad.append((str(p), m.group(0)))
+          assert not bad, f"Host-path leaks found: {bad}"
+          print("ZERO_LEAN_REDIST_AND_ZERO_HOST_LEAKS_OK")
+          PY
+
+      - name: Validate PBOM v1.2.0 manifest against Draft 2020-12 schema and cert invariants
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, jsonschema
+          schema = json.loads(pathlib.Path("schemas/pbom_schema_v1_2.json").read_text())
+          pbom = json.loads(pathlib.Path("manifests/pbom_cone_gln_riemann_v1_2.json").read_text())
+          errs = [e.message for e in jsonschema.Draft202012Validator(schema).iter_errors(pbom)]
+          assert not errs, f"PBOM v1.2.0 schema errors: {errs}"
+          assert pbom["pbom_spec_version"] == "1.2.0"
+          ac = pbom["verification"]["static_anticheat"]
+          assert ac["clean"] is True
+          for k, v in ac.items():
+              if k != "clean":
+                  assert type(v) is int and v == 0, f"Anti-cheat non-zero: {k}={v}"
+          assert pbom["verification"]["semantic_non_vacuity"]["statement_audit_status"] == "CLEAN"
+          assert pbom["upstream_mathematical_lineage"]["attribution_model"] == "three-layer-academic"
+          assert pbom["upstream_mathematical_lineage"]["layer3_extraction_and_verification_scope"]["upstream_bytes_mutated"] == 0
+          cert = json.loads(pathlib.Path("manifests/GLN_RIEMANN_MULTI_CHECKER_CERT.json").read_text())
+          assert cert["multi_checker"]["all_passed"] is True
+          assert cert["multi_checker"]["nanoda_gap_closed"] is True
+          assert cert["multi_checker"]["standard_axioms_only"] is True
+          assert cert["cone"]["exact_mathlib_root_RiemannHypothesis_identity"] is True
+          print("PBOM_V12_AND_MULTI_CHECKER_CERT_CI_PASS")
+          PY

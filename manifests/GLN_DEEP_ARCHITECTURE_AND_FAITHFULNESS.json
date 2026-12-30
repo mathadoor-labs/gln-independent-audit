@@ -1,0 +1,987 @@
+{
+  "report_id": "GLN_DEEP_ARCHITECTURE_AND_FAITHFULNESS",
+  "generated_utc": "2026-12-30T10:42:34Z",
+  "elapsed_seconds": 0.93,
+  "riemann_cone_subpillars": {
+    "PlanarCrossing": {
+      "files": 78,
+      "nonempty_loc": 10711,
+      "noncomment_loc": 10711
+    },
+    "Categories": {
+      "files": 53,
+      "nonempty_loc": 5209,
+      "noncomment_loc": 5209
+    },
+    "Graphs": {
+      "files": 47,
+      "nonempty_loc": 4977,
+      "noncomment_loc": 4977
+    },
+    "Cube": {
+      "files": 39,
+      "nonempty_loc": 5142,
+      "noncomment_loc": 5142
+    },
+    "Theta": {
+      "files": 38,
+      "nonempty_loc": 3697,
+      "noncomment_loc": 3697
+    },
+    "Hecke": {
+      "files": 36,
+      "nonempty_loc": 4329,
+      "noncomment_loc": 4329
+    },
+    "CostComplexityMeasures": {
+      "files": 34,
+      "nonempty_loc": 4837,
+      "noncomment_loc": 4837
+    },
+    "Places": {
+      "files": 31,
+      "nonempty_loc": 4231,
+      "noncomment_loc": 4231
+    },
+    "ChargedBits": {
+      "files": 24,
+      "nonempty_loc": 2725,
+      "noncomment_loc": 2725
+    },
+    "Sheaves": {
+      "files": 24,
+      "nonempty_loc": 2532,
+      "noncomment_loc": 2532
+    },
+    "Limit": {
+      "files": 23,
+      "nonempty_loc": 2303,
+      "noncomment_loc": 2303
+    },
+    "RiemannRoch": {
+      "files": 23,
+      "nonempty_loc": 2683,
+      "noncomment_loc": 2683
+    },
+    "CategoriesAndStructures": {
+      "files": 21,
+      "nonempty_loc": 2745,
+      "noncomment_loc": 2745
+    },
+    "CodesAndCurves": {
+      "files": 18,
+      "nonempty_loc": 1403,
+      "noncomment_loc": 1403
+    },
+    "MovingDivisors": {
+      "files": 17,
+      "nonempty_loc": 1900,
+      "noncomment_loc": 1900
+    },
+    "Orbits": {
+      "files": 15,
+      "nonempty_loc": 1515,
+      "noncomment_loc": 1515
+    },
+    "Flag": {
+      "files": 14,
+      "nonempty_loc": 1734,
+      "noncomment_loc": 1734
+    },
+    "Classes": {
+      "files": 13,
+      "nonempty_loc": 1375,
+      "noncomment_loc": 1375
+    },
+    "Fibres": {
+      "files": 13,
+      "nonempty_loc": 1487,
+      "noncomment_loc": 1487
+    },
+    "Ideles": {
+      "files": 13,
+      "nonempty_loc": 1677,
+      "noncomment_loc": 1677
+    },
+    "ArtinReciprocity": {
+      "files": 12,
+      "nonempty_loc": 1237,
+      "noncomment_loc": 1237
+    },
+    "Slopes": {
+      "files": 12,
+      "nonempty_loc": 1857,
+      "noncomment_loc": 1857
+    },
+    "Ultralimits": {
+      "files": 11,
+      "nonempty_loc": 1094,
+      "noncomment_loc": 1094
+    },
+    "Statement": {
+      "files": 9,
+      "nonempty_loc": 368,
+      "noncomment_loc": 368
+    },
+    "Sites": {
+      "files": 8,
+      "nonempty_loc": 1084,
+      "noncomment_loc": 1084
+    },
+    "Assembly": {
+      "files": 5,
+      "nonempty_loc": 281,
+      "noncomment_loc": 281
+    },
+    "Curve": {
+      "files": 5,
+      "nonempty_loc": 372,
+      "noncomment_loc": 372
+    },
+    "Defs": {
+      "files": 4,
+      "nonempty_loc": 150,
+      "noncomment_loc": 150
+    },
+    "Flow": {
+      "files": 4,
+      "nonempty_loc": 418,
+      "noncomment_loc": 418
+    },
+    "LinearAlgebra": {
+      "files": 4,
+      "nonempty_loc": 482,
+      "noncomment_loc": 482
+    },
+    "(Foundations root)": {
+      "files": 1,
+      "nonempty_loc": 25,
+      "noncomment_loc": 25
+    }
+  },
+  "riemann_cone_subpillar_count": 31,
+  "cone_spectrum": {
+    "GaussianModel.Foundations.Assembly.RiemannHypothesis": {
+      "roots": [
+        "GaussianModel.Foundations.Assembly.RiemannHypothesis"
+      ],
+      "file_count": 586,
+      "pct_of_repo": 0.4525,
+      "reduction_pct": 99.5475,
+      "nonempty_loc": 68935,
+      "noncomment_loc": 68935,
+      "bfs_max_depth": 13,
+      "top_dirs": {
+        "GaussianModel": 586
+      }
+    },
+    "GaussianModel.Foundations.RiemannHypothesisAndCodes": {
+      "roots": [
+        "GaussianModel.Foundations.RiemannHypothesisAndCodes"
+      ],
+      "file_count": 649,
+      "pct_of_repo": 0.5012,
+      "reduction_pct": 99.4988,
+      "nonempty_loc": 74580,
+      "noncomment_loc": 74580,
+      "bfs_max_depth": 13,
+      "top_dirs": {
+        "GaussianModel": 649
+      }
+    },
+    "Results.Beyond": {
+      "roots": [
+        "Results.Beyond"
+      ],
+      "file_count": 2753,
+      "pct_of_repo": 2.1259,
+      "reduction_pct": 97.8741,
+      "nonempty_loc": 301519,
+      "noncomment_loc": 301519,
+      "bfs_max_depth": 24,
+      "top_dirs": {
+        "GaussianModel": 2738,
+        "Results": 15
+      }
+    },
+    "PCurvature_from_Results_Main": {
+      "roots": [
+        "PCurvature.GrothendieckKatz.Final",
+        "PCurvature.GrothendieckKatz.Independence.Varieties",
+        "PCurvature.Main"
+      ],
+      "file_count": 4141,
+      "pct_of_repo": 3.1978,
+      "reduction_pct": 96.8022,
+      "nonempty_loc": 425980,
+      "noncomment_loc": 425980,
+      "bfs_max_depth": 34,
+      "top_dirs": {
+        "GaussianModel": 3482,
+        "PCurvature": 659
+      }
+    },
+    "Results.Definitions": {
+      "roots": [
+        "Results.Definitions"
+      ],
+      "file_count": 69382,
+      "pct_of_repo": 53.5781,
+      "reduction_pct": 46.4219,
+      "nonempty_loc": 10372926,
+      "noncomment_loc": 10372925,
+      "bfs_max_depth": 51,
+      "top_dirs": {
+        "ArtinConjecture": 24666,
+        "GaussianModel": 22834,
+        "AutomorphicForms": 6488,
+        "Functoriality": 6318,
+        "Reciprocity": 4928,
+        "AlgebraicGeometry": 2182,
+        "ForMathlib": 764,
+        "Motives": 672,
+        "Results": 261,
+        "PadicHodgeTheory": 160
+      }
+    },
+    "Results.Main": {
+      "roots": [
+        "Results.Main"
+      ],
+      "file_count": 128001,
+      "pct_of_repo": 98.8448,
+      "reduction_pct": 1.1552,
+      "nonempty_loc": 16177519,
+      "noncomment_loc": 16177518,
+      "bfs_max_depth": 46,
+      "top_dirs": {
+        "AnabelianGeometry": 42847,
+        "GaussianModel": 25439,
+        "ArtinConjecture": 24666,
+        "AutomorphicForms": 7839,
+        "Functoriality": 6318,
+        "AbcConjecture": 5183,
+        "Reciprocity": 5016,
+        "AlgebraicGeometry": 2747,
+        "AbelianVarieties": 2470,
+        "Results": 1717
+      }
+    },
+    "Results.All": {
+      "roots": [
+        "Results.All"
+      ],
+      "file_count": 129496,
+      "pct_of_repo": 99.9992,
+      "reduction_pct": 0.0008,
+      "nonempty_loc": 16343441,
+      "noncomment_loc": 16343440,
+      "bfs_max_depth": 47,
+      "top_dirs": {
+        "AnabelianGeometry": 42847,
+        "GaussianModel": 26908,
+        "ArtinConjecture": 24666,
+        "AutomorphicForms": 7839,
+        "Functoriality": 6318,
+        "AbcConjecture": 5183,
+        "Reciprocity": 5016,
+        "AlgebraicGeometry": 2747,
+        "AbelianVarieties": 2470,
+        "Results": 1742
+      }
+    }
+  },
+  "cross_directory_bridges": {
+    "external_importers_of_AbcConjecture_count": 154,
+    "external_importers_of_AbcConjecture_sample": [
+      [
+        "AbelianVarieties.EffectiveTheta.Theta.GaussMapStatement",
+        "AbcConjecture.NumberFields.Vojta.GaussMap.Main"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HadamardCones.ClosedConvexSets",
+        "AbcConjecture.Foundations.HadamardValuedLattices.ProjectionLemmas"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HadamardCones.ReadingsOfBoxSums",
+        "AbcConjecture.Foundations.JetTheory.Projections"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HeightLimitLattices.ComplexReduction.Defs",
+        "AbcConjecture.Foundations.Places.Torsion"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HeightLimitLattices.ComplexReduction.Defs",
+        "AbcConjecture.Foundations.Places.Degree"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HeightLimitLattices.ComplexReduction.Defs",
+        "AbcConjecture.Foundations.HadamardValuedLattices.FiltrationUltralimit"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HeightLimitLattices.ComplexReduction.DegreeExists",
+        "AbcConjecture.Foundations.DiagonalArgument"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HeightLimitLattices.ComplexReduction.DegreeExists",
+        "AbcConjecture.Foundations.Tiling"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HeightLimitLattices.ComplexReduction.DegreeExists",
+        "AbcConjecture.Foundations.Places.ArithmeticDataOfModel"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HeightLimitLattices.ComplexReduction.DegreeExists",
+        "AbcConjecture.Foundations.Places.DegreeExistence.InvariantDegree"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HeightLimitLattices.Cones.Barycentres",
+        "AbcConjecture.Foundations.Preliminaries.Filtrations.LayerCake"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HeightLimitLattices.Cones.Basic",
+        "AbcConjecture.Foundations.HadamardValuedLattices.ConeLemmas"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HeightLimitLattices.Cones.ProductsAndReading",
+        "AbcConjecture.Foundations.HadamardValuedLattices.GradedLimit.ConeRigidity"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HeightLimitLattices.Cones.TightFamilies",
+        "AbcConjecture.Foundations.HadamardValuedLattices.FiltrationUltralimit.UniformTails"
+      ],
+      [
+        "AbelianVarieties.PadicPeriodBound.HeightLimitLattices.Heights.RationalMatrixIndex",
+        "AbcConjecture.Foundations.Places.Volume"
+      ]
+    ],
+    "external_importers_of_ZilberPink_count": 97,
+    "external_importers_of_ZilberPink_sample": [
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.BaseLevelBound",
+        "ZilberPink.SiegelEffective.UniformBounds.Main"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.BlockSumLieAlgebras",
+        "ZilberPink.SiegelEffective.UniformBounds.BlockDiagonal"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.BlockSumThetaConstants",
+        "ZilberPink.SiegelEffective.Statement"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.BoundedOptimalSubvarieties",
+        "ZilberPink.SiegelEffective.UniformBounds.Main"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.CongruenceGroup",
+        "ZilberPink.SiegelEffective.OptimalSubvarieties.SpecialDimensionCount"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.ConjugatesBoundDegree",
+        "ZilberPink.SiegelEffective.OptimalSubvarieties.FieldDegrees"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.CountLevelChange",
+        "ZilberPink.SiegelEffective.AtypicalForm.OptimalEquations"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.DensityFromUniform",
+        "ZilberPink.SiegelEffective.OptimalSubvarieties.FieldsOfDefinition"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.Dimension",
+        "ZilberPink.SiegelEffective.UniformBounds.BlockDiagonal"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.DomainDimension",
+        "ZilberPink.SiegelEffective.UniformBounds.FibrePowerStatements"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.Fibres",
+        "ZilberPink.SiegelEffective.UniformBounds.BlockDiagonal"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.GeneralPoint",
+        "ZilberPink.SiegelEffective.UniformBounds.SingleFactorSupport"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.Isg",
+        "ZilberPink.Siegel.WeaklySpecial.SymplecticAction"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.IsogeniesHeckeOrbits",
+        "ZilberPink.SiegelEffective.UniformBounds.BlockDiagonal"
+      ],
+      [
+        "AbelianVarieties.UniformBounds.AndrePinkZannier.Lemmas",
+        "ZilberPink.SiegelEffective.UniformBounds.BlockDiagonal"
+      ]
+    ]
+  },
+  "custom_def_distribution": {
+    "total_results_theorems": 29,
+    "direct_non_alias_count": 22,
+    "type_of_alias_count": 7,
+    "min_transitive_custom_defs_non_alias": 9,
+    "max_transitive_custom_defs_non_alias": 584,
+    "median_transitive_custom_defs_non_alias": 215,
+    "lowest_5_audit_surface_non_alias": [
+      {
+        "name": "Results.genericTempered",
+        "transitive_custom_defs": 9
+      },
+      {
+        "name": "Results.p_curvature_theorem",
+        "transitive_custom_defs": 28
+      },
+      {
+        "name": "Results.periodRings",
+        "transitive_custom_defs": 85
+      },
+      {
+        "name": "Results.arithmetic_representations_de_rham",
+        "transitive_custom_defs": 86
+      },
+      {
+        "name": "Results.points_are_zeros_definition",
+        "transitive_custom_defs": 90
+      }
+    ],
+    "highest_5_audit_surface_non_alias": [
+      {
+        "name": "Results.words",
+        "transitive_custom_defs": 584
+      },
+      {
+        "name": "Results.hasse_weil_smooth_proper",
+        "transitive_custom_defs": 536
+      },
+      {
+        "name": "Results.functoriality_all_representations",
+        "transitive_custom_defs": 463
+      },
+      {
+        "name": "Results.automorphic_to_galois",
+        "transitive_custom_defs": 420
+      },
+      {
+        "name": "Results.riemann_hypothesis_automorphic_and_sato_tate",
+        "transitive_custom_defs": 373
+      }
+    ]
+  },
+  "key_riemann_cone_anchors": [
+    {
+      "file": "GaussianModel/Foundations/RiemannHypothesisAndCodes.lean",
+      "lines": 42,
+      "decl_count": 15,
+      "headline_decls": [
+        {
+          "name": "riemann",
+          "line": 9,
+          "sig_head": "theorem riemann : _root_.RiemannHypothesis := (Join.weilBound ℚ).zeta"
+        },
+        {
+          "name": "hecke",
+          "line": 11,
+          "sig_head": "theorem hecke : Statement.RiemannHypothesis := WeilBound.riemannHypothesis Join.weilBound"
+        },
+        {
+          "name": "hecke_ideles",
+          "line": 13,
+          "sig_head": "theorem hecke_ideles : Statement.IdelicRiemannHypothesis ∧ Statement.SameCharacters := ⟨WeilBound.idelic Join.weilBound, sameCharacters⟩"
+        },
+        {
+          "name": "hecke_line",
+          "line": 15,
+          "sig_head": "theorem hecke_line (K : Type) [Field K] [NumberField K] : Statement.CriticalLine K := hecke.criticalLine"
+        },
+        {
+          "name": "primeSums",
+          "line": 17,
+          "sig_head": "theorem primeSums : Statement.PrimeSums := WeilBound.primeSums Join.weilBound"
+        },
+        {
+          "name": "chargedBitModelWithMatricesExists_holds",
+          "line": 19,
+          "sig_head": "theorem chargedBitModelWithMatricesExists_holds : Statement.BitModelWithMatricesExists := TestsBoundedBy.chargedBitModelWithMatricesExists_o"
+        },
+        {
+          "name": "limits",
+          "line": 21,
+          "sig_head": "theorem limits : HasLimits := inferInstance"
+        },
+        {
+          "name": "first_theorem_on_codes",
+          "line": 23,
+          "sig_head": "theorem first_theorem_on_codes : Statement.RiemannRochForLimitCode := Join.theoremA"
+        },
+        {
+          "name": "second_theorem_on_codes",
+          "line": 25,
+          "sig_head": "theorem second_theorem_on_codes : Statement.TheoremB := Join.theoremB"
+        },
+        {
+          "name": "limits_categories",
+          "line": 27,
+          "sig_head": "theorem limits_categories : Cat.LimitsExist ∧ Cat.LimitsAreCodes := ⟨Cat.limitsExist, Cat.limitsAreCodes Cat.completionsExist⟩"
+        },
+        {
+          "name": "theoremA_categories",
+          "line": 29,
+          "sig_head": "theorem theoremA_categories : Cat.CodeHasRescaledLimitWithSections := Cat.theoremA"
+        },
+        {
+          "name": "theoremB_categories",
+          "line": 31,
+          "sig_head": "theorem theoremB_categories : Cat.TheoremB := Cat.theoremB"
+        }
+      ]
+    },
+    {
+      "file": "GaussianModel/Foundations/Assembly/RiemannHypothesis.lean",
+      "lines": 20,
+      "decl_count": 1,
+      "headline_decls": [
+        {
+          "name": "Join",
+          "line": 18,
+          "sig_head": "theorem Join.weilBound (K : Type) [Field K] [NumberField K] : WeilBound K := Theta.weilBound K"
+        }
+      ]
+    },
+    {
+      "file": "GaussianModel/Foundations/Assembly/CriticalLine.lean",
+      "lines": 53,
+      "decl_count": 3,
+      "headline_decls": [
+        {
+          "name": "completed_eq",
+          "line": 11,
+          "sig_head": "theorem completed_eq (ψ : Hecke K) (s : ℂ) : ψ.completed s = ψ.factor s * ψ.series s := by"
+        },
+        {
+          "name": "IsXi",
+          "line": 19,
+          "sig_head": "theorem IsXi.re_eq {ψ : Hecke K} {m τ ξ} (h : ψ.IsXi m τ ξ) (rh : ψ.RiemannHypothesisForCharacter) {s} (z : ξ s = 0) : s.re = 1 / 2 := by"
+        },
+        {
+          "name": "RiemannHypothesis",
+          "line": 30,
+          "sig_head": "theorem RiemannHypothesis.criticalLine (rh : RiemannHypothesis) : CriticalLine K where"
+        }
+      ]
+    },
+    {
+      "file": "GaussianModel/Foundations/Assembly/GatesAndCharges.lean",
+      "lines": 91,
+      "decl_count": 6,
+      "headline_decls": [
+        {
+          "name": "isGate_inv",
+          "line": 9,
+          "sig_head": "theorem isGate_inv (h : IsGate ↑I γ) : IsGate ↑I γ⁻¹ := ⟨fun x b m => by simpa using (h.writes (γ⁻¹ x) b m).symm, fun x y e b m => by"
+        },
+        {
+          "name": "perm_swap_le",
+          "line": 19,
+          "sig_head": "theorem perm_swap_le {ι : Type} [Finite ι] (O : Operators K Γ) {X Y : L.Sub ι} {a b} (h : ∀ x ∈ X, (fun i => ρ.op (Γ.swap a b) (x i)) ∈ Y) :"
+        },
+        {
+          "name": "perm_fixed",
+          "line": 24,
+          "sig_head": "theorem perm_fixed (g : Perm Site) (ξ : Site →₀ ℝ) (t) : perm g (ρ.fixed (O.e ξ t)) = ρ.fixed (O.e (ξ.equivMapDomain g) t) := by"
+        },
+        {
+          "name": "perm_graph",
+          "line": 34,
+          "sig_head": "theorem perm_graph (g : Perm Site) (h : IsGate ↑I γ) (copy : ∀ x, δ x ∘ g = γ (x ∘ g)) : perm g (ρ.graph (O.gate γ)) = ρ.graph (O.gate δ) :="
+        },
+        {
+          "name": "exists_bits",
+          "line": 53,
+          "sig_head": "theorem exists_bits (S : Steps L) (hS : S.Y = fun ξ t => ρ.fixed (O.e ξ t)) : Nonempty (BitPermutationGraphs L) := by"
+        },
+        {
+          "name": "chargedBitModelWithMatricesExists_of_initial",
+          "line": 84,
+          "sig_head": "theorem chargedBitModelWithMatricesExists_of_initial [h : FirstChargedBitModelsExist] : BitModelWithMatricesExists := fun K _ _ => by"
+        }
+      ]
+    },
+    {
+      "file": "GaussianModel/Foundations/Graphs/Boxes/Castelnuovo.lean",
+      "lines": 66,
+      "decl_count": 1,
+      "headline_decls": [
+        {
+          "name": "Rules",
+          "line": 9,
+          "sig_head": "theorem Rules.castelnuovo (R : Rules Λ) (F : IsEven (ell Λ)) (hC : 0 < C) (T : ∀ b > 0, ell Λ 1 1 b ≤ C * b * ω (C * b))"
+        }
+      ]
+    },
+    {
+      "file": "GaussianModel/Foundations/Hecke/WeilInequality.lean",
+      "lines": 166,
+      "decl_count": 15,
+      "headline_decls": [
+        {
+          "name": "primeSum",
+          "line": 9,
+          "sig_head": "def primeSum (z : Class K) : ℝ := ∑' v : DegOne K, Real.log (pnorm v.1) * f (primeClass v.1 * z⁻¹)"
+        },
+        {
+          "name": "slack",
+          "line": 11,
+          "sig_head": "def slack (z : Class K) : ℝ := Real.exp (pos z) * (∫ u, Real.exp (pos u) * f u) + C * Real.exp (pos z / 2) - primeSum f z"
+        },
+        {
+          "name": "characterMellinTransform",
+          "line": 13,
+          "sig_head": "def characterMellinTransform (s : ℂ) : ℂ := ∫ u, exp (s * pos u) * (χ u : ℂ)⁻¹ * f u"
+        },
+        {
+          "name": "Bounds",
+          "line": 15,
+          "sig_head": "structure Bounds : Prop where"
+        },
+        {
+          "name": "hasSum_primeSum",
+          "line": 25,
+          "sig_head": "theorem hasSum_primeSum (k : HasCompactSupport f) (z) :"
+        },
+        {
+          "name": "_root_",
+          "line": 29,
+          "sig_head": "theorem _root_.GaussianFoundations.WeilBound.exists_bounds (W : WeilBound K) {P : ℂ × ℝ → Prop} (near : ∀ᶠ x in 𝓝 (1, 0), P x) :"
+        },
+        {
+          "name": "mellin_trivialChar",
+          "line": 53,
+          "sig_head": "theorem mellin_trivialChar (σ : ℝ) : characterMellinTransform f 1 σ = (∫ u, Real.exp (σ * pos u) * f u : ℝ) := by simp [characterMellinTrans"
+        },
+        {
+          "name": "integrable",
+          "line": 61,
+          "sig_head": "theorem integrable {w : Class K → ℂ} (c : Continuous w) : Integrable fun u => w u * f u :="
+        },
+        {
+          "name": "analyticAt_mellin_char",
+          "line": 64,
+          "sig_head": "theorem analyticAt_mellin_char (s) : AnalyticAt ℂ (characterMellinTransform f χ) s := by"
+        },
+        {
+          "name": "re_mellin_pos",
+          "line": 69,
+          "sig_head": "theorem re_mellin_pos (p : ∀ u, f u ≠ 0 → 0 < (exp (s * pos u) * (χ u : ℂ)⁻¹).re) : 0 < (characterMellinTransform f χ s).re :="
+        },
+        {
+          "name": "laplace_primeSum",
+          "line": 72,
+          "sig_head": "theorem laplace_primeSum (l : 1 < s.re) : Integrable (fun z => exp (-s * pos z) * (χ z * primeSum f z)) (half K) ∧"
+        },
+        {
+          "name": "residues",
+          "line": 96,
+          "sig_head": "theorem residues : Converges (half K) pos (fun z => χ z * HeckeCharacters₂.slack f C z) 1 ∧"
+        }
+      ]
+    },
+    {
+      "file": "GaussianModel/Foundations/Hecke/Zeta.lean",
+      "lines": 86,
+      "decl_count": 4,
+      "headline_decls": [
+        {
+          "name": "idelic",
+          "line": 10,
+          "sig_head": "theorem idelic (rh : Statement.RiemannHypothesis) : IdelicRiemannHypothesis := fun K _ _ χ ϖ hϖ => by"
+        },
+        {
+          "name": "series_rat",
+          "line": 20,
+          "sig_head": "theorem series_rat {s : ℂ} (h : 1 < s.re) : (1 : Hecke ℚ).series s = riemannZeta s := by"
+        },
+        {
+          "name": "zeta",
+          "line": 33,
+          "sig_head": "theorem zeta (rh : (1 : Hecke ℚ).RiemannHypothesisForCharacter) : _root_.RiemannHypothesis := by"
+        },
+        {
+          "name": "residue_rat",
+          "line": 53,
+          "sig_head": "theorem residue_rat (σ : ℝ) (mem : σ ∈ Ioo (1 / 2) 1) : (1 : Hecke ℚ).residue σ = 0 := by"
+        }
+      ]
+    },
+    {
+      "file": "GaussianModel/Foundations/Hecke/Landau.lean",
+      "lines": 122,
+      "decl_count": 12,
+      "headline_decls": [
+        {
+          "name": "laplace",
+          "line": 9,
+          "sig_head": "def laplace (s : ℂ) : ℂ := ∫ z, exp (-s * X z) * F z ∂μ"
+        },
+        {
+          "name": "Converges",
+          "line": 11,
+          "sig_head": "def Converges : Prop := ∀ s : ℂ, β < s.re → Integrable (fun z => exp (-s * X z) * F z) μ"
+        },
+        {
+          "name": "integrable_of_hasSum",
+          "line": 15,
+          "sig_head": "theorem integrable_of_hasSum {ι E : Type*} [Countable ι] [NormedAddCommGroup E] {f : ι → Ω → E} {g : Ω → E}"
+        },
+        {
+          "name": "re_integral_pos",
+          "line": 22,
+          "sig_head": "theorem re_integral_pos [TopologicalSpace Ω] [OpensMeasurableSpace Ω] [IsFiniteMeasureOnCompacts μ] [μ.IsOpenPosMeasure]"
+        },
+        {
+          "name": "Converges",
+          "line": 33,
+          "sig_head": "theorem Converges.mul (h : Converges μ X F β) {w : Ω → ℂ} {C} (m : Measurable w) (le : ∀ z, ‖w z‖ ≤ C) :"
+        },
+        {
+          "name": "laplace_ofReal",
+          "line": 37,
+          "sig_head": "theorem laplace_ofReal (R : Ω → ℝ) (σ : ℝ) : laplace μ X (R ·) σ = (∫ z, Real.exp (-σ * X z) * R z ∂μ : ℝ) := by"
+        },
+        {
+          "name": "Converges",
+          "line": 43,
+          "sig_head": "theorem Converges.deriv (h : Converges μ X F β) : Converges μ X (fun z => -X z * F z) β := fun s l => by"
+        },
+        {
+          "name": "Converges",
+          "line": 54,
+          "sig_head": "theorem Converges.hasDerivAt (h : Converges μ X F β) (l : β < s.re) :"
+        },
+        {
+          "name": "Converges",
+          "line": 69,
+          "sig_head": "theorem Converges.analyticAt (h : Converges μ X F β) (s : ℂ) (l : β < s.re) : AnalyticAt ℂ (laplace μ X F) s :="
+        },
+        {
+          "name": "Converges",
+          "line": 72,
+          "sig_head": "theorem Converges.iterate (h : Converges μ X F β) (n : ℕ) : Converges μ X (fun z => (-X z) ^ n * F z) β ∧"
+        },
+        {
+          "name": "landau",
+          "line": 83,
+          "sig_head": "theorem landau (h : Converges μ X (R ·) β) {A : ℂ → ℂ} (a : AnalyticAt ℂ A β)"
+        },
+        {
+          "name": "Residues",
+          "line": 109,
+          "sig_head": "theorem Residues.converges {r : ℂ → ℂ} (h : Residues (laplace μ X (R ·)) r) (c : Converges μ X (R ·) 1) (half : 1 / 2 ≤ β)"
+        }
+      ]
+    },
+    {
+      "file": "GaussianModel/Foundations/Hecke/WienerIkehara.lean",
+      "lines": 126,
+      "decl_count": 9,
+      "headline_decls": [
+        {
+          "name": "laplace_fourier",
+          "line": 10,
+          "sig_head": "theorem laplace_fourier [SFinite μ] (m : Measurable X) (ψ : 𝓢(ℝ, ℂ)) (y : ℝ) {σ : ℝ} (i : Integrable (fun z => exp (-σ * X z) * F z) μ) :"
+        },
+        {
+          "name": "Tame",
+          "line": 25,
+          "sig_head": "structure Tame : Prop where"
+        },
+        {
+          "name": "lintegral_le",
+          "line": 35,
+          "sig_head": "theorem lintegral_le : ∃ C ≠ ⊤, ∀ y, ∫⁻ z, .ofReal (1 + (X z - y) ^ 2)⁻¹ ∂μ ≤ C := by"
+        },
+        {
+          "name": "bound",
+          "line": 51,
+          "sig_head": "theorem bound : ∃ C ≥ 0, ∀ {f : Ω → ℂ} {M} (y), Measurable f → 0 ≤ M → (∀ z, ‖f z‖ ≤ M * (1 + (X z - y) ^ 2)⁻¹) →"
+        },
+        {
+          "name": "converges",
+          "line": 65,
+          "sig_head": "theorem converges : Converges μ X F 0 := fun s l => by"
+        },
+        {
+          "name": "integrable",
+          "line": 73,
+          "sig_head": "theorem integrable (φ : 𝓢(ℝ, ℂ)) (y) : Integrable (fun z => F z * φ (X z - y)) μ := by"
+        },
+        {
+          "name": "continuousOn",
+          "line": 82,
+          "sig_head": "theorem continuousOn (φ : 𝓢(ℝ, ℂ)) (y : ℝ) : ContinuousOn (fun σ : ℝ => laplace μ X (fun z => F z * φ (X z - y)) σ) (Ici 0) :="
+        },
+        {
+          "name": "wiener_ikehara_of_bounded_spectrum",
+          "line": 88,
+          "sig_head": "theorem wiener_ikehara_of_bounded_spectrum (k : Tame ν X) {G : ℂ → ℂ} (c : ContinuousOn G {s | 0 ≤ s.re}) (e : ∀ s, 0 < s.re → G s = laplace"
+        },
+        {
+          "name": "exists_kernel",
+          "line": 108,
+          "sig_head": "theorem exists_kernel {R : ℝ} (pos : 0 < R) : ∃ ψ : 𝓢(ℝ, ℂ), HasCompactSupport ψ ∧"
+        }
+      ]
+    },
+    {
+      "file": "GaussianModel/Foundations/PlanarCrossing/Main.lean",
+      "lines": 22,
+      "decl_count": 1,
+      "headline_decls": [
+        {
+          "name": "claim",
+          "line": 17,
+          "sig_head": "theorem claim : Claim :="
+        }
+      ]
+    },
+    {
+      "file": "GaussianModel/Foundations/CostComplexityMeasures/Main.lean",
+      "lines": 29,
+      "decl_count": 1,
+      "headline_decls": [
+        {
+          "name": "nonempty_complexityMeasureFamily",
+          "line": 26,
+          "sig_head": "theorem nonempty_complexityMeasureFamily (h : Seed.Claim) : Nonempty (ComplexityMeasureFamily K) :="
+        }
+      ]
+    },
+    {
+      "file": "GaussianModel/Foundations/RiemannRoch/Main.lean",
+      "lines": 107,
+      "decl_count": 6,
+      "headline_decls": [
+        {
+          "name": "hull_le_map",
+          "line": 13,
+          "sig_head": "theorem hull_le_map {a : ℝ} (p : 0 ≤ a) (R : L.Sub Unit) : hull a R ≤ hull a (φ R) := RiemannRochFamily.le_hull fun K h => by"
+        },
+        {
+          "name": "map",
+          "line": 16,
+          "sig_head": "def map : Stage L' c ε m where"
+        },
+        {
+          "name": "map_E",
+          "line": 50,
+          "sig_head": "theorem map_E : (P.map k).E = φ P.E := (φ.map_finsetInf ..).symm"
+        },
+        {
+          "name": "Resolves",
+          "line": 52,
+          "sig_head": "theorem Resolves.map {P : Stage L c ε m} {A} (h : P.Resolves A) (a : Bdl A) : (P.map k).Resolves (φ A) := fun g o => by"
+        },
+        {
+          "name": "E_lt_top",
+          "line": 59,
+          "sig_head": "theorem E_lt_top (l : ε ≤ 1) : P.E < ⊤ := by"
+        },
+        {
+          "name": "Tower",
+          "line": 68,
+          "sig_head": "theorem Tower.exists_resolved (Ω : Tower) {Z : Flow} {G : Family Z} (h : G.Linear) (φ : ∀ n, Ext G.L (Ω.L n)) {ξ : ℕ → ℝ} (e : ∀ n, Ω.c n = "
+        }
+      ]
+    },
+    {
+      "file": "GaussianModel/Foundations/ArtinReciprocity/Main.lean",
+      "lines": 62,
+      "decl_count": 1,
+      "headline_decls": [
+        {
+          "name": "exists_ray_isFrob",
+          "line": 11,
+          "sig_head": "theorem exists_ray_isFrob : ∃ (r : ℕ) (art : Ideal (𝓞 F) → Gal(K/F)), Ray r art ∧ IsFrob r art := by"
+        }
+      ]
+    }
+  ],
+  "challenge_deep_semantic_anchors": {
+    "root_RiemannHypothesis_anchors": [
+      {
+        "line": 37637,
+        "text": "((MainClauses.ArithmeticGeometry.Growth.Exponents ∧ MainClauses.ArithmeticGeometry.Growth.AllSums ∧ MainClauses.ArithmeticGeometry.Growth.AllPairs) ∧ MainClause"
+      }
+    ],
+    "Quarter_IsMaassForm_excerpt": "open UpperHalfPlane CongruenceSubgroup Laplacian\nopen scoped MatrixGroups ContDiff\n\nnamespace Quarter\n\nstructure IsMaassForm (N : ℕ) (χ : DirichletCharacter ℂ N) (f : ℍ → ℂ) : Prop where\n  smooth : ContDiffOn ℝ ∞ (f ∘ ofComplex) {z | 0 < z.im}\n  automorphic : ∀ γ ∈ Gamma0 N, ∀ z : ℍ, f (γ • z) = χ (γ 1 1 : ℤ) * f z\n  bounded : ∃ C : ℝ, ∀ z, ‖f z‖ ≤ C\n  cuspidal : ∀ (γ : SL(2, ℤ)) (z : ℍ), ∫ x in (0 : ℝ)..N, f (γ • (x +ᵥ z)) = 0\n  eigenvalue : ∀ z : ℍ, -(z.im : ℂ) ^ 2 * Δ (f ∘ ofComplex) (z : ℂ) = f z / 4\n\nnoncomputable def maassHecke {N : ℕ} (χ : DirichletCharacter ℂ N) (n : ℕ) (f : ℍ → ℂ) (z : ℍ) : ℂ :=\n  (√n : ℂ)⁻¹ * ∑ ad ∈ n.divisorsAntidiagonal, χ ad.1 *\n    ∑ b ∈ Finset.range ad.2, f (ofComplex ((ad.1 * z + b) / ad.2))\n\ndef EigenvaluesAreAlgebraic : Prop :=\n  ∀ (N : ℕ) (χ : DirichletCharacter ℂ N) (f : ℍ → ℂ) (a : ℕ → ℂ), 0 < N → IsMaassForm N χ f →\n    f ≠ 0 → (∀ n, 0 < n → maassHecke χ n f = a n • f) → ∀ n, 0 < n → IsAlgebraic ℚ (a n)\n\nend Quarter",
+    "Laplacian_definitions": [
+      {
+        "line": 30923,
+        "text": "def laplacian {𝕜 H : Type} [RCLike 𝕜] [Group H] (j : GL (Fin n) 𝕜 →* H) (φ : H → ℂ) (g : H) : ℂ :="
+      }
+    ],
+    "IsVariety_definitions": [
+      {
+        "line": 9620,
+        "text": "def IsVariety (d : ℕ) {R : Type} [CommRing R] {X : Scheme.{0}} (f : X ⟶ Spec (.of R)) : Prop :="
+      }
+    ],
+    "IsSmoothProper_definitions": [
+      {
+        "line": 26086,
+        "text": "def IsSmoothProper (d : ℕ) {X S : Scheme.{0}} (f : X ⟶ S) : Prop := SmoothOfRelativeDimension d f ∧ IsProper f"
+      }
+    ],
+    "LocalCorrespondence_LLC_anchors": [
+      {
+        "line": 8273,
+        "text": "def IsLocalLanglandsData (a : ArtinMapFamily) (ε : EpsilonFactorFunction) (r : Rec) : Prop := IsArt a ∧ IsEps a ε ∧ IsLocalLanglandsCorrespondence a ε r"
+      },
+      {
+        "line": 8289,
+        "text": "def LLC : Prop := All ∧ LocalDataNonempty ∧ (∃ a ε r, IsLocalLanglandsData a ε r) ∧ (∀ a a', IsArt a → IsArt a' → a = a') ∧"
+      }
+    ],
+    "PCurvatureTheory_anchors": [
+      {
+        "line": 35722,
+        "text": "noncomputable def higher (q : R[X]) (A : Matrix ι ι R[X]) : ℕ → Matrix ι ι R[X]"
+      },
+      {
+        "line": 35726,
+        "text": "def ZeroCurvature (q : R[X]) (A : Matrix ι ι R[X]) (p : ℕ) : Prop :="
+      },
+      {
+        "line": 35742,
+        "text": "def Grothendieck : Prop :="
+      },
+      {
+        "line": 36000,
+        "text": "def ZeroCurvature : Prop :="
+      }
+    ],
+    "SectionConjecture_anchors": [
+      {
+        "line": 29493,
+        "text": "structure Conclusion (X : Over (Spec (.of K))) : Prop where"
+      },
+      {
+        "line": 29499,
+        "text": "def SectionConjecture : Prop :="
+      }
+    ],
+    "Congruence_Selberg_anchors": [
+      {
+        "line": 31131,
+        "text": "def SelbergBoundClassicalForms : Prop := (∀ (F : Type) [Field F] [NumberField F], (∀ n > 0, Selberg F n) ∧ Hyperbolic F ∧ Hecke F ∧"
+      },
+      {
+        "line": 31134,
+        "text": "def EigenvalueOneQuarterClassicalForms : Prop := (∀ (F : Type) [Field F] [NumberField F], Quarter F ∧ Tie F ∧ Hyperbolic F ∧ Hecke F) ∧ ∀ N > 0, Rational N"
+      }
+    ]
+  }
+}

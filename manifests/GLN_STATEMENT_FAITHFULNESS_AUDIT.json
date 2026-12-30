@@ -1,0 +1,939 @@
+{
+  "report_id": "GLN_STATEMENT_FAITHFULNESS_AUDIT",
+  "generated_utc": "2026-12-30T09:37:55Z",
+  "elapsed_seconds": 17.47,
+  "upstream_repo": "https://github.com/constantterm/gln",
+  "pinned_commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "repo_totals": {
+    "total_lean_files": 129497,
+    "total_nonempty_loc": 16369610,
+    "total_noncomment_loc": 16369609
+  },
+  "comparator_summary": {
+    "challenge_module": "Challenge",
+    "solution_module": "Results.All",
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "enable_nanoda": false,
+    "total_targets": 3858,
+    "results_targets": 29,
+    "proof_obligations": 3337,
+    "other_non_proof_targets": 492,
+    "nanoda_gap_flag": true
+  },
+  "challenge_audit": {
+    "challenge_sha256": "7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d",
+    "total_lines": 37779,
+    "results_start_line": 37619,
+    "total_decls": 5165,
+    "pre_results_custom_decls": 5136,
+    "results_headline_decls": 29,
+    "decl_kinds_total": {
+      "abbrev": 371,
+      "def": 3335,
+      "structure": 689,
+      "instance": 278,
+      "theorem": 432,
+      "lemma": 10,
+      "class": 44,
+      "inductive": 6
+    },
+    "custom_structure_and_vacuity_stats": {
+      "total_structures": 689,
+      "prop_only_structures": 494,
+      "data_carrying_structures": 195,
+      "empty_structures": 0,
+      "exists_predicates_in_defs": 1091,
+      "trivial_true_defs": 0,
+      "custom_axioms_in_challenge": 0
+    },
+    "faithfulness_tier_counts": {
+      "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT": 20,
+      "TIER_A_CONTAINS_CANONICAL_MATHLIB_CONJECTURE": 1,
+      "TIER_B_ALIAS_OR_CONJUNCTION": 7,
+      "TIER_C_CUSTOM_MODEL_EXISTENTIAL_OR_INTERFACE": 1
+    },
+    "results_audit": [
+      {
+        "name": "Results.words",
+        "challenge_lines": [
+          37621,
+          37626
+        ],
+        "sig_chars": 1373,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 2
+        },
+        "has_existential_or_nonempty": true,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 21,
+        "transitive_custom_defs_count": 584,
+        "custom_top_namespaces": [
+          "ArtinSatoTate",
+          "CompletedLFunctionResults",
+          "LocalCorrespondence",
+          "MainClauses",
+          "ReciprocityAllWeights"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 111,
+          "snippet_preview": "theorem words : MainClauses.ArithmeticGeometry.Words ∧ LocalCorrespondence.LLC ∧ CompletedLFunctionResults.CompletedLDataExist ∧ MainClauses.ArithmeticGeometry.Model.Extensions ∧ (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → MainClauses.ArithmeticGeometry.Model.AutomorphicFormDictionary ε rec) ∧\n    (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Model.MultiplicityOne rec F ∧ MainClauses.ArithmeticGeometry.Field.Choices F) ∧\n    MainClauses.ArithmeticGeometry.FlathDecomposition.Result ∧ MainC"
+        },
+        "signature_excerpt": "theorem words : MainClauses.ArithmeticGeometry.Words ∧ LocalCorrespondence.LLC ∧ CompletedLFunctionResults.CompletedLDataExist ∧ MainClauses.ArithmeticGeometry.Model.Extensions ∧ (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → MainClauses.ArithmeticGeometry.Model.AutomorphicFormDictionary ε rec) ∧\n    (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometr"
+      },
+      {
+        "name": "Results.cusp_forms_are_covers",
+        "challenge_lines": [
+          37627,
+          37629
+        ],
+        "sig_chars": 292,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 1
+        },
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 4,
+        "transitive_custom_defs_count": 164,
+        "custom_top_namespaces": [
+          "FormsAsCovers",
+          "FormsOfAllRanks",
+          "MainClauses"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 122,
+          "snippet_preview": "theorem cusp_forms_are_covers : (∀ (K : Type) [Field K] [NumberField K], ∀ n ≥ 1, ∀ f : FormsOfAllRanks.Statement.Eigenform n K, FormsAsCovers.Statement.IsCover f) ∧\n    MainClauses.ArithmeticGeometry.CoverRepresentations.CoverEveryPlace.Result ∧ MainClauses.ArithmeticGeometry.AllSums.Covers := by\n  obtain ⟨_, _, h⟩ := (GeneralLinearForms.MainTheorems₃.partial_all_number_fields_of_transfers Collection.Top.transfers).2.2.2\n  exact ⟨fun K _ _ => (h.covers K).1, MainClauses.ArithmeticGeometry.CoverRepresentations.CoverEveryPlace.result, MainClauses.ArithmeticGeometry.AllSums.covers⟩\n\ntheorem rama"
+        },
+        "signature_excerpt": "theorem cusp_forms_are_covers : (∀ (K : Type) [Field K] [NumberField K], ∀ n ≥ 1, ∀ f : FormsOfAllRanks.Statement.Eigenform n K, FormsAsCovers.Statement.IsCover f) ∧\n    MainClauses.ArithmeticGeometry.CoverRepresentations.CoverEveryPlace.Result ∧ MainClauses.ArithmeticGeometry.AllSums.Covers"
+      },
+      {
+        "name": "Results.ramanujan_selberg",
+        "challenge_lines": [
+          37630,
+          37633
+        ],
+        "sig_chars": 593,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 3
+        },
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 8,
+        "transitive_custom_defs_count": 232,
+        "custom_top_namespaces": [
+          "CharactersWithLocalConditions",
+          "GeneralLinearForms",
+          "LocalCorrespondence",
+          "MainClauses",
+          "SectionsAndComplements"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 127,
+          "snippet_preview": "theorem ramanujan_selberg : (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Model.Ramanujan rec F) ∧\n    (∀ (k : CharactersWithLocalConditions.Fld) [NumberField k] (n : ℕ) (pos : 0 < n), MainClauses.ArithmeticGeometry.Eigen.OverField k n pos) ∧\n    (∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Infinity.Result F) ∧ GeneralLinearForms.Main.Laplace ∧ SectionsAndComplements.Close.SpecialLinearHaarMeasure.Result ∧ MainClauses.ArithmeticGeometry.Congruence.SelbergBoundClassicalForms :=\n  ⟨"
+        },
+        "signature_excerpt": "theorem ramanujan_selberg : (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Model.Ramanujan rec F) ∧\n    (∀ (k : CharactersWithLocalConditions.Fld) [NumberField k] (n : ℕ) (pos : 0 < n), MainClauses.ArithmeticGeometry.Eigen.OverField k n pos) ∧\n    (∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Infinity.Result F) ∧ GeneralLinearForms.Mai"
+      },
+      {
+        "name": "Results.riemann_hypothesis_standard_and_pairs",
+        "challenge_lines": [
+          37634,
+          37638
+        ],
+        "sig_chars": 926,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": true,
+        "mathlib_canonical_hits": {
+          "_root_.RiemannHypothesis": 1,
+          "NumberField": 1
+        },
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 14,
+        "transitive_custom_defs_count": 185,
+        "custom_top_namespaces": [
+          "LocalCorrespondence",
+          "MainClauses",
+          "SectionsAndComplements"
+        ],
+        "faithfulness_tier": "TIER_A_CONTAINS_CANONICAL_MATHLIB_CONJECTURE",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 132,
+          "snippet_preview": "theorem riemann_hypothesis_standard_and_pairs : (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Model.GrandRiemann ε rec F ∧\n      SectionsAndComplements.Close.NonUnitaryPairs.GrandRiemann ε rec F ∧ SectionsAndComplements.Close.NonUnitaryPairs.Exist rec F ∧ SectionsAndComplements.Close.NonUnitaryPairs.AutomorphicFormDictionary ε rec F) ∧\n    (MainClauses.ArithmeticGeometry.GrandRiemannIsobaric ∧ MainClauses.ArithmeticGeometry.GrandRiemannCuspidal ∧ MainClauses.ArithmeticGeometry.GrandRiemannPairs) ∧\n    ((Mai"
+        },
+        "signature_excerpt": "theorem riemann_hypothesis_standard_and_pairs : (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Model.GrandRiemann ε rec F ∧\n      SectionsAndComplements.Close.NonUnitaryPairs.GrandRiemann ε rec F ∧ SectionsAndComplements.Close.NonUnitaryPairs.Exist rec F ∧ SectionsAndComplements.Close.NonUnitaryPairs.AutomorphicFormDictionary ε rec F) ∧\n    (MainClauses.Arithme"
+      },
+      {
+        "name": "Results.base_change_induction_strong_artin",
+        "challenge_lines": [
+          37639,
+          37642
+        ],
+        "sig_chars": 793,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 2
+        },
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 10,
+        "transitive_custom_defs_count": 198,
+        "custom_top_namespaces": [
+          "LocalCorrespondence",
+          "MainClauses",
+          "SectionsAndComplements"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 139,
+          "snippet_preview": "theorem base_change_induction_strong_artin : (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Model.Transfers rec F ∧ MainClauses.ArithmeticGeometry.Model.StrongArtin ε rec F) ∧ MainClauses.ArithmeticGeometry.Transfers ∧\n    MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Extension ∧ MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.CyclicDescent ∧ MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Clifford ∧ (MainClauses.ArithmeticGeometry.Twist.Descent ∧ SectionsAndComplements.Clo"
+        },
+        "signature_excerpt": "theorem base_change_induction_strong_artin : (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Model.Transfers rec F ∧ MainClauses.ArithmeticGeometry.Model.StrongArtin ε rec F) ∧ MainClauses.ArithmeticGeometry.Transfers ∧\n    MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Extension ∧ MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.CyclicDesc"
+      },
+      {
+        "name": "Results.purity_and_riemann_hypothesis",
+        "challenge_lines": [
+          37643,
+          37646
+        ],
+        "sig_chars": 514,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 2
+        },
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 8,
+        "transitive_custom_defs_count": 350,
+        "custom_top_namespaces": [
+          "CharactersWithLocalConditions",
+          "FontaineMazurTheory",
+          "LocalCorrespondence",
+          "MainClauses"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 146,
+          "snippet_preview": "theorem purity_and_riemann_hypothesis : MainClauses.IntegralRep.Main ∧ FontaineMazurTheory.HasseWeilWithTrueFactors ∧\n    (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Field.PureRepresentations ε rec F) ∧ (MainClauses.ArithmeticGeometry.FunctionalEquation ∧ MainClauses.ArithmeticGeometry.Purity.Result) ∧\n    ∀ (k : CharactersWithLocalConditions.Fld) [NumberField k], MainClauses.ArithmeticGeometry.Dict.AdicRepresentations k :=\n  ⟨MainClauses.IntegralRep.main, FontaineMazurTheory.hasseWeilTrue, fun a ε rec l "
+        },
+        "signature_excerpt": "theorem purity_and_riemann_hypothesis : MainClauses.IntegralRep.Main ∧ FontaineMazurTheory.HasseWeilWithTrueFactors ∧\n    (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Field.PureRepresentations ε rec F) ∧ (MainClauses.ArithmeticGeometry.FunctionalEquation ∧ MainClauses.ArithmeticGeometry.Purity.Result) ∧\n    ∀ (k : CharactersWithLocalConditions.Fld) [NumberFie"
+      },
+      {
+        "name": "Results.eigenvalue_one_quarter_implies_artin",
+        "challenge_lines": [
+          37647,
+          37649
+        ],
+        "sig_chars": 472,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {},
+        "has_existential_or_nonempty": false,
+        "has_universal": false,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 8,
+        "transitive_custom_defs_count": 259,
+        "custom_top_namespaces": [
+          "FiniteCoverTheory",
+          "MainClauses",
+          "Quarter",
+          "SectionsAndComplements"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 152,
+          "snippet_preview": "theorem eigenvalue_one_quarter_implies_artin : Quarter.EigenvaluesAreAlgebraic ∧ MainClauses.ArithmeticGeometry.MaassFormsAdelic.Result ∧ MainClauses.ArithmeticGeometry.Newform.LocalGlobal ∧ FiniteCoverTheory.Statement.ArtinAtEveryPrime ∧\n    SectionsAndComplements.Close.Two.RankTwoAndConverse ∧ SectionsAndComplements.Close.Two.Existence ∧ MainClauses.ArithmeticGeometry.Congruence.EigenvalueOneQuarterClassicalForms ∧ MainClauses.ArithmeticGeometry.Congruence.Conductor :=\n  ⟨MainClauses.ArithmeticGeometry.MaassFormsAdelic.more.2.2.2.2.2.1, MainClauses.ArithmeticGeometry.MaassFormsAdelic.result,"
+        },
+        "signature_excerpt": "theorem eigenvalue_one_quarter_implies_artin : Quarter.EigenvaluesAreAlgebraic ∧ MainClauses.ArithmeticGeometry.MaassFormsAdelic.Result ∧ MainClauses.ArithmeticGeometry.Newform.LocalGlobal ∧ FiniteCoverTheory.Statement.ArtinAtEveryPrime ∧\n    SectionsAndComplements.Close.Two.RankTwoAndConverse ∧ SectionsAndComplements.Close.Two.Existence ∧ MainClauses.ArithmeticGeometry.Congruence.EigenvalueOneQuarterClassicalForms ∧ MainClauses.ArithmeticGeometr"
+      },
+      {
+        "name": "Results.cusp_forms_equiv_irreducible_representations",
+        "challenge_lines": [
+          37650,
+          37657
+        ],
+        "sig_chars": 1646,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 2
+        },
+        "has_existential_or_nonempty": true,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 15,
+        "transitive_custom_defs_count": 353,
+        "custom_top_namespaces": [
+          "GaussianFoundations",
+          "GeneralLinearForms",
+          "LanglandsGroupTheory",
+          "MainClauses",
+          "ModelCorollaries",
+          "SectionsAndComplements"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 157,
+          "snippet_preview": "theorem cusp_forms_equiv_irreducible_representations : (MainClauses.ArithmeticGeometry.WeilDeligneParameters ∧ MainClauses.ArithmeticGeometry.AllSums.Groups ∧ MainClauses.ArithmeticGeometry.AllSums.BorelJacquetCompatibility) ∧ MainClauses.ArithmeticGeometry.LanglandsGroupDefinitionsAgree ∧ (GeneralLinearForms.MainStatements₂.Weil2.Free ∧ SectionsAndComplements.Close.Gr.Uniqueness) ∧\n    (open GeneralLinearForms.MainStatements₂ LanglandsGroupUniqueness in ∀ (L L' : Langlands) (s : Shape.Splitting L) (s' : Shape.Splitting L'), IsModel ℚ L → IsModel ℚ L' →\n      Same (IsFrobeniusOverRat s) (IsFro"
+        },
+        "signature_excerpt": "theorem cusp_forms_equiv_irreducible_representations : (MainClauses.ArithmeticGeometry.WeilDeligneParameters ∧ MainClauses.ArithmeticGeometry.AllSums.Groups ∧ MainClauses.ArithmeticGeometry.AllSums.BorelJacquetCompatibility) ∧ MainClauses.ArithmeticGeometry.LanglandsGroupDefinitionsAgree ∧ (GeneralLinearForms.MainStatements₂.Weil2.Free ∧ SectionsAndComplements.Close.Gr.Uniqueness) ∧\n    (open GeneralLinearForms.MainStatements₂ LanglandsGroupUniqu"
+      },
+      {
+        "name": "Results.functoriality_all_representations",
+        "challenge_lines": [
+          37658,
+          37660
+        ],
+        "sig_chars": 722,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {},
+        "has_existential_or_nonempty": false,
+        "has_universal": false,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 11,
+        "transitive_custom_defs_count": 463,
+        "custom_top_namespaces": [
+          "MainClauses",
+          "SectionsAndComplements"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 170,
+          "snippet_preview": "theorem functoriality_all_representations : (SectionsAndComplements.Close.LawsOfLifts.Result ∧ MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.SubquotientsInductionsAboveEll) ∧ MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.LGroupGaloisRepresentationsTheorem ∧ (SectionsAndComplements.Close.FunctorialLifts.Result ∧ SectionsAndComplements.Close.Gq.Result ∧ SectionsAndComplements.Close.Gq.More ∧ SectionsAndComplements.Close.Gq.OtherForms) ∧\n    (MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.OtherForms ∧ SectionsAndComplements.Close.WeilForm.Result ∧ SectionsAnd"
+        },
+        "signature_excerpt": "theorem functoriality_all_representations : (SectionsAndComplements.Close.LawsOfLifts.Result ∧ MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.SubquotientsInductionsAboveEll) ∧ MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.LGroupGaloisRepresentationsTheorem ∧ (SectionsAndComplements.Close.FunctorialLifts.Result ∧ SectionsAndComplements.Close.Gq.Result ∧ SectionsAndComplements.Close.Gq.More ∧ SectionsAndComplements.Close.Gq"
+      },
+      {
+        "name": "Results.galois_to_automorphic",
+        "challenge_lines": [
+          37661,
+          37663
+        ],
+        "sig_chars": 447,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 1
+        },
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 6,
+        "transitive_custom_defs_count": 154,
+        "custom_top_namespaces": [
+          "LocalCorrespondence",
+          "MainClauses",
+          "SectionsAndComplements"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 174,
+          "snippet_preview": "theorem galois_to_automorphic : ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], (MainClauses.ArithmeticGeometry.Field.GeometricRepresentations rec F ∧ MainClauses.ArithmeticGeometry.Place.Compatibility rec F ∧ SectionsAndComplements.Close.Gs.Automorphy rec F) ∧\n    MainClauses.ArithmeticGeometry.Field.PureRepresentations ε rec F ∧ MainClauses.ArithmeticGeometry.Field.TateTwistSubquotients F :=\n  fun a ε rec l F _ _ => have r := MainClauses.ArithmeticGeometry.Field.result.2.2 a ε rec l F; ⟨⟨r.2.2.1, (MainClauses.ArithmeticGeometry.Place.resu"
+        },
+        "signature_excerpt": "theorem galois_to_automorphic : ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], (MainClauses.ArithmeticGeometry.Field.GeometricRepresentations rec F ∧ MainClauses.ArithmeticGeometry.Place.Compatibility rec F ∧ SectionsAndComplements.Close.Gs.Automorphy rec F) ∧\n    MainClauses.ArithmeticGeometry.Field.PureRepresentations ε rec F ∧ MainClauses.ArithmeticGeometry.Field.TateTwistSubquotients F"
+      },
+      {
+        "name": "Results.riemann_hypothesis_automorphic_and_sato_tate",
+        "challenge_lines": [
+          37664,
+          37671
+        ],
+        "sig_chars": 1233,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 3
+        },
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 19,
+        "transitive_custom_defs_count": 373,
+        "custom_top_namespaces": [
+          "CharactersWithLocalConditions",
+          "LocalCorrespondence",
+          "LocalLanglandsTheory",
+          "MainClauses",
+          "SectionsAndComplements"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 178,
+          "snippet_preview": "theorem riemann_hypothesis_automorphic_and_sato_tate : ((∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], SectionsAndComplements.Close.Gb.GrandRiemann ε rec F) ∧\n    MainClauses.ArithmeticGeometry.Lift.GrandRiemann ∧ MainClauses.ArithmeticGeometry.GrandRiemannLifts ∧ SectionsAndComplements.Close.WeilForm.GrandRiemann ∧ SectionsAndComplements.Close.Gr.Result) ∧\n    (MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles.Lifts ∧ MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles.ComplexLifts) ∧\n    (∀ (k : CharactersWithLocalConditions.Fld) [NumberF"
+        },
+        "signature_excerpt": "theorem riemann_hypothesis_automorphic_and_sato_tate : ((∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], SectionsAndComplements.Close.Gb.GrandRiemann ε rec F) ∧\n    MainClauses.ArithmeticGeometry.Lift.GrandRiemann ∧ MainClauses.ArithmeticGeometry.GrandRiemannLifts ∧ SectionsAndComplements.Close.WeilForm.GrandRiemann ∧ SectionsAndComplements.Close.Gr.Result) ∧\n    (MainClauses.ArithmeticGeometr"
+      },
+      {
+        "name": "Results.automorphic_to_galois",
+        "challenge_lines": [
+          37672,
+          37676
+        ],
+        "sig_chars": 1165,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 1
+        },
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 15,
+        "transitive_custom_defs_count": 420,
+        "custom_top_namespaces": [
+          "LocalCorrespondence",
+          "LocalLanglandsTheory",
+          "MainClauses",
+          "ReciprocityAllWeights",
+          "SectionsAndComplements"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 190,
+          "snippet_preview": "theorem automorphic_to_galois : (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F] (ℓ r : ℕ) [Fact ℓ.Prime] (ι : PadicAlgCl ℓ ≃+* ℂ),\n    MainClauses.ArithmeticGeometry.Model.AdicReciprocity rec F r ι) ∧ MainClauses.ArithmeticGeometry.IsobaricReciprocity ∧ (MainClauses.ArithmeticGeometry.IsobaricIndependence ∧ MainClauses.ArithmeticGeometry.Place.Result ∧ SectionsAndComplements.Close.Gs.Result) ∧\n    (ReciprocityAllWeights.LocalGlobalCompatibility.ForMatchingPairs fun σ R P => ReciprocityAllWeights.LocalGlobalCompatibility.SemistableAway σ R P"
+        },
+        "signature_excerpt": "theorem automorphic_to_galois : (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F] (ℓ r : ℕ) [Fact ℓ.Prime] (ι : PadicAlgCl ℓ ≃+* ℂ),\n    MainClauses.ArithmeticGeometry.Model.AdicReciprocity rec F r ι) ∧ MainClauses.ArithmeticGeometry.IsobaricReciprocity ∧ (MainClauses.ArithmeticGeometry.IsobaricIndependence ∧ MainClauses.ArithmeticGeometry.Place.Result ∧ SectionsAndComplements.Close.Gs.Result) ∧"
+      },
+      {
+        "name": "Results.arithmetic_representations_de_rham",
+        "challenge_lines": [
+          37677,
+          37680
+        ],
+        "sig_chars": 473,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 2
+        },
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 6,
+        "transitive_custom_defs_count": 86,
+        "custom_top_namespaces": [
+          "CharactersWithLocalConditions",
+          "GlobalDeRham",
+          "LocalCorrespondence",
+          "MainClauses"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 198,
+          "snippet_preview": "theorem arithmetic_representations_de_rham : GlobalDeRham.ArithmeticRepresentationsAreDeRham ∧\n    (MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.FontaineMazur ∧ ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.DescentOverNumberFields.FontaineMazur rec F) ∧\n    ∀ (k : CharactersWithLocalConditions.Fld) [NumberField k], MainClauses.ArithmeticGeometry.Dict.AdicRepresentations k :=\n  ⟨GlobalDeRham.arithmeticRepresentationsAreDeRham, ⟨MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.result.2.2.2."
+        },
+        "signature_excerpt": "theorem arithmetic_representations_de_rham : GlobalDeRham.ArithmeticRepresentationsAreDeRham ∧\n    (MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.FontaineMazur ∧ ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.DescentOverNumberFields.FontaineMazur rec F) ∧\n    ∀ (k : CharactersWithLocalConditions.Fld) [NumberField k], MainClauses.ArithmeticGeometry.Dic"
+      },
+      {
+        "name": "Results.weight_monodromy_theorem",
+        "challenge_lines": [
+          37681,
+          37683
+        ],
+        "sig_chars": 414,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 1
+        },
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 5,
+        "transitive_custom_defs_count": 134,
+        "custom_top_namespaces": [
+          "MainClauses"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 203,
+          "snippet_preview": "theorem weight_monodromy_theorem : MainClauses.ArithmeticGeometry.Proper.WeightMonodromy ∧ MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.Geometric ∧ MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.Arithmetic ∧\n    ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.DescentOverNumberFields.WeightMonodromy F MainClauses.ArithmeticGeometry.DescentOverNumberFields.AtEveryPlace :=\n  have m := MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.result.2.2.2.2\n  ⟨MainClauses.ArithmeticGeometry.Proper.weightMonodromy, m.1, m.2.1, MainClauses.ArithmeticGeomet"
+        },
+        "signature_excerpt": "theorem weight_monodromy_theorem : MainClauses.ArithmeticGeometry.Proper.WeightMonodromy ∧ MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.Geometric ∧ MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.Arithmetic ∧\n    ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.DescentOverNumberFields.WeightMonodromy F MainClauses.ArithmeticGeometry.DescentOverNumberFields.AtEveryPlace"
+      },
+      {
+        "name": "Results.artin_type_implies_artin",
+        "challenge_lines": [
+          37684,
+          37685
+        ],
+        "sig_chars": 513,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 1
+        },
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 7,
+        "transitive_custom_defs_count": 137,
+        "custom_top_namespaces": [
+          "FontaineMazurTheory",
+          "LocalCorrespondence",
+          "MainClauses",
+          "SectionsAndComplements"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 208,
+          "snippet_preview": "theorem artin_type_implies_artin : (MainClauses.ArithmeticGeometry.Artin.Correspondence ∧ ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.DescentOverNumberFields.ArtinType rec F) ∧ MainClauses.ArithmeticGeometry.Formal.ArtinAdicComplexComparison ∧ (SectionsAndComplements.Close.SenTheory.EveryField ∧ SectionsAndComplements.Close.SenTheory.ContinuousRepresentationEquivalences) ∧ FontaineMazurTheory.WeightZeroImpliesFiniteImage :=\n  ⟨⟨MainClauses.ArithmeticGeometry.artin_correspondence_holds, fun a ε rec l F _ _ "
+        },
+        "signature_excerpt": "theorem artin_type_implies_artin : (MainClauses.ArithmeticGeometry.Artin.Correspondence ∧ ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.DescentOverNumberFields.ArtinType rec F) ∧ MainClauses.ArithmeticGeometry.Formal.ArtinAdicComplexComparison ∧ (SectionsAndComplements.Close.SenTheory.EveryField ∧ SectionsAndComplements.Close.SenTheory.ContinuousRepresentationE"
+      },
+      {
+        "name": "Results.weights_zero_one_iff_abelian_varieties",
+        "challenge_lines": [
+          37686,
+          37691
+        ],
+        "sig_chars": 774,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 2
+        },
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 9,
+        "transitive_custom_defs_count": 301,
+        "custom_top_namespaces": [
+          "CharactersWithLocalConditions",
+          "LocalCorrespondence",
+          "MainClauses"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 211,
+          "snippet_preview": "theorem weights_zero_one_iff_abelian_varieties : MainClauses.AbelianCuspForms.WeightsZeroOneIffAbelianVarieties ∧\n    (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.AbelGeometry.Clauses ε rec F ∧ MainClauses.ArithmeticGeometry.Field.Example rec F ∧\n      MainClauses.ArithmeticGeometry.Field.Pairs ε rec F ∧ MainClauses.ArithmeticGeometry.Field.Converse ε rec F) ∧\n    MainClauses.ArithmeticGeometry.AbelianModularity.Forms ∧ AbelianMotives.ClassicalResults₂.WeightOneSystems.EveryPlace ∧ MainClauses.AbelianCuspF"
+        },
+        "signature_excerpt": "theorem weights_zero_one_iff_abelian_varieties : MainClauses.AbelianCuspForms.WeightsZeroOneIffAbelianVarieties ∧\n    (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.AbelGeometry.Clauses ε rec F ∧ MainClauses.ArithmeticGeometry.Field.Example rec F ∧\n      MainClauses.ArithmeticGeometry.Field.Pairs ε rec F ∧ MainClauses.ArithmeticGeometry.Field.Converse ε rec F) "
+      },
+      {
+        "name": "Results.hasse_weil_smooth_proper",
+        "challenge_lines": [
+          37692,
+          37698
+        ],
+        "sig_chars": 964,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 1,
+          "Scheme": 1
+        },
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 12,
+        "transitive_custom_defs_count": 536,
+        "custom_top_namespaces": [
+          "AlgebraicGeometry",
+          "CharactersWithLocalConditions",
+          "LocalCorrespondence",
+          "MainClauses",
+          "ReciprocityAllWeights"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 223,
+          "snippet_preview": "theorem hasse_weil_smooth_proper : (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Field.HasseWeilSerre ε rec F) ∧ MainClauses.ArithmeticGeometry.Projector.Result ∧\n    (MainClauses.ArithmeticGeometry.Chow.MotiveResult ∧ MainClauses.ArithmeticGeometry.Chow.TensorResult) ∧\n    (MainClauses.ArithmeticGeometry.Proper.GoodReduction ∧\n      MainClauses.ArithmeticGeometry.Complete.Result ∧ MainClauses.ArithmeticGeometry.ProperChow.Result ∧ MainClauses.ArithmeticGeometry.FiniteType.Whole) ∧\n    ∀ (k : CharactersWith"
+        },
+        "signature_excerpt": "theorem hasse_weil_smooth_proper : (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Field.HasseWeilSerre ε rec F) ∧ MainClauses.ArithmeticGeometry.Projector.Result ∧\n    (MainClauses.ArithmeticGeometry.Chow.MotiveResult ∧ MainClauses.ArithmeticGeometry.Chow.TensorResult) ∧\n    (MainClauses.ArithmeticGeometry.Proper.GoodReduction ∧\n      MainClauses.ArithmeticGeom"
+      },
+      {
+        "name": "Results.section_conjecture_theorem",
+        "challenge_lines": [
+          37699,
+          37724
+        ],
+        "sig_chars": 4418,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 2
+        },
+        "has_existential_or_nonempty": true,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 57,
+        "transitive_custom_defs_count": 285,
+        "custom_top_namespaces": [
+          "AlgebraicGeometry",
+          "MainClauses",
+          "SectionsAndComplements"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 234,
+          "snippet_preview": "theorem section_conjecture_theorem : (SectionsAndComplements.SectionConjecture ∧ ∀ (K : Type) [Field K] [NumberField K], ∃ X : CategoryTheory.Over (AlgebraicGeometry.Spec (.of K)),\n      AlgebraicGeometry.SmoothOfRelativeDimension 1 X.hom ∧ AlgebraicGeometry.IsProper X.hom ∧ AlgebraicGeometry.GeometricallyConnected X.hom ∧ 2 ≤ SectionsAndComplements.genus X) ∧\n    (SectionsAndComplements.OpenConjecture ∧ SectionsAndComplements.BirationalConjecture) ∧\n    MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.ReciprocityLaw ∧ MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.LawComplem"
+        },
+        "signature_excerpt": "theorem section_conjecture_theorem : (SectionsAndComplements.SectionConjecture ∧ ∀ (K : Type) [Field K] [NumberField K], ∃ X : CategoryTheory.Over (AlgebraicGeometry.Spec (.of K)),\n      AlgebraicGeometry.SmoothOfRelativeDimension 1 X.hom ∧ AlgebraicGeometry.IsProper X.hom ∧ AlgebraicGeometry.GeometricallyConnected X.hom ∧ 2 ≤ SectionsAndComplements.genus X) ∧\n    (SectionsAndComplements.OpenConjecture ∧ SectionsAndComplements.BirationalConjectur"
+      },
+      {
+        "name": "Results.p_curvature_theorem",
+        "challenge_lines": [
+          37725,
+          37729
+        ],
+        "sig_chars": 480,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {},
+        "has_existential_or_nonempty": false,
+        "has_universal": false,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 12,
+        "transitive_custom_defs_count": 28,
+        "custom_top_namespaces": [
+          "GrothendieckKatz",
+          "PCurvatureTheory"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 280,
+          "snippet_preview": "theorem p_curvature_theorem : GrothendieckKatz.GrothendieckConjecture ∧ GrothendieckKatz.KatzConjecture ∧\n    (GrothendieckKatz.FunctionField ∧ GrothendieckKatz.InCoordinates) ∧ GrothendieckKatz.GrothendieckOnLine ∧\n    (PCurvatureTheory.Grothendieck ∧ PCurvatureTheory.FieldForm ∧ PCurvatureTheory.ReductionForm ∧ PCurvatureTheory.ScalarForm) ∧\n    GrothendieckKatz.IndependenceOnVarieties ∧ GrothendieckKatz.IndependenceOverFunctionFields ∧ GrothendieckKatz.LieAlgebraIsSubspace :=\n  ⟨GrothendieckKatz.grothendieck, GrothendieckKatz.katz, ⟨GrothendieckKatz.functionField, GrothendieckKatz.inCoordin"
+        },
+        "signature_excerpt": "theorem p_curvature_theorem : GrothendieckKatz.GrothendieckConjecture ∧ GrothendieckKatz.KatzConjecture ∧\n    (GrothendieckKatz.FunctionField ∧ GrothendieckKatz.InCoordinates) ∧ GrothendieckKatz.GrothendieckOnLine ∧\n    (PCurvatureTheory.Grothendieck ∧ PCurvatureTheory.FieldForm ∧ PCurvatureTheory.ReductionForm ∧ PCurvatureTheory.ScalarForm) ∧\n    GrothendieckKatz.IndependenceOnVarieties ∧ GrothendieckKatz.IndependenceOverFunctionFields ∧ Grothen"
+      },
+      {
+        "name": "Results.ramanujan",
+        "challenge_lines": [
+          37730,
+          37731
+        ],
+        "sig_chars": 47,
+        "is_type_of_alias": true,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {},
+        "has_existential_or_nonempty": false,
+        "has_universal": false,
+        "has_conjunction": false,
+        "direct_custom_refs_count": 0,
+        "transitive_custom_defs_count": 0,
+        "custom_top_namespaces": [],
+        "faithfulness_tier": "TIER_B_ALIAS_OR_CONJUNCTION",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 288,
+          "snippet_preview": "theorem ramanujan : type_of% @ramanujan_selberg := @ramanujan_selberg\ntheorem riemannForMotives : (type_of% @purity_and_riemann_hypothesis) ∧ (type_of% @galois_to_automorphic) ∧ type_of% @hasse_weil_smooth_proper := ⟨@purity_and_riemann_hypothesis, @galois_to_automorphic, @hasse_weil_smooth_proper⟩\ntheorem automorphyOfMotives : (type_of% @galois_to_automorphic) ∧ type_of% @hasse_weil_smooth_proper := ⟨@galois_to_automorphic, @hasse_weil_smooth_proper⟩\ntheorem grandRiemann : (type_of% @riemann_hypothesis_standard_and_pairs) ∧ type_of% @riemann_hypothesis_automorphic_and_sato_tate := ⟨@riemann_h"
+        },
+        "signature_excerpt": "theorem ramanujan : type_of% @ramanujan_selberg"
+      },
+      {
+        "name": "Results.riemannForMotives",
+        "challenge_lines": [
+          37732,
+          37733
+        ],
+        "sig_chars": 142,
+        "is_type_of_alias": true,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {},
+        "has_existential_or_nonempty": false,
+        "has_universal": false,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 0,
+        "transitive_custom_defs_count": 0,
+        "custom_top_namespaces": [],
+        "faithfulness_tier": "TIER_B_ALIAS_OR_CONJUNCTION",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 289,
+          "snippet_preview": "theorem riemannForMotives : (type_of% @purity_and_riemann_hypothesis) ∧ (type_of% @galois_to_automorphic) ∧ type_of% @hasse_weil_smooth_proper := ⟨@purity_and_riemann_hypothesis, @galois_to_automorphic, @hasse_weil_smooth_proper⟩\ntheorem automorphyOfMotives : (type_of% @galois_to_automorphic) ∧ type_of% @hasse_weil_smooth_proper := ⟨@galois_to_automorphic, @hasse_weil_smooth_proper⟩\ntheorem grandRiemann : (type_of% @riemann_hypothesis_standard_and_pairs) ∧ type_of% @riemann_hypothesis_automorphic_and_sato_tate := ⟨@riemann_hypothesis_standard_and_pairs, @riemann_hypothesis_automorphic_and_sato"
+        },
+        "signature_excerpt": "theorem riemannForMotives : (type_of% @purity_and_riemann_hypothesis) ∧ (type_of% @galois_to_automorphic) ∧ type_of% @hasse_weil_smooth_proper"
+      },
+      {
+        "name": "Results.automorphyOfMotives",
+        "challenge_lines": [
+          37734,
+          37735
+        ],
+        "sig_chars": 100,
+        "is_type_of_alias": true,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {},
+        "has_existential_or_nonempty": false,
+        "has_universal": false,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 0,
+        "transitive_custom_defs_count": 0,
+        "custom_top_namespaces": [],
+        "faithfulness_tier": "TIER_B_ALIAS_OR_CONJUNCTION",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 290,
+          "snippet_preview": "theorem automorphyOfMotives : (type_of% @galois_to_automorphic) ∧ type_of% @hasse_weil_smooth_proper := ⟨@galois_to_automorphic, @hasse_weil_smooth_proper⟩\ntheorem grandRiemann : (type_of% @riemann_hypothesis_standard_and_pairs) ∧ type_of% @riemann_hypothesis_automorphic_and_sato_tate := ⟨@riemann_hypothesis_standard_and_pairs, @riemann_hypothesis_automorphic_and_sato_tate⟩\ntheorem eigenvalueOneQuarter : (type_of% @eigenvalue_one_quarter_implies_artin) ∧ type_of% @artin_type_implies_artin := ⟨@eigenvalue_one_quarter_implies_artin, @artin_type_implies_artin⟩\n\nend Results"
+        },
+        "signature_excerpt": "theorem automorphyOfMotives : (type_of% @galois_to_automorphic) ∧ type_of% @hasse_weil_smooth_proper"
+      },
+      {
+        "name": "Results.grandRiemann",
+        "challenge_lines": [
+          37736,
+          37737
+        ],
+        "sig_chars": 129,
+        "is_type_of_alias": true,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": true,
+        "mathlib_canonical_hits": {},
+        "has_existential_or_nonempty": false,
+        "has_universal": false,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 0,
+        "transitive_custom_defs_count": 0,
+        "custom_top_namespaces": [],
+        "faithfulness_tier": "TIER_B_ALIAS_OR_CONJUNCTION",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 291,
+          "snippet_preview": "theorem grandRiemann : (type_of% @riemann_hypothesis_standard_and_pairs) ∧ type_of% @riemann_hypothesis_automorphic_and_sato_tate := ⟨@riemann_hypothesis_standard_and_pairs, @riemann_hypothesis_automorphic_and_sato_tate⟩\ntheorem eigenvalueOneQuarter : (type_of% @eigenvalue_one_quarter_implies_artin) ∧ type_of% @artin_type_implies_artin := ⟨@eigenvalue_one_quarter_implies_artin, @artin_type_implies_artin⟩\n\nend Results"
+        },
+        "signature_excerpt": "theorem grandRiemann : (type_of% @riemann_hypothesis_standard_and_pairs) ∧ type_of% @riemann_hypothesis_automorphic_and_sato_tate"
+      },
+      {
+        "name": "Results.eigenvalueOneQuarter",
+        "challenge_lines": [
+          37738,
+          37752
+        ],
+        "sig_chars": 116,
+        "is_type_of_alias": true,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {},
+        "has_existential_or_nonempty": false,
+        "has_universal": false,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 0,
+        "transitive_custom_defs_count": 0,
+        "custom_top_namespaces": [],
+        "faithfulness_tier": "TIER_B_ALIAS_OR_CONJUNCTION",
+        "solution_location": {
+          "file": "Results/Main.lean",
+          "line": 292,
+          "snippet_preview": "theorem eigenvalueOneQuarter : (type_of% @eigenvalue_one_quarter_implies_artin) ∧ type_of% @artin_type_implies_artin := ⟨@eigenvalue_one_quarter_implies_artin, @artin_type_implies_artin⟩\n\nend Results"
+        },
+        "signature_excerpt": "theorem eigenvalueOneQuarter : (type_of% @eigenvalue_one_quarter_implies_artin) ∧ type_of% @artin_type_implies_artin"
+      },
+      {
+        "name": "Results.points_are_zeros_definition",
+        "challenge_lines": [
+          37753,
+          37754
+        ],
+        "sig_chars": 228,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {},
+        "has_existential_or_nonempty": true,
+        "has_universal": false,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 4,
+        "transitive_custom_defs_count": 90,
+        "custom_top_namespaces": [
+          "GaussianFoundations",
+          "MainClauses"
+        ],
+        "faithfulness_tier": "TIER_C_CUSTOM_MODEL_EXISTENTIAL_OR_INTERFACE",
+        "solution_location": {
+          "file": "Results/Definitions.lean",
+          "line": 59,
+          "snippet_preview": "theorem points_are_zeros_definition : GaussianFoundations.Points.PointsAreZeros ∧ GaussianFoundations.Points.ZerosArePoints ∧ GaussianFoundations.Points.HardExampleExists ∧ MainClauses.ArithmeticGeometry.Zeros.PresentationsExist :=\n  ⟨GaussianFoundations.Points.main.1, GaussianFoundations.Points.main.2.1, GaussianFoundations.Points.main.2.2, MainClauses.ArithmeticGeometry.Zeros.presentationsExist_holds⟩\n\ntheorem shtukas_definition : AbelianMotives.Shtukas ∧ ∀ B : AbelianMotives.Base, (type_of% (GaussianFoundations.Crossings.κ_spec B.R.curve)) ∧ B.R.curve.square.thin.NeBot :=\n  ⟨AbelianMotives."
+        },
+        "signature_excerpt": "theorem points_are_zeros_definition : GaussianFoundations.Points.PointsAreZeros ∧ GaussianFoundations.Points.ZerosArePoints ∧ GaussianFoundations.Points.HardExampleExists ∧ MainClauses.ArithmeticGeometry.Zeros.PresentationsExist"
+      },
+      {
+        "name": "Results.shtukas_definition",
+        "challenge_lines": [
+          37755,
+          37756
+        ],
+        "sig_chars": 170,
+        "is_type_of_alias": true,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {},
+        "has_existential_or_nonempty": false,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 2,
+        "transitive_custom_defs_count": 119,
+        "custom_top_namespaces": [
+          "AbelianMotives",
+          "GaussianFoundations"
+        ],
+        "faithfulness_tier": "TIER_B_ALIAS_OR_CONJUNCTION",
+        "solution_location": {
+          "file": "Results/Definitions.lean",
+          "line": 62,
+          "snippet_preview": "theorem shtukas_definition : AbelianMotives.Shtukas ∧ ∀ B : AbelianMotives.Base, (type_of% (GaussianFoundations.Crossings.κ_spec B.R.curve)) ∧ B.R.curve.square.thin.NeBot :=\n  ⟨AbelianMotives.shtukas, fun B => ⟨GaussianFoundations.Crossings.κ_spec B.R.curve, inferInstance⟩⟩\n\ntheorem periodRings : MainClauses.ArithmeticGeometry.Ring.Rings ∧ MainClauses.ArithmeticGeometry.Ring.Functors := ⟨MainClauses.ArithmeticGeometry.Ring.rings, MainClauses.ArithmeticGeometry.Ring.functors⟩\n\nend Results"
+        },
+        "signature_excerpt": "theorem shtukas_definition : AbelianMotives.Shtukas ∧ ∀ B : AbelianMotives.Base, (type_of% (GaussianFoundations.Crossings.κ_spec B.R.curve)) ∧ B.R.curve.square.thin.NeBot"
+      },
+      {
+        "name": "Results.periodRings",
+        "challenge_lines": [
+          37757,
+          37769
+        ],
+        "sig_chars": 110,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {},
+        "has_existential_or_nonempty": false,
+        "has_universal": false,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 2,
+        "transitive_custom_defs_count": 85,
+        "custom_top_namespaces": [
+          "MainClauses"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Definitions.lean",
+          "line": 65,
+          "snippet_preview": "theorem periodRings : MainClauses.ArithmeticGeometry.Ring.Rings ∧ MainClauses.ArithmeticGeometry.Ring.Functors := ⟨MainClauses.ArithmeticGeometry.Ring.rings, MainClauses.ArithmeticGeometry.Ring.functors⟩\n\nend Results"
+        },
+        "signature_excerpt": "theorem periodRings : MainClauses.ArithmeticGeometry.Ring.Rings ∧ MainClauses.ArithmeticGeometry.Ring.Functors"
+      },
+      {
+        "name": "Results.arthurForm",
+        "challenge_lines": [
+          37770,
+          37774
+        ],
+        "sig_chars": 607,
+        "is_type_of_alias": true,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {
+          "NumberField": 2,
+          "IsDedekindDomain": 1
+        },
+        "has_existential_or_nonempty": true,
+        "has_universal": true,
+        "has_conjunction": true,
+        "direct_custom_refs_count": 5,
+        "transitive_custom_defs_count": 15,
+        "custom_top_namespaces": [
+          "ArthurParameters",
+          "IsDedekindDomain",
+          "SectionsAndComplements"
+        ],
+        "faithfulness_tier": "TIER_B_ALIAS_OR_CONJUNCTION",
+        "solution_location": {
+          "file": "Results/Beyond.lean",
+          "line": 9,
+          "snippet_preview": "theorem arthurForm : ArthurParameters.ArthurRamanujanSplitReductive ∧ SectionsAndComplements.Close.SplitReductiveGroups.Result ∧ ∀ (ι : Type) [Fintype ι] [DecidableEq ι] (C : ArthurParameters.Cartan ι),\n    (∃ (n : Type) (_ : Fintype n) (_ : DecidableEq n), Nonempty (ArthurParameters.Chevalley C n)) ∧ (type_of% (ArthurParameters.DualLieAlgebra.exists_dual C)) ∧\n    ∀ (n E : Type) [Fintype n] [DecidableEq n] [Field E] [NumberField E] (G : ArthurParameters.Chevalley C n) (v : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers E))\n      (g : ι → ℂˣ), (∀ i, ‖(g i : ℂ)‖ = 1) → G.InSpect"
+        },
+        "signature_excerpt": "theorem arthurForm : ArthurParameters.ArthurRamanujanSplitReductive ∧ SectionsAndComplements.Close.SplitReductiveGroups.Result ∧ ∀ (ι : Type) [Fintype ι] [DecidableEq ι] (C : ArthurParameters.Cartan ι),\n    (∃ (n : Type) (_ : Fintype n) (_ : DecidableEq n), Nonempty (ArthurParameters.Chevalley C n)) ∧ (type_of% (ArthurParameters.DualLieAlgebra.exists_dual C)) ∧\n    ∀ (n E : Type) [Fintype n] [DecidableEq n] [Field E] [NumberField E] (G : ArthurPa"
+      },
+      {
+        "name": "Results.genericTempered",
+        "challenge_lines": [
+          37775,
+          37779
+        ],
+        "sig_chars": 69,
+        "is_type_of_alias": false,
+        "alias_targets": [],
+        "has_root_RiemannHypothesis": false,
+        "mathlib_canonical_hits": {},
+        "has_existential_or_nonempty": false,
+        "has_universal": false,
+        "has_conjunction": false,
+        "direct_custom_refs_count": 1,
+        "transitive_custom_defs_count": 9,
+        "custom_top_namespaces": [
+          "ArthurParameters"
+        ],
+        "faithfulness_tier": "TIER_D_CUSTOM_ABSTRACTED_REQUIRES_DEF_AUDIT",
+        "solution_location": {
+          "file": "Results/Beyond.lean",
+          "line": 15,
+          "snippet_preview": "theorem genericTempered : ArthurParameters.GenericIwahoriTemperedness := ArthurParameters.generic_tempered_of_iwahori_fixed\n\nend Results"
+        },
+        "signature_excerpt": "theorem genericTempered : ArthurParameters.GenericIwahoriTemperedness"
+      }
+    ]
+  },
+  "repo_wide_anticheat_including_challenge": {
+    "sorry": 516
+  },
+  "repo_wide_anticheat_excluding_challenge": {},
+  "challenge_anticheat_hits": {
+    "sorry": 516
+  },
+  "anticheat_sample_files": {
+    "sorry": [
+      "Challenge.lean"
+    ]
+  }
+}

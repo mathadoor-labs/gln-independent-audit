@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ruff_cache/
+*.aux
+*.log
+*.out
+*.toc
+*.ndjson
+external/
+cone_gln_riemann/
+tools/

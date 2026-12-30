@@ -1,0 +1,132 @@
+{
+  "upstream_mathematical_lineage": {
+    "attribution_model": "three-layer-academic",
+    "no_priority_claim_statement": "This PBOM v1.2.0 manifest documents a scoped, read-only independent audit, minimal-cone isolation, statement-faithfulness classification, and multi-checker kernel verification of constantterm/gln@9924a353b78b. Zero mathematical priority or formalization authorship is claimed over Layer 1 classical mathematics or Layer 2 upstream Lean 4 formalizations.",
+    "citation_provenance_warning": "All Layer 1 bibliographic records below were verified against primary publisher/registry metadata (Crossref, arXiv, Zenodo, and GitHub commit hashes). Inline comments in upstream Lean files are not treated as authoritative bibliographic sources.",
+    "layer1_original_mathematics": [
+      {
+        "title": "Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse",
+        "authors": [
+          "Bernhard Riemann"
+        ],
+        "year": 1859,
+        "publication_venue": "Monatsberichte der Königlichen Preußischen Akademie der Wissenschaften zu Berlin",
+        "citation_verified_via": "Classical historical primary record (Nov 1859)",
+        "role_in_proof": "Formulation of the Riemann hypothesis (_root_.RiemannHypothesis) for the Riemann zeta function"
+      },
+      {
+        "title": "Problems in the theory of automorphic forms",
+        "authors": [
+          "Robert P. Langlands"
+        ],
+        "year": 1970,
+        "doi": "10.1007/BFb0079065",
+        "publication_venue": "Lecture Notes in Mathematics 170, Springer",
+        "citation_verified_via": "Crossref DOI 10.1007/BFb0079065",
+        "role_in_proof": "Langlands reciprocity and functoriality program for GL_n"
+      },
+      {
+        "title": "On the estimation of Fourier coefficients of modular forms",
+        "authors": [
+          "Atle Selberg"
+        ],
+        "year": 1965,
+        "doi": "10.1090/pspum/008/0182610",
+        "publication_venue": "Proceedings of Symposia in Pure Mathematics, Vol. VIII, AMS",
+        "citation_verified_via": "Crossref DOI 10.1090/pspum/008/0182610",
+        "role_in_proof": "Selberg eigenvalue 1/4 conjecture for congruence subgroups"
+      },
+      {
+        "title": "Nilpotent connections and the monodromy theorem: Applications of a result of Turrittin",
+        "authors": [
+          "Nicholas M. Katz"
+        ],
+        "year": 1970,
+        "doi": "10.1007/BF02684688",
+        "publication_venue": "Publications Mathématiques de l'IHÉS 39",
+        "citation_verified_via": "Crossref DOI 10.1007/BF02684688",
+        "role_in_proof": "Grothendieck-Katz p-curvature conjecture"
+      },
+      {
+        "title": "Geometric Galois representations",
+        "authors": [
+          "Jean-Marc Fontaine",
+          "Barry Mazur"
+        ],
+        "year": 1995,
+        "publication_venue": "Elliptic Curves, Modular Forms, & Fermat's Last Theorem (Hong Kong, 1993), International Press",
+        "citation_verified_via": "Primary conference volume record (1995)",
+        "role_in_proof": "Fontaine-Mazur conjecture on geometric l-adic Galois representations"
+      }
+    ],
+    "layer2_formalization_and_audits": [
+      {
+        "role": "proof_discovery_and_formalization",
+        "authors": [
+          "Anonymous (constantterm)"
+        ],
+        "repository_url": "https://github.com/constantterm/gln",
+        "pinned_commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+        "spdx_id": "Apache-2.0",
+        "notes": "Upstream 129,497-file Lean v4.34.1 / Mathlib d13f23b7 formalization claiming Langlands reciprocity for GL_n, Riemann/Grand Riemann hypotheses, Grothendieck section conjecture, and Grothendieck-Katz p-curvature; comparator.json sets enable_nanoda=false."
+      },
+      {
+        "role": "independent_audit",
+        "authors": [
+          "Andrew V. Sutherland",
+          "Levent Alpöge et al."
+        ],
+        "automated_assistants": [
+          "Claude"
+        ],
+        "repository_url": "https://github.com/AndrewVSutherland/alpoge-anon-claude",
+        "pinned_commit": "d4095ece07abc1a29b3b774a14932f72dc158b13",
+        "spdx_id": "Apache-2.0",
+        "notes": "Forensic cross-lineage baseline: shares exact Lean v4.34.1 toolchain, 9/9 bit-identical lake-manifest.json package pins (Mathlib d13f23b7), and 4 bit-identical Lean source blobs with constantterm/gln."
+      },
+      {
+        "role": "formal_rewrite",
+        "authors": [
+          "Luke Sernau"
+        ],
+        "automated_assistants": [
+          "Claude"
+        ],
+        "repository_url": "https://github.com/lsernau/abc-lean",
+        "pinned_commit": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+        "spdx_id": "Apache-2.0",
+        "notes": "Apples-to-apples baseline for Theorems.Riemann (542 files, 101,270 LOC, Lean v4.36.0) compared directly against constantterm/gln's 649-file (74,580 LOC) GaussianFoundations.Main.riemann cone."
+      },
+      {
+        "role": "library_foundation",
+        "authors": [
+          "The Mathlib Community"
+        ],
+        "repository_url": "https://github.com/leanprover-community/mathlib4",
+        "pinned_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+        "spdx_id": "Apache-2.0",
+        "notes": "Provides canonical _root_.RiemannHypothesis, DirichletCharacter, UpperHalfPlane, Laplacian, NumberField, Scheme, and PowerSeries definitions."
+      }
+    ],
+    "layer3_extraction_and_verification_scope": {
+      "scope_summary": "Independent minimal-cone extraction (649/129,497 files = 0.50%, -99.50%), 3-stratum statement-faithfulness classification of all 29 Results.* targets in Challenge.lean, complete 3-way git-blob forensic cross-lineage audit, and local multi-checker verification closing comparator.json's enable_nanoda=false gap.",
+      "extraction_method": "Exact transitive BFS import-cone extraction from GaussianModel.Foundations.RiemannHypothesisAndCodes with byte-identical SHA-256 verification and zero upstream redistribution.",
+      "checker_families_count": 3,
+      "statement_audit_method": "Full-AST/regex declaration-graph parsing of Challenge.lean (37,779 lines, 5,136 pre-Results decls) combined with manual line-anchored semantic inspection of flagship classical predicates.",
+      "upstream_bytes_mutated": 0
+    }
+  },
+  "conflict_of_interest_disclosure": {
+    "has_conflict_of_interest": false,
+    "statement": "Independent self-funded research; no financial, employment, or commercial affiliation with the authors of constantterm/gln, alpoge-anon-claude, abc-lean, or any AI vendor.",
+    "funding_sources": [
+      "Self-funded independent research"
+    ],
+    "commercial_affiliations": [
+      "None"
+    ],
+    "ai_vendor_affiliations": [
+      "None"
+    ]
+  }
+}

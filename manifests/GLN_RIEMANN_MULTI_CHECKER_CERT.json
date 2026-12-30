@@ -1,0 +1,181 @@
+{
+  "certificate_type": "CONSTANTTERM_GLN_RIEMANN_MINIMAL_CONE_MULTI_CHECKER_AND_PBOM_V1_2_0",
+  "generated_utc": "2026-12-30T10:28:10Z",
+  "host": {
+    "os": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "arch": "x86_64",
+    "cpu_count": 24,
+    "gpu_vram_used_mib": 0
+  },
+  "upstream": {
+    "repo": "constantterm/gln",
+    "commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+    "license": "Apache-2.0",
+    "post_verify_immutability": {
+      "repo": "constantterm/gln",
+      "git_head": "9924a353b78b2920c20fdf585ae0e302d6206451",
+      "git_status_porcelain": "",
+      "zero_byte_mutation_verified": true,
+      "checked_utc": "2026-12-30T10:28:10Z"
+    }
+  },
+  "cone": {
+    "root_module": "GaussianModel.Foundations.RiemannHypothesisAndCodes",
+    "certified_declarations": [
+      "GaussianFoundations.Main.riemann",
+      "GaussianFoundations.Main.hecke",
+      "GaussianFoundations.Main.hecke_ideles",
+      "GaussianFoundations.Main.hecke_line",
+      "GaussianFoundations.Main.primeSums"
+    ],
+    "exact_mathlib_root_RiemannHypothesis_identity": true,
+    "lean_toolchain": "leanprover/lean4:v4.34.1",
+    "source_file_count": 649
+  },
+  "export": {
+    "exporter_binary": "<HOME>/Desktop/Riemann/26_constantterm_gln_audit/tools/lean4export_v434/.lake/build/bin/lean4export",
+    "bytes": 1410658854,
+    "lines": 25854107,
+    "declarations_exported": 118226,
+    "non_quot_declarations_exported": 118222,
+    "quot_declarations_exported": 4,
+    "decl_counts_by_kind": {
+      "axiom": 3,
+      "def": 21062,
+      "thm": 95291,
+      "opaque": 55,
+      "quot": 4,
+      "inductive": 1811,
+      "ctor": 0,
+      "recursor": 0
+    },
+    "sha256": "18e1d51d8d4206b657398def4f4a29b2a9e080936a51c691e40749d3604e1704",
+    "elapsed_s": 42.87
+  },
+  "multi_checker": {
+    "checkers_passed": "7/7",
+    "all_passed": true,
+    "nanoda_gap_closed": true,
+    "axioms_observed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "standard_axioms_only": true,
+    "checkers": {
+      "lean4_v4_34_1": {
+        "checker_family": "lean4-cpp",
+        "binary": "<HOME>/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean",
+        "binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+        "rc": 0,
+        "status": "PASS",
+        "elapsed_s": 3.04,
+        "peak_rss_mib": 7162.2,
+        "axioms_by_declaration": {
+          "GaussianFoundations.Main.riemann": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianFoundations.Main.hecke": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianFoundations.Main.hecke_ideles": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianFoundations.Main.hecke_line": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianFoundations.Main.primeSums": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "observed_axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "standard_axioms_only": true,
+        "exact_mathlib_root_RiemannHypothesis_identity": true
+      },
+      "leanchecker_fresh_v4_34_1": {
+        "checker_family": "lean4-cpp-fresh",
+        "binary": "<HOME>/.elan/toolchains/leanprover--lean4---v4.34.1/bin/leanchecker",
+        "binary_sha256": "ccef1bfe9bfeecea65137d94a69033c1a89f360711f50fa3178e7ba3e696fcbe",
+        "rc": 0,
+        "status": "PASS",
+        "elapsed_s": 1228.7,
+        "peak_rss_mib": 8964.64,
+        "stdout_tail": "",
+        "stderr_tail": ""
+      },
+      "leanchecker_from_export": {
+        "checker_family": "lean4-cpp-export",
+        "binary": "<HOME>/.elan/toolchains/leanprover--lean4---v4.36.0/bin/leanchecker",
+        "binary_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798",
+        "rc": 0,
+        "status": "PASS",
+        "elapsed_s": 189.97,
+        "peak_rss_mib": 2047.86,
+        "stdout_tail": "Lean default kernel accepts the solution",
+        "stderr_tail": ""
+      },
+      "leanchecker_paranoid": {
+        "checker_family": "lean4-cpp-paranoid",
+        "binary": "<HOME>/.elan/toolchains/leanprover--lean4---v4.36.0/bin/leanchecker-paranoid",
+        "binary_sha256": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6",
+        "rc": 0,
+        "status": "PASS",
+        "elapsed_s": 237.77,
+        "peak_rss_mib": 2375.48,
+        "stdout_tail": "Lean default kernel accepts the solution",
+        "stderr_tail": ""
+      },
+      "nanoda_rust": {
+        "checker_family": "rust-nanoda",
+        "binary": "<HOME>/.elan/toolchains/leanprover--lean4---v4.36.0/bin/nanoda_bin",
+        "binary_sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8",
+        "rc": 0,
+        "status": "PASS",
+        "elapsed_s": 136.89,
+        "peak_rss_mib": 1414.61,
+        "stdout_tail": "",
+        "stderr_tail": ""
+      },
+      "con_leche_verified": {
+        "checker_family": "formally-verified-con-leche",
+        "binary": "<HOME>/.elan/toolchains/leanprover--lean4---v4.36.0/bin/con-leche",
+        "binary_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193",
+        "rc": 0,
+        "status": "PASS",
+        "elapsed_s": 44.77,
+        "peak_rss_mib": 2073.83,
+        "stdout_tail": "con-leche: accepted 118222 declarations (--verified)",
+        "stderr_tail": "con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)",
+        "accepted_non_quot_declarations": 118222,
+        "matches_export_non_quot_count": true
+      },
+      "con_ron_verified": {
+        "checker_family": "formally-verified-con-ron",
+        "binary": "<HOME>/.elan/toolchains/leanprover--lean4---v4.36.0/bin/con-ron",
+        "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+        "rc": 0,
+        "status": "PASS",
+        "elapsed_s": 96.22,
+        "peak_rss_mib": 3792.68,
+        "stdout_tail": "con-ron: accepted 118222 declarations (--verified)",
+        "stderr_tail": "con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)",
+        "accepted_non_quot_declarations": 118222,
+        "matches_export_non_quot_count": true
+      }
+    }
+  }
+}
