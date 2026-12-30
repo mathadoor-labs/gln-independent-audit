@@ -1,5 +1,7 @@
 # Independent Audit of `constantterm/gln`: Statement-Faithfulness Stratification, Forensic Cross-Lineage Analysis, and Multi-Checker Certification of Its 649-File Riemann Hypothesis Cone
 
+[![DOI (Concept — Always Latest)](https://zenodo.org/badge/DOI/10.5281/zenodo.25795464.svg)](https://doi.org/10.5281/zenodo.25795464)
+[![Zenodo v1.0.0](https://img.shields.io/badge/Zenodo%20v1.0.0-10.5281%2Fzenodo.25795465-blue.svg)](https://doi.org/10.5281/zenodo.25795465)
 [![PBOM Standard (Concept DOI)](https://img.shields.io/badge/PBOM%20Standard-10.5281%2Fzenodo.25561538-teal)](https://doi.org/10.5281/zenodo.25561538)
 [![PBOM v1.2.0 CI](https://img.shields.io/badge/PBOM-v1.2.0%20Draft%202020--12-blue)](schemas/pbom_schema_v1_2.json)
 [![Checkers: 7/7 PASS](https://img.shields.io/badge/Cone%20Checkers-7%2F7%20PASS%20(incl.%20con--ron%20%26%20nanoda)-brightgreen)](manifests/GLN_RIEMANN_MULTI_CHECKER_CERT.json)
@@ -47,6 +49,24 @@
 
 ```bash
 sha256sum -c SHA256SUMS.txt && python3 scripts/verify_gln_paper_numbers.py --require-cert
+```
+
+## Citation
+
+To always resolve to the latest version of this audit monograph and artifact bundle, please cite the **Zenodo Concept DOI** (`10.5281/zenodo.25795464`); for exact archival reproducibility of release `v1.0.0`, reference version DOI `10.5281/zenodo.25795465` (see [`CITATION.cff`](./CITATION.cff)):
+
+```bibtex
+@misc{aksoy2026glnaudit,
+  author       = {Aksoy, Kas{\i}m Emre},
+  title        = {Independent Audit of constantterm/gln: Statement-Faithfulness Stratification of All 29 Headline Theorems, Forensic Cross-Lineage Analysis, and Multi-Checker Certification of Its 649-File Riemann Hypothesis Cone in Lean 4},
+  year         = {2026},
+  month        = dec,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25795464},
+  url          = {https://doi.org/10.5281/zenodo.25795464},
+  note         = {Concept DOI (always resolves to latest release); Version 1.0.0 DOI: 10.5281/zenodo.25795465}
+}
 ```
 
 ## Licensing & Attribution
