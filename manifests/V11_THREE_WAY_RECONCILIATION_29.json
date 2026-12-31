@@ -1,0 +1,1284 @@
+{
+  "report_id": "V11_THREE_WAY_RECONCILIATION_29",
+  "scanner_version": "1.1.0",
+  "generated_utc": "2026-12-30T23:08:15Z",
+  "challenge_sha256": "7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d",
+  "sources": {
+    "mathadoor_labs_v1_0": "GLN_STATEMENT_FAITHFULNESS_AUDIT.json (commit 9924a353b78b)",
+    "mathadoor_labs_v1_1": "v1_1_synthesis/scanner_v11/01_gln_statement_faithfulness_auditor_v1_1.py",
+    "issue_179_LostInIntrospection": "lean4export-dag Stage 2 DuckDB (commit 2e2c0bfdd88e, identical Challenge.lean SHA-256)",
+    "issue_235_Anuja_Khatri": "consilience-gln-statement-map (commit 9924a353b78b)"
+  },
+  "summary": {
+    "headlines_reconciled": 29,
+    "exact_direct_name_matches_v11_body_vs_235": 28,
+    "exact_llc_guard_matches_v11_vs_235": 29,
+    "total_llc_guard_clauses_v11": 15,
+    "total_llc_guard_clauses_235": 15,
+    "union_non_results_reached_v11_body": 3432,
+    "union_non_results_reached_v11_full": 4029,
+    "union_non_results_reached_235_reported": 3416,
+    "union_body_vs_235_delta_pct": 0.47,
+    "headlines_179_noncomp_ge_235": 17,
+    "headlines_179_noncomp_lt_235_struct_barrier": 12,
+    "sum_v10_transitive": 5560,
+    "sum_v11_body_reached": 15925,
+    "sum_v11_full_reached": 18454,
+    "sum_179_raw_cone": 26453,
+    "sum_179_non_comp_cone": 16336,
+    "sum_179_mathlib_leaves": 32046,
+    "sum_235_reached": 16538,
+    "discrepancy_flags_count": 18,
+    "discrepancy_flags": [
+      {
+        "headline": "Results.cusp_forms_are_covers",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=448_between_no_struct=227_and_#235=598"
+        ]
+      },
+      {
+        "headline": "Results.ramanujan_selberg",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=112_between_no_struct=52_and_#235=404"
+        ]
+      },
+      {
+        "headline": "Results.base_change_induction_strong_artin",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=500_between_no_struct=264_and_#235=835"
+        ]
+      },
+      {
+        "headline": "Results.eigenvalue_one_quarter_implies_artin",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=132_between_no_struct=107_and_#235=447"
+        ]
+      },
+      {
+        "headline": "Results.cusp_forms_equiv_irreducible_representations",
+        "flags": [
+          "DOT_OR_NESTED_OPEN_GAIN:+8_direct_refs_over_#235",
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=464_between_no_struct=275_and_#235=858"
+        ]
+      },
+      {
+        "headline": "Results.functoriality_all_representations",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=1311_between_no_struct=857_and_#235=1361"
+        ]
+      },
+      {
+        "headline": "Results.galois_to_automorphic",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=357_between_no_struct=94_and_#235=634"
+        ]
+      },
+      {
+        "headline": "Results.riemann_hypothesis_automorphic_and_sato_tate",
+        "flags": [
+          "DOT_OR_NESTED_OPEN_GAIN:+1_direct_refs_over_#235"
+        ]
+      },
+      {
+        "headline": "Results.automorphic_to_galois",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=679_between_no_struct=369_and_#235=794"
+        ]
+      },
+      {
+        "headline": "Results.artin_type_implies_artin",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=516_between_no_struct=267_and_#235=571"
+        ]
+      },
+      {
+        "headline": "Results.section_conjecture_theorem",
+        "flags": [
+          "DOT_OR_NESTED_OPEN_GAIN:+1_direct_refs_over_#235"
+        ]
+      },
+      {
+        "headline": "Results.p_curvature_theorem",
+        "flags": [
+          "IMPLICIT_TYPECLASS_AND_DOT_GAP:#235=24_vs_#179_noncomp=147"
+        ]
+      },
+      {
+        "headline": "Results.ramanujan",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=112_between_no_struct=52_and_#235=405"
+        ]
+      },
+      {
+        "headline": "Results.automorphyOfMotives",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=987_between_no_struct=466_and_#235=1040"
+        ]
+      },
+      {
+        "headline": "Results.eigenvalueOneQuarter",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=568_between_no_struct=319_and_#235=772"
+        ]
+      },
+      {
+        "headline": "Results.shtukas_definition",
+        "flags": [
+          "INTERNAL_179_VERDICT_NOTE:body_non_standard_vs_stratum3_faithful_to_classical"
+        ]
+      },
+      {
+        "headline": "Results.arthurForm",
+        "flags": [
+          "DOT_OR_NESTED_OPEN_GAIN:+1_direct_refs_over_#235",
+          "IMPLICIT_TYPECLASS_AND_DOT_GAP:#235=11_vs_#179_noncomp=48"
+        ]
+      },
+      {
+        "headline": "Results.genericTempered",
+        "flags": [
+          "IMPLICIT_TYPECLASS_AND_DOT_GAP:#235=5_vs_#179_noncomp=41"
+        ]
+      }
+    ],
+    "methodological_delta_explanation": {
+      "stage2_179_raw_vs_noncomp": "Raw Cone minus Non-Comp Cone isolates compiler-generated auxiliaries (.mk constructors, field projections, .rec/.recOn recursors, ._proof_* / _match_* helpers) emitted by Lean 4 during .olean elaboration.",
+      "stage2_179_noncomp_gt_text_235_on_17_headlines": "On 17/29 headlines (e.g. words, riemann_hypothesis_standard_and_pairs, section_conjecture_theorem, p_curvature_theorem, arthurForm, genericTempered), compiled Stage 2 Non-Comp Cone exceeds text-parsed counts because Lean elaborates implicit typeclass instances (299 explicit + deriving), structure projections, and dot-notation methods (e.g. G.Ramanujan in genericTempered: #235=5, v1.1-full=29, #179-NC=41).",
+      "stage2_179_noncomp_lt_text_235_on_12_headlines_structure_barrier": "On 12/29 headlines (e.g. ramanujan_selberg: #179-NC=112 vs #235=404 / v1.1=393; eigenvalue_one_quarter_implies_artin: #179-NC=132 vs #235=447 / v1.1=461; cusp_forms_equiv: #179-NC=464 vs #235=858 / v1.1=816), Prop-valued `structure` declarations (e.g. Eigen.OverField L22882, MaassFormsAdelic.Result L25007) act as inductive-type truncation barriers if a kernel statement-type DAG does not expand `inductive -> ctor (.mk)` edges: stopping static traversal at structure fields drops ramanujan_selberg to 52 and eigenvalue_one_quarter to 107 (strictly below #179-NC), proving why text-based traversal (#235/v1.1) and kernel export (#179) are strictly complementary.",
+      "v10_vs_v11": "v1.0.0 lacked noncomputable section tracking, per-segment end popping, Unicode identifiers, _root_. stripping, open/export tracking, and dot-notation, causing 12.29% (643/5,231) declaration resolution errors and severe transitive under-counting."
+    }
+  },
+  "headlines": [
+    {
+      "index": 1,
+      "headline": "Results.words",
+      "lines": "L37621-L37625",
+      "start_line": 37621,
+      "end_line": 37625,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 2
+      },
+      "v10_direct": 21,
+      "v10_transitive": 584,
+      "v11_direct_body": 22,
+      "v11_direct_full": 22,
+      "v11_reached_body_all": 979,
+      "v11_reached_body_non_results": 979,
+      "v11_reached_full_non_results": 1098,
+      "v11_reached_no_struct_fields": 690,
+      "ref179_raw_cone": 2530,
+      "ref179_non_comp_cone": 1372,
+      "ref179_mathlib_leaves": 2055,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 22,
+      "ref235_reached": 1021,
+      "ref235_llc_guards": 2,
+      "v11_llc_guards": 2,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [
+        "LocalCorrespondence.IsLocalLanglandsData"
+      ],
+      "deltas": {
+        "v11_body_minus_235_reached": -42,
+        "v11_full_minus_179_noncomp": -274,
+        "ref179_raw_minus_noncomp_compiler_aux": 1158,
+        "ref179_noncomp_minus_235_reached": 351
+      },
+      "flags": []
+    },
+    {
+      "index": 2,
+      "headline": "Results.cusp_forms_are_covers",
+      "lines": "L37627-L37628",
+      "start_line": 37627,
+      "end_line": 37628,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 1
+      },
+      "v10_direct": 4,
+      "v10_transitive": 164,
+      "v11_direct_body": 4,
+      "v11_direct_full": 4,
+      "v11_reached_body_all": 539,
+      "v11_reached_body_non_results": 539,
+      "v11_reached_full_non_results": 625,
+      "v11_reached_no_struct_fields": 227,
+      "ref179_raw_cone": 639,
+      "ref179_non_comp_cone": 448,
+      "ref179_mathlib_leaves": 967,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 4,
+      "ref235_reached": 598,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [
+        "AutomorphicRepresentation.Rep"
+      ],
+      "deltas": {
+        "v11_body_minus_235_reached": -59,
+        "v11_full_minus_179_noncomp": 177,
+        "ref179_raw_minus_noncomp_compiler_aux": 191,
+        "ref179_noncomp_minus_235_reached": -150
+      },
+      "flags": [
+        "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=448_between_no_struct=227_and_#235=598"
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "Results.ramanujan_selberg",
+      "lines": "L37630-L37632",
+      "start_line": 37630,
+      "end_line": 37632,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 3
+      },
+      "v10_direct": 8,
+      "v10_transitive": 232,
+      "v11_direct_body": 8,
+      "v11_direct_full": 8,
+      "v11_reached_body_all": 393,
+      "v11_reached_body_non_results": 393,
+      "v11_reached_full_non_results": 476,
+      "v11_reached_no_struct_fields": 52,
+      "ref179_raw_cone": 125,
+      "ref179_non_comp_cone": 112,
+      "ref179_mathlib_leaves": 570,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 8,
+      "ref235_reached": 404,
+      "ref235_llc_guards": 1,
+      "v11_llc_guards": 1,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [
+        "AutomorphicRepresentation.Rep"
+      ],
+      "deltas": {
+        "v11_body_minus_235_reached": -11,
+        "v11_full_minus_179_noncomp": 364,
+        "ref179_raw_minus_noncomp_compiler_aux": 13,
+        "ref179_noncomp_minus_235_reached": -292
+      },
+      "flags": [
+        "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=112_between_no_struct=52_and_#235=404"
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "Results.riemann_hypothesis_standard_and_pairs",
+      "lines": "L37634-L37637",
+      "start_line": 37634,
+      "end_line": 37637,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "_root_.RiemannHypothesis": 1,
+        "NumberField": 1
+      },
+      "v10_direct": 14,
+      "v10_transitive": 185,
+      "v11_direct_body": 14,
+      "v11_direct_full": 14,
+      "v11_reached_body_all": 327,
+      "v11_reached_body_non_results": 327,
+      "v11_reached_full_non_results": 387,
+      "v11_reached_no_struct_fields": 250,
+      "ref179_raw_cone": 541,
+      "ref179_non_comp_cone": 441,
+      "ref179_mathlib_leaves": 957,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 14,
+      "ref235_reached": 326,
+      "ref235_llc_guards": 1,
+      "v11_llc_guards": 1,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": 1,
+        "v11_full_minus_179_noncomp": -54,
+        "ref179_raw_minus_noncomp_compiler_aux": 100,
+        "ref179_noncomp_minus_235_reached": 115
+      },
+      "flags": []
+    },
+    {
+      "index": 5,
+      "headline": "Results.base_change_induction_strong_artin",
+      "lines": "L37639-L37641",
+      "start_line": 37639,
+      "end_line": 37641,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 2
+      },
+      "v10_direct": 10,
+      "v10_transitive": 198,
+      "v11_direct_body": 10,
+      "v11_direct_full": 10,
+      "v11_reached_body_all": 575,
+      "v11_reached_body_non_results": 575,
+      "v11_reached_full_non_results": 672,
+      "v11_reached_no_struct_fields": 264,
+      "ref179_raw_cone": 638,
+      "ref179_non_comp_cone": 500,
+      "ref179_mathlib_leaves": 1002,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 10,
+      "ref235_reached": 835,
+      "ref235_llc_guards": 2,
+      "v11_llc_guards": 2,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [
+        "LocalLanglandsTheory.Datum.IsLanglands"
+      ],
+      "deltas": {
+        "v11_body_minus_235_reached": -260,
+        "v11_full_minus_179_noncomp": 172,
+        "ref179_raw_minus_noncomp_compiler_aux": 138,
+        "ref179_noncomp_minus_235_reached": -335
+      },
+      "flags": [
+        "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=500_between_no_struct=264_and_#235=835"
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "Results.purity_and_riemann_hypothesis",
+      "lines": "L37643-L37645",
+      "start_line": 37643,
+      "end_line": 37645,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 2
+      },
+      "v10_direct": 8,
+      "v10_transitive": 350,
+      "v11_direct_body": 8,
+      "v11_direct_full": 8,
+      "v11_reached_body_all": 567,
+      "v11_reached_body_non_results": 567,
+      "v11_reached_full_non_results": 676,
+      "v11_reached_no_struct_fields": 281,
+      "ref179_raw_cone": 974,
+      "ref179_non_comp_cone": 571,
+      "ref179_mathlib_leaves": 1304,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 8,
+      "ref235_reached": 546,
+      "ref235_llc_guards": 1,
+      "v11_llc_guards": 1,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [
+        "MainClauses.ArithmeticGeometry.Model.Geometric"
+      ],
+      "deltas": {
+        "v11_body_minus_235_reached": 21,
+        "v11_full_minus_179_noncomp": 105,
+        "ref179_raw_minus_noncomp_compiler_aux": 403,
+        "ref179_noncomp_minus_235_reached": 25
+      },
+      "flags": []
+    },
+    {
+      "index": 7,
+      "headline": "Results.eigenvalue_one_quarter_implies_artin",
+      "lines": "L37647-L37648",
+      "start_line": 37647,
+      "end_line": 37648,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {},
+      "v10_direct": 8,
+      "v10_transitive": 259,
+      "v11_direct_body": 8,
+      "v11_direct_full": 8,
+      "v11_reached_body_all": 461,
+      "v11_reached_body_non_results": 461,
+      "v11_reached_full_non_results": 572,
+      "v11_reached_no_struct_fields": 107,
+      "ref179_raw_cone": 164,
+      "ref179_non_comp_cone": 132,
+      "ref179_mathlib_leaves": 545,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 8,
+      "ref235_reached": 447,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": 14,
+        "v11_full_minus_179_noncomp": 440,
+        "ref179_raw_minus_noncomp_compiler_aux": 32,
+        "ref179_noncomp_minus_235_reached": -315
+      },
+      "flags": [
+        "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=132_between_no_struct=107_and_#235=447"
+      ]
+    },
+    {
+      "index": 8,
+      "headline": "Results.cusp_forms_equiv_irreducible_representations",
+      "lines": "L37650-L37656",
+      "start_line": 37650,
+      "end_line": 37656,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 2
+      },
+      "v10_direct": 15,
+      "v10_transitive": 353,
+      "v11_direct_body": 30,
+      "v11_direct_full": 31,
+      "v11_reached_body_all": 816,
+      "v11_reached_body_non_results": 816,
+      "v11_reached_full_non_results": 1017,
+      "v11_reached_no_struct_fields": 275,
+      "ref179_raw_cone": 602,
+      "ref179_non_comp_cone": 464,
+      "ref179_mathlib_leaves": 891,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 23,
+      "ref235_reached": 858,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [
+        "LocalLanglandsTheory.Datum.IsLanglands",
+        "AutomorphicRepresentation.Rep"
+      ],
+      "deltas": {
+        "v11_body_minus_235_reached": -42,
+        "v11_full_minus_179_noncomp": 553,
+        "ref179_raw_minus_noncomp_compiler_aux": 138,
+        "ref179_noncomp_minus_235_reached": -394
+      },
+      "flags": [
+        "DOT_OR_NESTED_OPEN_GAIN:+8_direct_refs_over_#235",
+        "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=464_between_no_struct=275_and_#235=858"
+      ]
+    },
+    {
+      "index": 9,
+      "headline": "Results.functoriality_all_representations",
+      "lines": "L37658-L37659",
+      "start_line": 37658,
+      "end_line": 37659,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {},
+      "v10_direct": 11,
+      "v10_transitive": 463,
+      "v11_direct_body": 12,
+      "v11_direct_full": 12,
+      "v11_reached_body_all": 1214,
+      "v11_reached_body_non_results": 1214,
+      "v11_reached_full_non_results": 1330,
+      "v11_reached_no_struct_fields": 857,
+      "ref179_raw_cone": 2059,
+      "ref179_non_comp_cone": 1311,
+      "ref179_mathlib_leaves": 1688,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 12,
+      "ref235_reached": 1361,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [
+        "LocalLanglandsTheory.Datum.IsLanglands"
+      ],
+      "deltas": {
+        "v11_body_minus_235_reached": -147,
+        "v11_full_minus_179_noncomp": 19,
+        "ref179_raw_minus_noncomp_compiler_aux": 748,
+        "ref179_noncomp_minus_235_reached": -50
+      },
+      "flags": [
+        "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=1311_between_no_struct=857_and_#235=1361"
+      ]
+    },
+    {
+      "index": 10,
+      "headline": "Results.galois_to_automorphic",
+      "lines": "L37661-L37662",
+      "start_line": 37661,
+      "end_line": 37662,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 1
+      },
+      "v10_direct": 6,
+      "v10_transitive": 154,
+      "v11_direct_body": 6,
+      "v11_direct_full": 6,
+      "v11_reached_body_all": 659,
+      "v11_reached_body_non_results": 659,
+      "v11_reached_full_non_results": 744,
+      "v11_reached_no_struct_fields": 94,
+      "ref179_raw_cone": 550,
+      "ref179_non_comp_cone": 357,
+      "ref179_mathlib_leaves": 1055,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 6,
+      "ref235_reached": 634,
+      "ref235_llc_guards": 1,
+      "v11_llc_guards": 1,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [
+        "MainClauses.ArithmeticGeometry.Model.Isobaric"
+      ],
+      "deltas": {
+        "v11_body_minus_235_reached": 25,
+        "v11_full_minus_179_noncomp": 387,
+        "ref179_raw_minus_noncomp_compiler_aux": 193,
+        "ref179_noncomp_minus_235_reached": -277
+      },
+      "flags": [
+        "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=357_between_no_struct=94_and_#235=634"
+      ]
+    },
+    {
+      "index": 11,
+      "headline": "Results.riemann_hypothesis_automorphic_and_sato_tate",
+      "lines": "L37664-L37670",
+      "start_line": 37664,
+      "end_line": 37670,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 3
+      },
+      "v10_direct": 19,
+      "v10_transitive": 373,
+      "v11_direct_body": 19,
+      "v11_direct_full": 20,
+      "v11_reached_body_all": 647,
+      "v11_reached_body_non_results": 647,
+      "v11_reached_full_non_results": 737,
+      "v11_reached_no_struct_fields": 452,
+      "ref179_raw_cone": 1273,
+      "ref179_non_comp_cone": 865,
+      "ref179_mathlib_leaves": 1512,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 19,
+      "ref235_reached": 683,
+      "ref235_llc_guards": 2,
+      "v11_llc_guards": 2,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [
+        "LocalLanglandsTheory.Datum.IsLanglands"
+      ],
+      "deltas": {
+        "v11_body_minus_235_reached": -36,
+        "v11_full_minus_179_noncomp": -128,
+        "ref179_raw_minus_noncomp_compiler_aux": 408,
+        "ref179_noncomp_minus_235_reached": 182
+      },
+      "flags": [
+        "DOT_OR_NESTED_OPEN_GAIN:+1_direct_refs_over_#235"
+      ]
+    },
+    {
+      "index": 12,
+      "headline": "Results.automorphic_to_galois",
+      "lines": "L37672-L37675",
+      "start_line": 37672,
+      "end_line": 37675,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 1
+      },
+      "v10_direct": 15,
+      "v10_transitive": 420,
+      "v11_direct_body": 15,
+      "v11_direct_full": 15,
+      "v11_reached_body_all": 748,
+      "v11_reached_body_non_results": 748,
+      "v11_reached_full_non_results": 831,
+      "v11_reached_no_struct_fields": 369,
+      "ref179_raw_cone": 1242,
+      "ref179_non_comp_cone": 679,
+      "ref179_mathlib_leaves": 1436,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 15,
+      "ref235_reached": 794,
+      "ref235_llc_guards": 1,
+      "v11_llc_guards": 1,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": -46,
+        "v11_full_minus_179_noncomp": 152,
+        "ref179_raw_minus_noncomp_compiler_aux": 563,
+        "ref179_noncomp_minus_235_reached": -115
+      },
+      "flags": [
+        "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=679_between_no_struct=369_and_#235=794"
+      ]
+    },
+    {
+      "index": 13,
+      "headline": "Results.arithmetic_representations_de_rham",
+      "lines": "L37677-L37679",
+      "start_line": 37677,
+      "end_line": 37679,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 2
+      },
+      "v10_direct": 6,
+      "v10_transitive": 86,
+      "v11_direct_body": 6,
+      "v11_direct_full": 6,
+      "v11_reached_body_all": 447,
+      "v11_reached_body_non_results": 447,
+      "v11_reached_full_non_results": 518,
+      "v11_reached_no_struct_fields": 247,
+      "ref179_raw_cone": 961,
+      "ref179_non_comp_cone": 576,
+      "ref179_mathlib_leaves": 1355,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 6,
+      "ref235_reached": 436,
+      "ref235_llc_guards": 1,
+      "v11_llc_guards": 1,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": 11,
+        "v11_full_minus_179_noncomp": -58,
+        "ref179_raw_minus_noncomp_compiler_aux": 385,
+        "ref179_noncomp_minus_235_reached": 140
+      },
+      "flags": []
+    },
+    {
+      "index": 14,
+      "headline": "Results.weight_monodromy_theorem",
+      "lines": "L37681-L37682",
+      "start_line": 37681,
+      "end_line": 37682,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 1
+      },
+      "v10_direct": 5,
+      "v10_transitive": 134,
+      "v11_direct_body": 5,
+      "v11_direct_full": 5,
+      "v11_reached_body_all": 562,
+      "v11_reached_body_non_results": 562,
+      "v11_reached_full_non_results": 595,
+      "v11_reached_no_struct_fields": 241,
+      "ref179_raw_cone": 1317,
+      "ref179_non_comp_cone": 645,
+      "ref179_mathlib_leaves": 1421,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 5,
+      "ref235_reached": 544,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": 18,
+        "v11_full_minus_179_noncomp": -50,
+        "ref179_raw_minus_noncomp_compiler_aux": 672,
+        "ref179_noncomp_minus_235_reached": 101
+      },
+      "flags": []
+    },
+    {
+      "index": 15,
+      "headline": "Results.artin_type_implies_artin",
+      "lines": "L37684-L37684",
+      "start_line": 37684,
+      "end_line": 37684,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 1
+      },
+      "v10_direct": 7,
+      "v10_transitive": 137,
+      "v11_direct_body": 7,
+      "v11_direct_full": 7,
+      "v11_reached_body_all": 565,
+      "v11_reached_body_non_results": 565,
+      "v11_reached_full_non_results": 638,
+      "v11_reached_no_struct_fields": 267,
+      "ref179_raw_cone": 954,
+      "ref179_non_comp_cone": 516,
+      "ref179_mathlib_leaves": 1071,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 7,
+      "ref235_reached": 571,
+      "ref235_llc_guards": 1,
+      "v11_llc_guards": 1,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": -6,
+        "v11_full_minus_179_noncomp": 122,
+        "ref179_raw_minus_noncomp_compiler_aux": 438,
+        "ref179_noncomp_minus_235_reached": -55
+      },
+      "flags": [
+        "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=516_between_no_struct=267_and_#235=571"
+      ]
+    },
+    {
+      "index": 16,
+      "headline": "Results.weights_zero_one_iff_abelian_varieties",
+      "lines": "L37686-L37690",
+      "start_line": 37686,
+      "end_line": 37690,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 2
+      },
+      "v10_direct": 9,
+      "v10_transitive": 301,
+      "v11_direct_body": 11,
+      "v11_direct_full": 11,
+      "v11_reached_body_all": 641,
+      "v11_reached_body_non_results": 641,
+      "v11_reached_full_non_results": 739,
+      "v11_reached_no_struct_fields": 285,
+      "ref179_raw_cone": 1364,
+      "ref179_non_comp_cone": 798,
+      "ref179_mathlib_leaves": 1733,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 11,
+      "ref235_reached": 623,
+      "ref235_llc_guards": 1,
+      "v11_llc_guards": 1,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [
+        "AutomorphicRepresentation.Rep"
+      ],
+      "deltas": {
+        "v11_body_minus_235_reached": 18,
+        "v11_full_minus_179_noncomp": -59,
+        "ref179_raw_minus_noncomp_compiler_aux": 566,
+        "ref179_noncomp_minus_235_reached": 175
+      },
+      "flags": []
+    },
+    {
+      "index": 17,
+      "headline": "Results.hasse_weil_smooth_proper",
+      "lines": "L37692-L37697",
+      "start_line": 37692,
+      "end_line": 37697,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 1,
+        "Scheme": 1
+      },
+      "v10_direct": 12,
+      "v10_transitive": 536,
+      "v11_direct_body": 13,
+      "v11_direct_full": 13,
+      "v11_reached_body_all": 840,
+      "v11_reached_body_non_results": 840,
+      "v11_reached_full_non_results": 959,
+      "v11_reached_no_struct_fields": 445,
+      "ref179_raw_cone": 1445,
+      "ref179_non_comp_cone": 910,
+      "ref179_mathlib_leaves": 1585,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 13,
+      "ref235_reached": 878,
+      "ref235_llc_guards": 1,
+      "v11_llc_guards": 1,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": -38,
+        "v11_full_minus_179_noncomp": 49,
+        "ref179_raw_minus_noncomp_compiler_aux": 535,
+        "ref179_noncomp_minus_235_reached": 32
+      },
+      "flags": []
+    },
+    {
+      "index": 18,
+      "headline": "Results.section_conjecture_theorem",
+      "lines": "L37699-L37723",
+      "start_line": 37699,
+      "end_line": 37723,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 2
+      },
+      "v10_direct": 57,
+      "v10_transitive": 285,
+      "v11_direct_body": 58,
+      "v11_direct_full": 59,
+      "v11_reached_body_all": 298,
+      "v11_reached_body_non_results": 298,
+      "v11_reached_full_non_results": 384,
+      "v11_reached_no_struct_fields": 168,
+      "ref179_raw_cone": 892,
+      "ref179_non_comp_cone": 534,
+      "ref179_mathlib_leaves": 1063,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 58,
+      "ref235_reached": 292,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": 6,
+        "v11_full_minus_179_noncomp": -150,
+        "ref179_raw_minus_noncomp_compiler_aux": 358,
+        "ref179_noncomp_minus_235_reached": 242
+      },
+      "flags": [
+        "DOT_OR_NESTED_OPEN_GAIN:+1_direct_refs_over_#235"
+      ]
+    },
+    {
+      "index": 19,
+      "headline": "Results.p_curvature_theorem",
+      "lines": "L37725-L37728",
+      "start_line": 37725,
+      "end_line": 37728,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {},
+      "v10_direct": 12,
+      "v10_transitive": 28,
+      "v11_direct_body": 12,
+      "v11_direct_full": 12,
+      "v11_reached_body_all": 24,
+      "v11_reached_body_non_results": 24,
+      "v11_reached_full_non_results": 41,
+      "v11_reached_no_struct_fields": 24,
+      "ref179_raw_cone": 235,
+      "ref179_non_comp_cone": 147,
+      "ref179_mathlib_leaves": 533,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 12,
+      "ref235_reached": 24,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": 0,
+        "v11_full_minus_179_noncomp": -106,
+        "ref179_raw_minus_noncomp_compiler_aux": 88,
+        "ref179_noncomp_minus_235_reached": 123
+      },
+      "flags": [
+        "IMPLICIT_TYPECLASS_AND_DOT_GAP:#235=24_vs_#179_noncomp=147"
+      ]
+    },
+    {
+      "index": 20,
+      "headline": "Results.ramanujan",
+      "lines": "L37730-L37730",
+      "start_line": 37730,
+      "end_line": 37730,
+      "is_alias": true,
+      "alias_targets": [
+        "Results.ramanujan_selberg"
+      ],
+      "mathlib_canonical_hits": {},
+      "v10_direct": 0,
+      "v10_transitive": 0,
+      "v11_direct_body": 1,
+      "v11_direct_full": 1,
+      "v11_reached_body_all": 394,
+      "v11_reached_body_non_results": 393,
+      "v11_reached_full_non_results": 476,
+      "v11_reached_no_struct_fields": 52,
+      "ref179_raw_cone": 125,
+      "ref179_non_comp_cone": 112,
+      "ref179_mathlib_leaves": 570,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 1,
+      "ref235_reached": 405,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": -11,
+        "v11_full_minus_179_noncomp": 364,
+        "ref179_raw_minus_noncomp_compiler_aux": 13,
+        "ref179_noncomp_minus_235_reached": -293
+      },
+      "flags": [
+        "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=112_between_no_struct=52_and_#235=405"
+      ]
+    },
+    {
+      "index": 21,
+      "headline": "Results.riemannForMotives",
+      "lines": "L37732-L37732",
+      "start_line": 37732,
+      "end_line": 37732,
+      "is_alias": true,
+      "alias_targets": [
+        "Results.purity_and_riemann_hypothesis",
+        "Results.galois_to_automorphic",
+        "Results.hasse_weil_smooth_proper"
+      ],
+      "mathlib_canonical_hits": {},
+      "v10_direct": 0,
+      "v10_transitive": 0,
+      "v11_direct_body": 3,
+      "v11_direct_full": 3,
+      "v11_reached_body_all": 1081,
+      "v11_reached_body_non_results": 1078,
+      "v11_reached_full_non_results": 1222,
+      "v11_reached_no_struct_fields": 596,
+      "ref179_raw_cone": 2186,
+      "ref179_non_comp_cone": 1322,
+      "ref179_mathlib_leaves": 2128,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 3,
+      "ref235_reached": 1110,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": -29,
+        "v11_full_minus_179_noncomp": -100,
+        "ref179_raw_minus_noncomp_compiler_aux": 864,
+        "ref179_noncomp_minus_235_reached": 212
+      },
+      "flags": []
+    },
+    {
+      "index": 22,
+      "headline": "Results.automorphyOfMotives",
+      "lines": "L37734-L37734",
+      "start_line": 37734,
+      "end_line": 37734,
+      "is_alias": true,
+      "alias_targets": [
+        "Results.galois_to_automorphic",
+        "Results.hasse_weil_smooth_proper"
+      ],
+      "mathlib_canonical_hits": {},
+      "v10_direct": 0,
+      "v10_transitive": 0,
+      "v11_direct_body": 2,
+      "v11_direct_full": 2,
+      "v11_reached_body_all": 1008,
+      "v11_reached_body_non_results": 1006,
+      "v11_reached_full_non_results": 1127,
+      "v11_reached_no_struct_fields": 466,
+      "ref179_raw_cone": 1534,
+      "ref179_non_comp_cone": 987,
+      "ref179_mathlib_leaves": 1693,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 2,
+      "ref235_reached": 1040,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": -32,
+        "v11_full_minus_179_noncomp": 140,
+        "ref179_raw_minus_noncomp_compiler_aux": 547,
+        "ref179_noncomp_minus_235_reached": -53
+      },
+      "flags": [
+        "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=987_between_no_struct=466_and_#235=1040"
+      ]
+    },
+    {
+      "index": 23,
+      "headline": "Results.grandRiemann",
+      "lines": "L37736-L37736",
+      "start_line": 37736,
+      "end_line": 37736,
+      "is_alias": true,
+      "alias_targets": [
+        "Results.riemann_hypothesis_standard_and_pairs",
+        "Results.riemann_hypothesis_automorphic_and_sato_tate"
+      ],
+      "mathlib_canonical_hits": {},
+      "v10_direct": 0,
+      "v10_transitive": 0,
+      "v11_direct_body": 2,
+      "v11_direct_full": 2,
+      "v11_reached_body_all": 723,
+      "v11_reached_body_non_results": 721,
+      "v11_reached_full_non_results": 812,
+      "v11_reached_no_struct_fields": 536,
+      "ref179_raw_cone": 1400,
+      "ref179_non_comp_cone": 968,
+      "ref179_mathlib_leaves": 1568,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 2,
+      "ref235_reached": 753,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": -30,
+        "v11_full_minus_179_noncomp": -156,
+        "ref179_raw_minus_noncomp_compiler_aux": 432,
+        "ref179_noncomp_minus_235_reached": 215
+      },
+      "flags": []
+    },
+    {
+      "index": 24,
+      "headline": "Results.eigenvalueOneQuarter",
+      "lines": "L37738-L37738",
+      "start_line": 37738,
+      "end_line": 37738,
+      "is_alias": true,
+      "alias_targets": [
+        "Results.eigenvalue_one_quarter_implies_artin",
+        "Results.artin_type_implies_artin"
+      ],
+      "mathlib_canonical_hits": {},
+      "v10_direct": 0,
+      "v10_transitive": 0,
+      "v11_direct_body": 2,
+      "v11_direct_full": 2,
+      "v11_reached_body_all": 789,
+      "v11_reached_body_non_results": 787,
+      "v11_reached_full_non_results": 906,
+      "v11_reached_no_struct_fields": 319,
+      "ref179_raw_cone": 1018,
+      "ref179_non_comp_cone": 568,
+      "ref179_mathlib_leaves": 1151,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 2,
+      "ref235_reached": 772,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": 17,
+        "v11_full_minus_179_noncomp": 338,
+        "ref179_raw_minus_noncomp_compiler_aux": 450,
+        "ref179_noncomp_minus_235_reached": -204
+      },
+      "flags": [
+        "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=568_between_no_struct=319_and_#235=772"
+      ]
+    },
+    {
+      "index": 25,
+      "headline": "Results.points_are_zeros_definition",
+      "lines": "L37753-L37753",
+      "start_line": 37753,
+      "end_line": 37753,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {},
+      "v10_direct": 4,
+      "v10_transitive": 90,
+      "v11_direct_body": 4,
+      "v11_direct_full": 4,
+      "v11_reached_body_all": 108,
+      "v11_reached_body_non_results": 108,
+      "v11_reached_full_non_results": 153,
+      "v11_reached_no_struct_fields": 43,
+      "ref179_raw_cone": 185,
+      "ref179_non_comp_cone": 123,
+      "ref179_mathlib_leaves": 258,
+      "ref179_coverage": "Verbatim",
+      "ref235_repo_names": 4,
+      "ref235_reached": 107,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": 1,
+        "v11_full_minus_179_noncomp": 30,
+        "ref179_raw_minus_noncomp_compiler_aux": 62,
+        "ref179_noncomp_minus_235_reached": 16
+      },
+      "flags": []
+    },
+    {
+      "index": 26,
+      "headline": "Results.shtukas_definition",
+      "lines": "L37755-L37755",
+      "start_line": 37755,
+      "end_line": 37755,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {},
+      "v10_direct": 2,
+      "v10_transitive": 119,
+      "v11_direct_body": 3,
+      "v11_direct_full": 3,
+      "v11_reached_body_all": 247,
+      "v11_reached_body_non_results": 247,
+      "v11_reached_full_non_results": 396,
+      "v11_reached_no_struct_fields": 62,
+      "ref179_raw_cone": 652,
+      "ref179_non_comp_cone": 468,
+      "ref179_mathlib_leaves": 652,
+      "ref179_coverage": "Verbatim (Note: #179 body=`non_standard_requires_expert_review`, `gln_stratum3_audit.md`=`faithful_to_classical`)",
+      "ref235_repo_names": 3,
+      "ref235_reached": 257,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [
+        "AbelianMotives.Base"
+      ],
+      "deltas": {
+        "v11_body_minus_235_reached": -10,
+        "v11_full_minus_179_noncomp": -72,
+        "ref179_raw_minus_noncomp_compiler_aux": 184,
+        "ref179_noncomp_minus_235_reached": 211
+      },
+      "flags": [
+        "INTERNAL_179_VERDICT_NOTE:body_non_standard_vs_stratum3_faithful_to_classical"
+      ]
+    },
+    {
+      "index": 27,
+      "headline": "Results.periodRings",
+      "lines": "L37757-L37757",
+      "start_line": 37757,
+      "end_line": 37757,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {},
+      "v10_direct": 2,
+      "v10_transitive": 85,
+      "v11_direct_body": 2,
+      "v11_direct_full": 2,
+      "v11_reached_body_all": 257,
+      "v11_reached_body_non_results": 257,
+      "v11_reached_full_non_results": 258,
+      "v11_reached_no_struct_fields": 178,
+      "ref179_raw_cone": 715,
+      "ref179_non_comp_cone": 321,
+      "ref179_mathlib_leaves": 620,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 2,
+      "ref235_reached": 203,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": 54,
+        "v11_full_minus_179_noncomp": -63,
+        "ref179_raw_minus_noncomp_compiler_aux": 394,
+        "ref179_noncomp_minus_235_reached": 118
+      },
+      "flags": []
+    },
+    {
+      "index": 28,
+      "headline": "Results.arthurForm",
+      "lines": "L37770-L37773",
+      "start_line": 37770,
+      "end_line": 37773,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {
+        "NumberField": 2,
+        "IsDedekindDomain": 1
+      },
+      "v10_direct": 5,
+      "v10_transitive": 15,
+      "v11_direct_body": 5,
+      "v11_direct_full": 6,
+      "v11_reached_body_all": 11,
+      "v11_reached_body_non_results": 11,
+      "v11_reached_full_non_results": 36,
+      "v11_reached_no_struct_fields": 11,
+      "ref179_raw_cone": 74,
+      "ref179_non_comp_cone": 48,
+      "ref179_mathlib_leaves": 336,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 5,
+      "ref235_reached": 11,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [
+        "ArthurParameters.Chevalley",
+        "ArthurParameters.Split"
+      ],
+      "deltas": {
+        "v11_body_minus_235_reached": 0,
+        "v11_full_minus_179_noncomp": -12,
+        "ref179_raw_minus_noncomp_compiler_aux": 26,
+        "ref179_noncomp_minus_235_reached": 37
+      },
+      "flags": [
+        "DOT_OR_NESTED_OPEN_GAIN:+1_direct_refs_over_#235",
+        "IMPLICIT_TYPECLASS_AND_DOT_GAP:#235=11_vs_#179_noncomp=48"
+      ]
+    },
+    {
+      "index": 29,
+      "headline": "Results.genericTempered",
+      "lines": "L37775-L37775",
+      "start_line": 37775,
+      "end_line": 37775,
+      "is_alias": false,
+      "alias_targets": [],
+      "mathlib_canonical_hits": {},
+      "v10_direct": 1,
+      "v10_transitive": 9,
+      "v11_direct_body": 1,
+      "v11_direct_full": 1,
+      "v11_reached_body_all": 5,
+      "v11_reached_body_non_results": 5,
+      "v11_reached_full_non_results": 29,
+      "v11_reached_no_struct_fields": 5,
+      "ref179_raw_cone": 59,
+      "ref179_non_comp_cone": 41,
+      "ref179_mathlib_leaves": 327,
+      "ref179_coverage": "Metrics only",
+      "ref235_repo_names": 1,
+      "ref235_reached": 5,
+      "ref235_llc_guards": 0,
+      "v11_llc_guards": 0,
+      "llc_guard_exact_match": true,
+      "unfolded_existential_witnesses": [],
+      "deltas": {
+        "v11_body_minus_235_reached": 0,
+        "v11_full_minus_179_noncomp": -12,
+        "ref179_raw_minus_noncomp_compiler_aux": 18,
+        "ref179_noncomp_minus_235_reached": 36
+      },
+      "flags": [
+        "IMPLICIT_TYPECLASS_AND_DOT_GAP:#235=5_vs_#179_noncomp=41"
+      ]
+    }
+  ]
+}

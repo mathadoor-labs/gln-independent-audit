@@ -1,0 +1,97 @@
+{
+  "probe_mode": "full_file_37779_lines_live_lean_v4_34_1_kernel_elaboration",
+  "challenge_sha256": "7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d",
+  "exit_code": 0,
+  "total_elaborated_constants": 19401,
+  "uses_Units_instMeasurableSpace_count": 0,
+  "uses_Units_instMeasurableSpace": [],
+  "uses_SymplecticTransfer_glMeas_count": 1,
+  "uses_SymplecticTransfer_glMeas": [
+    "AutomorphicRepresentationsGL.intN"
+  ],
+  "uses_matrixMeasurableSpace_count": 1,
+  "uses_matrixMeasurableSpace": [
+    "AutomorphicRepresentationsGL.PsiJ"
+  ],
+  "uses_SymplecticTransfer_fvMeas_count": 2,
+  "uses_SymplecticTransfer_fvMeas": [
+    "AutomorphicRepresentationsGL.hat",
+    "SymplecticTransfer.integralVectorHaar"
+  ],
+  "uses_borel_count": 28,
+  "target_kernel_constants": {
+    "SymplecticTransfer.glMeas": ["MeasurableSpace", "borel"],
+    "SymplecticTransfer.normalizedHaar": [
+      "MeasurableSpace",
+      "MeasureTheory.Measure",
+      "SymplecticTransfer.normalizedHaar._proof_1",
+      "MeasureTheory.Measure.IsHaarMeasure",
+      "MeasureTheory.Measure.instFunLike"
+    ],
+    "SymplecticTransfer.normalizedAddHaar": [
+      "MeasurableSpace",
+      "MeasureTheory.Measure",
+      "SymplecticTransfer.normalizedHaar._proof_1",
+      "MeasureTheory.Measure.IsAddHaarMeasure",
+      "MeasureTheory.Measure.instFunLike"
+    ],
+    "AutomorphicRepresentationsGL.matrixMeasurableSpace": ["MeasurableSpace", "borel"],
+    "AutomorphicRepresentationsGL.intN": [
+      "MeasureTheory.integral",
+      "Subtype.instMeasurableSpace",
+      "SymplecticTransfer.glMeas",
+      "SymplecticTransfer.normalizedHaar"
+    ],
+    "AutomorphicRepresentationsGL.PsiJ": [
+      "AutomorphicRepresentationsGL.intN",
+      "MeasureTheory.integral",
+      "AutomorphicRepresentationsGL.matrixMeasurableSpace",
+      "SymplecticTransfer.normalizedAddHaar"
+    ],
+    "AutomorphicRepresentationsGL.PsiE": ["AutomorphicRepresentationsGL.intN"],
+    "AutomorphicRepresentation.IsAut": [],
+    "AutomorphicRepresentation.HasVanishingConstantTerms": [
+      "MeasureTheory.Measure",
+      "RamanujanSelberg.instMeasurableSpaceForallBlkAd",
+      "MeasureTheory.Measure.IsAddHaarMeasure",
+      "MeasureTheory.IsAddFundamentalDomain",
+      "MeasureTheory.integral",
+      "MeasureTheory.Measure.restrict"
+    ],
+    "GeneralLinearForms.MainStatements₂.Spectrum.AlmostAll": [
+      "MeasureTheory.Measure",
+      "GeneralLinearForms.MainStatements₂.Spectrum.borelG",
+      "MeasureTheory.Measure.IsHaarMeasure",
+      "MeasureTheory.ae",
+      "MeasureTheory.Measure.instFunLike"
+    ],
+    "GeneralLinearForms.MainStatements₂.Spectrum.IsL2": [
+      "MeasureTheory.Measure",
+      "RamanujanSelberg.instMeasurableSpaceQuotientGSubgroupRationalTimesCentre",
+      "Measurable",
+      "GeneralLinearForms.MainStatements₂.Spectrum.borelG",
+      "MeasureTheory.lintegral"
+    ],
+    "QuaternionForms.Local.Fields.action": [
+      "PadicAlgCl",
+      "QuaternionForms.WeilGroup",
+      "QuaternionForms.WeilGroup.gal"
+    ],
+    "QuaternionForms.Local.Fields.smul": [
+      "PadicAlgCl",
+      "QuaternionForms.WeilGroup"
+    ]
+  },
+  "mathlib_d13f23b7_default_synthesis": {
+    "TopologicalSpace_GL_Fin_n_Real": "Units.instTopologicalSpaceUnits",
+    "TopologicalSpace_GL_Fin_n_adicCompletion": "Units.instTopologicalSpaceUnits",
+    "TopologicalSpace_GL_Fin_n_AdeleRing": "Units.instTopologicalSpaceUnits",
+    "MeasurableSpace_GL_Fin_n_Real": "Units.instMeasurableSpace",
+    "BorelSpace_GL_Fin_n_Real": "FAILED (no Mathlib instance)",
+    "MeasurableSpace_adicCompletion": "FAILED (no Mathlib instance)",
+    "MeasurableSpace_AdeleRing": "FAILED (no Mathlib instance)",
+    "MeasurableSpace_GL_Fin_n_adicCompletion": "FAILED (no Mathlib instance)",
+    "MeasurableSpace_GL_Fin_n_AdeleRing": "FAILED (no Mathlib instance)"
+  },
+  "section_scoping_semantics_verified": "attribute [-instance] inside section ... end is section-scoped in Lean v4.34.1 and auto-restores SymplecticTransfer.glMeas upon `end`."
+}

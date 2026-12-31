@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this audit monograph, PBOM v1.2.0 manifest, or verification scripts, please cite the Zenodo Concept DOI (which always resolves to the latest version)."
-title: "Independent Audit of constantterm/gln: Statement-Faithfulness Stratification of All 29 Headline Theorems, Forensic Cross-Lineage Analysis, and Multi-Checker Certification of Its 649-File Riemann Hypothesis Cone in Lean 4"
+message: "If you use this audit monograph, PBOM v1.2.0 manifests, formal Lean witness certificates, or verification scripts, please cite the Zenodo Concept DOI (which always resolves to the latest version)."
+title: "Independent Audit of constantterm/gln (v1.1.0): Complete 29-Headline Statement-Faithfulness Closure, Three-Way Cross-Audit Reconciliation, Live Lean 4.34.1 Kernel Forensics, and Multi-Checker Certification of Its 649-File Riemann Hypothesis Cone"
 type: software
-version: "1.0.0"
-date-released: "2026-12-30"
+version: "1.1.0"
+date-released: "2026-12-31"
 doi: "10.5281/zenodo.25795464"
 url: "https://doi.org/10.5281/zenodo.25795464"
 repository-code: "https://github.com/mathadoor-labs/gln-independent-audit"

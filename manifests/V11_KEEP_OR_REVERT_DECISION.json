@@ -1,0 +1,110 @@
+{
+  "gate": "KeepOrRevertGate",
+  "baseline": "01_gln_statement_faithfulness_auditor.py (v1.0.0)",
+  "candidate": "v1_1_synthesis/scanner_v11/01_gln_statement_faithfulness_auditor_v1_1.py (v1.1.0)",
+  "challenge_sha256": "7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d",
+  "decision": "KEEP",
+  "passed": true,
+  "summary": "9 improved, 0 regressions, 0 hard failures",
+  "result": {
+    "decision": "KEEP",
+    "passed": true,
+    "hard_failures": [],
+    "regressions": [],
+    "improvements": [
+      "declaration_resolution_accuracy_pct: 87.71 -> 100.0 (delta +12.29)",
+      "comparator_nonproof_recall_pct: 90.6 -> 100.0 (delta +9.4)",
+      "declaration_coverage_count: 5165.0 -> 5231.0 (delta +66)",
+      "unicode_decl_recovery_pct: 0.0 -> 100.0 (delta +100)",
+      "root_prefix_resolution_pct: 0.0 -> 100.0 (delta +100)",
+      "polarity_predicates_audited: 0.0 -> 13.0 (delta +13)",
+      "hygiene_detectors_verified: 0.0 -> 7.0 (delta +7)",
+      "three_way_reconciled_headlines: 0.0 -> 29.0 (delta +29)",
+      "lifo_scope_stack_errors: 643.0 -> 0.0 (delta -643)"
+    ],
+    "metric_deltas": {
+      "declaration_resolution_accuracy_pct": {
+        "baseline": 87.71,
+        "candidate": 100.0,
+        "delta": 12.29,
+        "direction": "higher",
+        "primary": true,
+        "status": "IMPROVED"
+      },
+      "comparator_nonproof_recall_pct": {
+        "baseline": 90.6,
+        "candidate": 100.0,
+        "delta": 9.4,
+        "direction": "higher",
+        "primary": true,
+        "status": "IMPROVED"
+      },
+      "declaration_coverage_count": {
+        "baseline": 5165.0,
+        "candidate": 5231.0,
+        "delta": 66.0,
+        "direction": "higher",
+        "primary": true,
+        "status": "IMPROVED"
+      },
+      "unicode_decl_recovery_pct": {
+        "baseline": 0.0,
+        "candidate": 100.0,
+        "delta": 100.0,
+        "direction": "higher",
+        "primary": false,
+        "status": "IMPROVED"
+      },
+      "root_prefix_resolution_pct": {
+        "baseline": 0.0,
+        "candidate": 100.0,
+        "delta": 100.0,
+        "direction": "higher",
+        "primary": false,
+        "status": "IMPROVED"
+      },
+      "smith_L11061_exact_match": {
+        "baseline": 1.0,
+        "candidate": 1.0,
+        "delta": 0.0,
+        "direction": "higher",
+        "primary": false,
+        "status": "EQUAL"
+      },
+      "polarity_predicates_audited": {
+        "baseline": 0.0,
+        "candidate": 13.0,
+        "delta": 13.0,
+        "direction": "higher",
+        "primary": false,
+        "status": "IMPROVED"
+      },
+      "hygiene_detectors_verified": {
+        "baseline": 0.0,
+        "candidate": 7.0,
+        "delta": 7.0,
+        "direction": "higher",
+        "primary": false,
+        "status": "IMPROVED"
+      },
+      "three_way_reconciled_headlines": {
+        "baseline": 0.0,
+        "candidate": 29.0,
+        "delta": 29.0,
+        "direction": "higher",
+        "primary": false,
+        "status": "IMPROVED"
+      },
+      "lifo_scope_stack_errors": {
+        "baseline": 643.0,
+        "candidate": 0.0,
+        "delta": -643.0,
+        "direction": "lower",
+        "primary": false,
+        "status": "IMPROVED"
+      }
+    },
+    "recommended_rollback_cmd": "",
+    "summary": "9 improved, 0 regressions, 0 hard failures"
+  }
+}

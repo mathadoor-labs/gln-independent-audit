@@ -1,0 +1,826 @@
+\documentclass[11pt,a4paper]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.1cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\setlength{\LTcapwidth}{\textwidth}
+\usepackage{graphicx}
+\usepackage[section]{placeins}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,backgrounds}
+\PassOptionsToPackage{hyphens,obeyspaces,spaces}{url}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black,%
+  pdfauthor={Kasim Emre Aksoy},%
+  pdftitle={Independent Audit of constantterm/gln (v1.1.0): Complete 29-Headline Statement-Faithfulness Closure, Three-Way Cross-Audit Reconciliation, Live Lean 4.34.1 Kernel Forensics, and Multi-Checker Certification of Its 649-File Riemann Hypothesis Cone}]{hyperref}
+\usepackage{orcidlink}
+\def\UrlBreaks{\do\/\do\_\do\.\do\-\do\:}
+
+\newcommand{\code}[1]{\ifmmode\text{\upshape\mdseries\small\texttt{\nolinkurl{#1}}}\else{\upshape\mdseries\small\texttt{\nolinkurl{#1}}}\fi}
+\newcommand{\tcode}[1]{\ifmmode\text{\upshape\mdseries\texttt{\nolinkurl{#1}}}\else{\upshape\mdseries\texttt{\nolinkurl{#1}}}\fi}
+\newcommand{\tablesize}{\fontsize{9.2pt}{10.8pt}\selectfont}
+\newcommand{\cmd}[1]{\ifmmode\text{\upshape\mdseries\small\texttt{#1}}\else{\upshape\mdseries\small\texttt{#1}}\fi}
+\newcommand{\Ocal}{\mathcal{O}}
+\newcommand{\AAdel}{\mathbb{A}}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\FF}{\mathbb{F}}
+\newcommand{\GL}{\mathrm{GL}}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\emergencystretch=4.0em
+\sloppy
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.88}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.82}
+\setcounter{totalnumber}{4}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\title[Independent Audit of \code{constantterm/gln} (v1.1.0)]{Independent Audit of \code{constantterm/gln} (v1.1.0): Complete 29-Headline Statement-Faithfulness Closure, Three-Way Cross-Audit Reconciliation, Live Lean~4.34.1 Kernel Forensics, and Multi-Checker Certification of Its 649-File Riemann Hypothesis Cone}
+
+\author[K. E. Aksoy]{Kas\i m Emre Aksoy\,\orcidlink{0009-0009-9200-5274}}
+\address{Independent Researcher, Istanbul, T\"urkiye}
+\email{kasimemreaksoy@proton.me}
+\urladdr{https://orcid.org/0009-0009-9200-5274}
+\subjclass[2020]{11F70, 11M26, 11G35, 68V15, 68V20}
+\keywords{Langlands reciprocity, Riemann hypothesis, Lean 4, formal verification, statement faithfulness, minimal cone extraction, Proof Bill of Materials, PBOM v1.2, multi-checker certification, nanoda}
+\date{December 31, 2026 (Version 1.1.0; Concept DOI: 10.5281/zenodo.25795464)}
+
+\begin{document}
+
+\begin{abstract}
+On December~29, 2026, the anonymous \cmd{Apache-2.0} Lean~4 repository \code{constantterm/gln} (commit~\code{9924a353b78b}, Lean~4.34.1, Mathlib~\code{d13f23b7}) released $129{,}497$ \code{.lean} files totaling $16{,}369{,}610$ non-empty lines ($1.153\;\mathrm{GiB}$) alongside a single $37{,}779$-line specification file (\code{Challenge.lean}) listing $29$ headline declarations (\code{Results.*}).
+Version~1.0.0 of this monograph (Concept DOI \href{https://doi.org/10.5281/zenodo.25795464}{\cmd{10.5281/zenodo.25795464}}) established the complete $129{,}497$-file DAG reachability ($100.00\%$, $0/12$ static bypass hits outside \code{Challenge.lean}'s $516$ placeholders, $1$ comment-only line across $16.37\;\mathrm{M}$ LOC), an initial three-stratum statement-faithfulness classification, a $129{,}497 \times 100{,}752 \times 2{,}515$ three-way git-blob lineage comparison sharing $9/9$ Lake pins and $4$ exact blobs with \code{alpoge-anon-claude}, and a $7/7$ independent multi-checker certification (including \cmd{con-ron {-}{-}verified} and Rust \cmd{nanoda\_bin}) of the $649$-file minimal Riemann Hypothesis cone ($0.50\%$, $74{,}580$ LOC, $1{,}410.66\;\mathrm{MB}$ export, $118{,}226 = 118{,}222 + 4$ declarations, PBOM~v1.2.0 \code{tree\_sha256}~\code{0e7907628efdf9c8}).
+
+Version~1.1.0 preserves every v1.0.0 measurement while closing four community verification questions raised in concurrent audits on GitHub Issues~\#179 (\code{@LostInIntrospection}) and~\#235 (\code{@Anuja-Khatri} and \code{@itzikgolo}), claiming zero mathematical priority or formalization authorship over upstream works.
+To resolve static scope mis-parsing, we upgrade our \code{Challenge.lean} analyzer to a full LIFO \code{namespace}/\code{section}/\code{end}, Unicode, and \code{\_root\_.} parser with $1$--$2$ hop polarity tracking, achieving $5{,}231 / 5{,}231$ ($100.00\%$) declaration resolution ($5{,}202 + 29$), $0$ stack errors, and $521 / 521$ ($100.00\%$) \code{comparator.json} non-proof recall.
+Cross-reconciling all $29$ headlines across our v1.1.0 analyzer, the Stage~2 DuckDB kernel export (\code{lean4export-dag}), and the text-parsed statement map (\code{consilience-gln-statement-map}) achieves $28/29$ exact direct-name agreement and $29/29$ exact \code{IsLocalLanglandsData} guard agreement ($15 = 15$), while proving a two-sided methodological delta between kernel export and source traversal driven by implicit typeclass instances ($17/29$ headlines) and a \code{Prop}-valued \code{structure} constructor barrier ($12/29$ headlines).
+Next, building on the prior $15$ verbatim headline reviews, we complete verbatim clause inspection for the remaining $14$ \code{Results.*} targets ($15 + 14 = 29$ headlines, unified self-contained totals: $14$ \code{faithful\_to\_classical}, $11$ \code{faithful\_with\_scope\_caveat}, $3$ \code{faithful\_to\_stated\_abstraction}, and $1$ \code{non\_standard\_requires\_expert\_review} after resolving the \code{Results.shtukas\_definition} classification discrepancy), and compute exact minimal import cones for all $29$ headlines, uncovering an $8.68\times$ architectural cliff separating $6$ Tier-1 headlines ($1{,}955$--$8{,}340$ files; \code{periodRings} has $0$ overlap with the RH cone) from $23$ Tier-2 headlines ($72{,}423$--$125{,}262$ files).
+Finally, live elaboration of all $37{,}779$ lines of \code{Challenge.lean} ($19{,}401$ kernel constants) under Lean~4.34.1 together with $14/14$ zero-\cmd{sorry} formal theorems in \code{ToGLAndEpsilonWitnessCert.lean} (standard axioms only; PBOM~v1.2.0 \code{tree\_sha256}~\code{c99534efffbcaaed}) settles all five open semantic questions and three specification reading notes: documenting the exact projective-vs.-proper split in \code{hasse\_weil\_smooth\_proper}, auditing all $55/55$ \code{Classical.epsilon} definitions ($54/55$ reached; $13$ Tier~A, $38$ Tier~B, $4$ honest Tier~C flags), confirming $0$ uses of \code{Units.instMeasurableSpace} ($0$ instance diamonds) alongside a formal proof of $\operatorname{borel}(\GL_n(K)) = \code{Units.instMeasurableSpace}$ over second-countable fields, proving downstream transport invariance of \code{Cover.Compl}, and verifying that the \code{hygiene false} notations at lines~18091 and~18093 bind only $2$ lines with zero unintended capture.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction, Version 1.1.0 Scope, and Three-Layer Attribution}
+\label{sec:intro}
+
+Large machine-checked formalizations of classical conjectures in number theory crossed a notable scale boundary in December~2026.
+Following the $14.58$-million-line multi-project archive of Alp\"oge et~al.\ with Claude (independently verified at MIT by Sutherland~\cite{sutherland2026}) and Sernau's $2{,}511$-file compact rewrite \code{lsernau/abc-lean}~\cite{sernau2026abc}, whose standalone cones we previously audited across \code{CorGK}~\cite{aksoy2026corgk}, the Witt-vanishing and Further Diophantine suites~\cite{aksoy2026abcfurther}, and the dual \emph{abc}/Riemann blueprint~\cite{aksoy2026abcriemann}, an anonymous Lean~4~\cite{demoura2021lean4} repository named \code{constantterm/gln}~\cite{constantterm2026gln} appeared on December~29, 2026 under \cmd{Apache-2.0}.
+Comprising $129{,}497$ Lean source files ($16{,}369{,}610$ non-empty lines, $1.153\;\mathrm{GiB}$) pinned to Lean~4.34.1 and Mathlib~\cite{mathlib2020} commit~\code{d13f23b7}, \code{constantterm/gln} collects $29$ headline declarations inside \code{Results.*} spanning the Langlands program for $\GL_n$~\cite{langlands1970,henniart2000,lafforgue2002}, Selberg's spectral bound~\cite{selberg1965}, Deligne purity~\cite{deligne1974,deligne1980}, Fontaine--Mazur~\cite{fontainemazur1995}, Grothendieck's section conjecture, and the Grothendieck--Katz $p$-curvature conjecture~\cite{katz1970,katz1972}.
+
+Two immediate verification challenges confront mathematicians examining \code{constantterm/gln}:
+\begin{enumerate}
+  \item \textbf{Statement-faithfulness opacity.} Its single specification file \code{Challenge.lean} spans $37{,}779$ lines ($1.838\;\mathrm{MiB}$), while its $16.37$-million-line codebase contains literally $1$ comment-only line across all $129{,}497$ files. Even the accompanying anonymous six-page editorial index cautions: \emph{``The precise hypotheses are those in the code. Whether the definitions capture the classical conjectures requires separate review.''}
+  \item \textbf{Checker-diversity and cone-scalability gap.} Its configuration \code{comparator.json} tracks $3{,}858$ targets ($29$ headline \code{Results.*} theorems, $3{,}337$ auto-generated \code{.\_proof\_*} obligations, and $492$ helper assertions) while setting \code{"enable\_nanoda": false}, omitting independent Rust kernel replay~\cite{bailey2026nanoda} in the default run. Concurrent monolithic verification of the full $99.7\;\mathrm{GB}$ \code{Results.All} export on a $1.5\;\mathrm{TiB}$ AWS host by Sutherland~\cite{sutherland2026gln} passed \cmd{leanchecker-paranoid}, monolithic \cmd{nanoda}, and \cmd{con-leche}, but reported that \cmd{con-ron}~\cite{leanfro2026conron} exited with \code{arena: expr constructor at capacity} after $69\%$ of declarations, explicitly noting that running \cmd{con-ron} requires splitting the export into smaller sub-exports.
+\end{enumerate}
+
+\paragraph{Version 1.1.0 Release Note and Concurrent Community Audits.}
+Version~1.0.0 of this audit~\cite{aksoy2026glnauditv1} (archived under Concept DOI \href{https://doi.org/10.5281/zenodo.25795464}{\cmd{10.5281/zenodo.25795464}}, v1.0.0 record \href{https://doi.org/10.5281/zenodo.25795465}{\cmd{10.5281/zenodo.25795465}}) delivered the $129{,}497$-file DAG audit, initial three-stratum classification, three-way git-blob lineage comparison, and $7/7$ multi-checker certification of the $649$-file RH cone.
+Between December~29 and December~31, 2026, four concurrent community investigations advanced the audit of \code{constantterm/gln} from complementary angles:
+\begin{itemize}
+  \item \textbf{MIT isolated-machine kernel replay:} Andrew~V.~Sutherland~\cite{sutherland2026gln} verified \code{constantterm/gln@2e2c0bfdd88e} monolithically and published the complete export and checker receipts.
+  \item \textbf{Stage~2 compiled DuckDB DAG and initial $15$-headline verbatim audit (Issue~\#179):} \code{@LostInIntrospection}~\cite{lostinintrospection2026} indexed $246{,}216{,}165$ kernel-export edges in \code{lean4export-dag}, verified global axiom/safety purity across $2{,}375{,}809$ declarations, audited $15/29$ headline statements verbatim alongside $6$ deep-leaf definitions, and identified flat/ASCII scope mis-parsing in early static scanners.
+  \item \textbf{Statement map, $52$-row \code{Classical.epsilon} inventory, and five open audit questions (Issue~\#235):} \code{@Anuja-Khatri}~\cite{anujakhatri2026} mapped $3{,}416$ reached \code{Challenge.lean} declarations in \code{consilience-gln-statement-map}, surfaced five pointed semantic questions (projective-vs.-proper scope of \code{hasse\_weil\_smooth\_proper}, \code{IsLocalLanglandsData} pairing, \code{Classical.epsilon} witness existence, \code{SymplecticTransfer.glMeas} vs.\ \code{Units.instMeasurableSpace}, and \code{Cover.Compl} uniqueness), and cataloged three specification reading notes.
+  \item \textbf{Independent Lean~4.34.1 follow-ups and parallel structural checks:} \code{@itzikgolo}~\cite{itzikgolo2026} independently traced non-projective automorphy through \code{Complete.GoodReduction} and \code{Proper.GoodReduction} and proved \code{Cover.completion\_unique} in Lean~4.34.1, leaving open downstream transport; E.~MoraLomonte~\cite{moralomonte2026rhexas} published sliced \cmd{con-ron} checks and Mathlib bridges; and \code{leenathomas01}~\cite{thomas2026forensics} measured normalized line overlap with \code{alpoge-anon-claude}.
+\end{itemize}
+Version~1.1.0 retains all v1.0.0 evidence intact (Sections~\ref{sec:anatomy}, \ref{sec:lineage}, and~\ref{sec:cones}) and adds three substantive closures directly built on this community dialogue: (i)~the upgraded LIFO/Unicode/\code{\_root\_.} and polarity analyzer with a full $29/29$ three-way cross-reconciliation matrix (Section~\ref{sec:reconciliation}), (ii)~a unified self-contained $29/29$ verbatim statement-faithfulness table completing the remaining $14$ headlines alongside the complete $29$-headline bimodal cone map (Section~\ref{sec:remaining14}), and (iii)~live $37{,}779$-line Lean~4.34.1 kernel elaboration paired with $14/14$ zero-\cmd{sorry} formal witness and transport theorems settling all five semantic audit questions and three specification hygiene notes raised in~\cite{anujakhatri2026,itzikgolo2026} (Section~\ref{sec:forensics235}).
+
+\subsection{Strict Three-Layer Attribution, Layered SPDX Licensing, and Claim-Evidence Separation}
+Following our Proof Bill of Materials (PBOM) profile~\cite{aksoy2026pbom} and its PBOM~v1.2.0 \code{upstream\_mathematical\_lineage} extension, we separate three layers of credit and licensing:
+\begin{itemize}
+  \item \textbf{Layer~1 (Classical Mathematics).} All conjectures, $L$-functions, and arithmetic-geometric frameworks belong strictly to their historical originators (Riemann~\cite{riemann1859}, Landau~\cite{landau1905}, Hecke~\cite{hecke1917}, Selberg~\cite{selberg1965}, Langlands~\cite{langlands1970}, Katz~\cite{katz1970,katz1972}, Deligne~\cite{deligne1974,deligne1980}, Fontaine--Mazur~\cite{fontainemazur1995}, Henniart~\cite{henniart2000}, Lafforgue~\cite{lafforgue2002}).
+  \item \textbf{Layer~2 (Upstream Lean Formalizations and Audits --- \cmd{Apache-2.0} / \cmd{NOASSERTION}).} All Lean proofs in \code{constantterm/gln} belong to its anonymous authors under \cmd{Apache-2.0}; cross-lineage baselines belong to Alp\"oge et~al.\ and Sutherland~\cite{sutherland2026}, Sernau~\cite{sernau2026abc}, and the Mathlib Community~\cite{mathlib2020} (all \cmd{Apache-2.0}; zero upstream \code{.lean} files are redistributed or modified, $0\;\mathrm{B}$ mutated). External community audit repositories without explicit SPDX headers (\code{lean4export-dag}, \code{consilience-gln-statement-map}) are recorded with \cmd{NOASSERTION} per PBOM~v1.2.0 policy.
+  \item \textbf{Layer~3 (This Independent Audit --- \cmd{CC-BY-4.0} / \cmd{Apache-2.0}).} This monograph is licensed under \cmd{CC-BY-4.0}. All original Python audit/reconciliation scripts, JSON certificates, PBOM~v1.2.0 manifests, CI workflows, and our two original standalone Lean~4.34.1 verification files (\code{ToGLAndEpsilonWitnessCert.lean} and \code{glmeas\_section\_scoping\_probe.lean}) are licensed under \cmd{Apache-2.0}. We separate \textbf{Tier~1 (In-Scope, Machine-Checked)}---the $129{,}497$-file DAG/anti-cheat scan, $29/29$ verbatim statement audit, $100.00\%$ LIFO parser reconciliation, live $37{,}779$-line Lean~4.34.1 kernel scan, $14/14$ zero-\cmd{sorry} formal theorems, three-way git-blob lineage, and $7/7$ multi-checker certification of the $649$-file RH cone---from \textbf{Tier~2 (Out-of-Scope)}---cluster-scale multi-checker replay of all $129{,}496$ files in \code{Results.All} and full domain-specialist semantic certification of Stratum~III custom interfaces and the four flagged Tier~C \code{Classical.epsilon} sites.
+\end{itemize}
+
+\paragraph{Tooling and AI-Supervision Disclosure.}
+Deterministic Python extraction, AST/LIFO/DAG analyzers, exact \cmd{Fraction} arithmetic verifiers, Lean~4.34.1/Rust/verified-kernel binaries, and Google Gemini (December~2026) under direct human supervision assisted in preparing the audit scripts, formal witness certificates, and manuscript. The author assumes sole responsibility for the content, accuracy, and verification of all claims in this monograph.
+
+\section{Repository Anatomy, Complete 129,497-File DAG, and Anti-Cheat Scan}
+\label{sec:anatomy}
+
+We inspected a pinned read-only mirror of \code{constantterm/gln} at commit \cmd{9924a353b78b\allowbreak 2920c20f\allowbreak df585ae0\allowbreak e302d620\allowbreak 6451} (pushed December~29, 2026, \cmd{Apache-2.0}).
+Table~\ref{tab:dirs} summarizes all $15$ top-level source directories alongside exact reachability from \code{Results.All} computed by breadth-first search over the complete $129{,}497$-node import graph.
+
+\begin{table}[htbp]
+\centering
+\caption{Complete $15$-directory anatomy and transitive reachability from \code{Results.All} in \code{constantterm/gln@9924a353b78b} ($129{,}497$ \code{.lean} files including \code{Challenge.lean}; $16{,}369{,}610$ non-empty lines). Individual directory sizes are rounded to $2$ decimal places; the solution total reflects the exact byte sum ($1{,}235{,}831{,}223\;\mathrm{B} = 1{,}178.58\;\mathrm{MiB}$).}
+\label{tab:dirs}
+\tablesize
+\begin{tabularx}{\textwidth}{L{3.5cm} r r r r Y}
+\toprule
+Top-Level Directory & \tcode{.lean} Files & Share (\%) & Size (MiB) & Reachable & Primary Role in Proof Graph \\
+\midrule
+\tcode{AnabelianGeometry} & $42{,}847$ & $33.09\%$ & $269.61$ & $100.00\%$ & Grothendieck section conj.\ \& anabelian reciprocity \\
+\tcode{GaussianModel} & $26{,}908$ & $20.78\%$ & $241.56$ & $100.00\%$ & Foundations (RH cone), covers, Arthur parameters \\
+\tcode{ArtinConjecture} & $24{,}666$ & $19.05\%$ & $181.26$ & $100.00\%$ & Strong Artin over Galois \& general number fields \\
+\tcode{AutomorphicForms} & $7{,}839$ & $6.05\%$ & $45.14$ & $100.00\%$ & $\GL_n$ automorphic forms, $\lambda=1/4$ Maass forms \\
+\tcode{Functoriality} & $6{,}318$ & $4.88\%$ & $162.04$ & $100.00\%$ & Functorial transfers, tensor products, icosahedral \\
+\tcode{AbcConjecture} & $5{,}183$ & $4.00\%$ & $37.27$ & $100.00\%$ & Internal engine ($154$ imports from \tcode{AbelianVarieties}) \\
+\tcode{Reciprocity} & $5{,}016$ & $3.87\%$ & $99.60$ & $100.00\%$ & Regular/all weights, Fontaine--Mazur, local Langlands \\
+\tcode{AlgebraicGeometry} & $2{,}747$ & $2.12\%$ & $72.97$ & $100.00\%$ & Curves, abelian schemes, resolution of singularities \\
+\tcode{AbelianVarieties} & $2{,}470$ & $1.91\%$ & $24.25$ & $100.00\%$ & $p$-adic period bounds, Mumford--Tate, isogenies \\
+\tcode{Results} & $1{,}742$ & $1.35\%$ & $12.65$ & $100.00\%$ & Headline assembly (\tcode{Main}, \tcode{Definitions}, \tcode{Beyond}, \tcode{All}) \\
+\tcode{Motives} & $1{,}235$ & $0.95\%$ & $10.60$ & $100.00\%$ & Abelian motives, Weil conjectures, shtukas \\
+\tcode{ZilberPink} & $939$ & $0.73\%$ & $9.81$ & $100.00\%$ & Internal engine ($97$ imports from \tcode{AbelianVarieties}) \\
+\tcode{ForMathlib} & $767$ & $0.59\%$ & $5.61$ & $100.00\%$ & Reusable number-theory, analysis, Lie, $L$-function lemmas \\
+\tcode{PCurvature} & $659$ & $0.51\%$ & $4.23$ & $100.00\%$ & Grothendieck--Katz $p$-curvature engine \\
+\tcode{PadicHodgeTheory} & $160$ & $0.12\%$ & $1.97$ & $100.00\%$ & de~Rham representations \& Fontaine period rings \\
+\midrule
+\emph{Solution Total (\tcode{Results.All})} & $129{,}496$ & $100.00\%$ & $1{,}178.58$ & $100.00\%$ & $16{,}343{,}441$ non-empty LOC; depth $47$, longest $288$ \\
+\tcode{Challenge.lean} (root) & $1$ & $0.00\%$ & $1.84$ & --- & $37{,}779$ lines ($26{,}169$ non-empty LOC; $516$ \tcode{sorry}) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Four empirical measurements characterize the full repository:
+\begin{enumerate}
+  \item \textbf{Zero dead files in the solution tree.} Every non-\code{Challenge.lean} file ($129{,}496 / 129{,}496 = 100.00\%$) is transitively imported by \code{Results.All} (BFS eccentricity~$47$, DAG longest path~$288$ edges).
+  \item \textbf{Refutation of the ``unreferenced directory'' hypothesis.} Static token scanning of \code{Challenge.lean} yields zero occurrences of \code{Abc}, \code{Szpiro}, or \code{ZilberPink}, which could superficially suggest leftover code. Full import-DAG traversal refutes this: \code{AbelianVarieties.*} issues $154$ direct cross-directory imports into \code{AbcConjecture.*} (e.g., \code{AbcConjecture.NumberFields.Vojta.GaussMap.Main} and \code{AbcConjecture.Foundations.JetTheory.Projections}) and $97$ direct imports from \code{AbelianVarieties.UniformBounds.AndrePinkZannier.*} into \code{ZilberPink.SiegelEffective.*}.
+  \item \textbf{Clean repo-wide $12$-vector static anti-cheat scan.} Across all $129{,}496$ solution files ($16{,}343{,}441$ non-empty lines), our comment-aware scanner detects $0$ occurrences of all $12$ PBOM~v1.2.0 bypass vectors (\cmd{sorry}, \cmd{admit}, \cmd{axiom}, \cmd{native\_decide}, \cmd{unsafe}, \code{@[implemented\_by]}, \code{@[extern]}, \code{debug.skipKernelTC}, \code{@[csimp]}, \code{partial def}, \code{unsafeCast}, and \code{addDeclWithoutChecking}). All $516$ \cmd{sorry} tokens reside exclusively in \code{Challenge.lean} ($419$ \code{theorem} $+$ $10$ \code{lemma} $+$ $87$ \code{Prop}-valued \code{instance}, $419 + 10 + 87 = 516$) as comparator placeholders.
+  \item \textbf{Near-total absence of comments ($1$ comment-only line in $16.37\;\mathrm{M}$ LOC).} Stripping Lean line and block comments reduces total non-empty lines from $16{,}369{,}610$ to $16{,}369{,}609$ (a single comment-only line across the $1.153\;\mathrm{GiB}$ corpus, compared with $28{,}498$ single-line \cmd{{-}{-}} comment lines, or $5.90\%$, in \code{lsernau/abc-lean/src/}). Automated dependency isolation and specification mapping are therefore essential for human review.
+\end{enumerate}
+
+\section{Statement-Faithfulness Baseline, v1.1.0 LIFO/Polarity Scanner, and Three-Way Cross-Reconciliation}
+\label{sec:reconciliation}
+
+Formal kernel checking certifies only that \code{Results.All} inhabits the exact types declared in \code{Challenge.lean} under standard axioms (\code{propext}, \code{Classical.choice}, \code{Quot.sound}); it does not verify that custom interfaces in \code{Challenge.lean} match classical conjectures~\cite{schiller2026,aksoy2026pbom}.
+Across all three concurrent audits (\code{mathadoor-labs} at commit~\code{9924a353b78b}, \code{@LostInIntrospection} at commit~\code{2e2c0bfdd88e}, and \code{@Anuja-Khatri} at commit~\code{9924a353b78b}), \code{Challenge.lean} is byte-for-byte identical: $37{,}779$ lines, $1.838\;\mathrm{MiB}$, SHA-256 prefix \code{7192667d9446d571}, importing only \code{import Mathlib} across $643$ concatenated \code{new\_file} sections ($641$ bare plus $2$ named).
+Zero of the $29$ \code{Results.*} statements stand solely on Mathlib without custom \code{Challenge.lean} definitions ($98.89\%$ of the file by bytes precedes \code{namespace Results} at line~37619), with $0$ \cmd{axiom} declarations and $0$ trivial \code{:= True} definitions.
+
+\subsection{Preserved Stratum~I Classical Anchors}
+Before turning to the upgraded v1.1.0 parser and full $29$-target closure, we preserve the three flagship Stratum~I anchors verified directly in v1.0.0:
+\begin{enumerate}
+  \item \textbf{Classical Riemann Hypothesis (line~37637).} The final conjunct of \code{Results.}\allowbreak\code{riemann\_hypothesis\_standard\_and\_pairs} is literally Mathlib's canonical \code{\_root\_.RiemannHypothesis},
+  \[
+    \forall s \in \CC,\; \zeta(s) = 0 \;\land\; (\neg \exists n \in \NN,\, s = -2(n+1)) \;\land\; s \neq 1 \;\Longrightarrow\; \operatorname{Re}(s) = \tfrac{1}{2},
+  \]
+  proved directly by \code{GaussianFoundations.Main.riemann} (file \code{GaussianModel/Foundations/}\allowbreak\code{RiemannHypothesisAndCodes.lean:9}) with zero custom statement definitions.
+  \item \textbf{Grothendieck--Katz $p$-Curvature Conjecture (lines~35722--35748).} Inside \code{Results.p\_curvature\_theorem}, \code{PCurvatureTheory.Grothendieck} occupies $27$ self-contained lines over pure Mathlib (\code{Polynomial}, \code{NumberField}, \code{Matrix}, \code{PowerSeries}, \code{IsAlgebraic}), asserting $p \mid H_p$ in $(\Ocal_K)[X]$ for all sufficiently large primes $p$ and concluding \code{IsAlgebraic L[X] (y i)} for every formal power-series solution $y_i \in L[[X]]$.
+  \item \textbf{Algebraicity of $\lambda = 1/4$ Maass Hecke Eigenvalues (lines~24885--24899).} Inside \code{Results.eigenvalue\_one\_quarter\_implies\_artin}, \code{Quarter.EigenvaluesAreAlgebraic} occupies $15$ lines over Mathlib's \code{UpperHalfPlane} ($\HH$), \code{CongruenceSubgroup.Gamma0 N}, \code{DirichletCharacter} ($\CC, N$), \code{ContDiffOn} ($\RR, \infty$), \code{Laplacian} ($\Delta = \partial_x^2 + \partial_y^2$), and \code{IsAlgebraic} ($\QQ, a_n$), enforcing $-y^2 \Delta f(z) = f(z)/4$ and vanishing cusp integrals $\int_0^N f(\gamma \cdot (x + z))\,dx = 0$ for all $\gamma \in \mathrm{SL}_2(\ZZ)$.
+\end{enumerate}
+
+\begin{proposition}[Faithfulness of the Stratum~I Differential and Cusp Operators]
+\label{prop:stratum1}
+\leavevmode
+\begin{enumerate}
+  \item[(a)] Let $R$ be a commutative ring, $q \in R[X]$, $A \in M_r(R[X])$, and define $H_n \in M_r(R[X])$ by $H_0 = I_r$ and $H_{n+1} = q H_n' - n q' H_n + H_n A$ (specification lines~35722--35724). Over any field $L$ with a ring homomorphism $R \to L$, every formal power-series vector $y \in L[[X]]^r$ satisfying $q(x)\,y'(x) = A(x)\,y(x)$ obeys $q(x)^n y^{(n)}(x) = H_n(x)\,y(x)$ for all $n \ge 0$; hence $p \mid H_p$ in $(\Ocal_K)[X]$ encodes vanishing $p$-curvature of $\nabla_{d/dx}$ modulo~$p$ at every prime $p \nmid q$.
+  \item[(b)] For any $N \ge 1$, any Dirichlet character $\chi : (\ZZ/N\ZZ)^\times \to \CC^\times$, any $f : \HH \to \CC$ transforming by $f(\gamma \cdot z) = \chi(d) f(z)$ for $\gamma = (\begin{smallmatrix} a & b \\ c & d \end{smallmatrix}) \in \Gamma_0(N)$, and any $\gamma \in \mathrm{SL}_2(\ZZ)$, the map $x \mapsto f(\gamma \cdot (x + z))$ is periodic of period~$N$, so the cuspidality integral $\int_0^N f(\gamma \cdot (x+z))\,dx = 0$ (specification line~24889) is an exact integer-multiple period average at every cusp $\gamma(\infty)$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+For~(a), the base case $n=0$ is $q^0 y = I_r y$. Assuming $q^n y^{(n)} = H_n y$, differentiating yields $n q^{n-1} q' y^{(n)} + q^n y^{(n+1)} = H_n' y + H_n y'$. Multiplying both sides by~$q$ and substituting $q y' = A y$ together with $q^n y^{(n)} = H_n y$ gives
+\[
+  q^{n+1} y^{(n+1)} = q H_n' y - n q' (q^n y^{(n)}) + H_n (q y') = (q H_n' - n q' H_n + H_n A)\,y = H_{n+1} y.
+\]
+For~(b), let $T = (\begin{smallmatrix} 1 & 1 \\ 0 & 1 \end{smallmatrix})$ and $\gamma = (\begin{smallmatrix} a & b \\ c & d \end{smallmatrix}) \in \mathrm{SL}_2(\ZZ)$ with $ad - bc = 1$. Direct matrix multiplication yields
+\[
+  \gamma T^N \gamma^{-1}
+  = \begin{pmatrix} a & b \\ c & d \end{pmatrix}
+    \begin{pmatrix} 1 & N \\ 0 & 1 \end{pmatrix}
+    \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}
+  = \begin{pmatrix} 1 - N a c & N a^2 \\ -N c^2 & 1 + N a c \end{pmatrix}
+  \equiv I_2 \pmod{N}.
+\]
+Thus $\gamma T^N \gamma^{-1} \in \Gamma(N) \subseteq \Gamma_0(N)$ has lower-right entry $1 + Nac \equiv 1 \pmod N$, so $\chi(1 + Nac) = 1$ and $f(\gamma \cdot (x + N + z)) = f((\gamma T^N \gamma^{-1})\,\gamma \cdot (x + z)) = f(\gamma \cdot (x + z))$ for all $x \in \RR$.
+\end{proof}
+
+\subsection{Upgraded v1.1.0 LIFO/Unicode/\texorpdfstring{\code{\_root\_.}}{\_root\_.} and Polarity Analyzer}
+In~\cite{lostinintrospection2026} (Issue~\#179), \code{@LostInIntrospection} highlighted that naive static Lean~4 parsers tracking only flat ASCII identifiers or unstacked \code{namespace} directives mis-resolve roughly a quarter of declarations (for instance collapsing \code{class Smith} at line~11061 to \code{GaussianFoundations.Smith} instead of \code{GaussianFoundations.Places.Smith}).
+Our v1.0.0 baseline scanner already handled basic section nesting ($5{,}136$ pre-\code{Results} $+$ $29$ \code{Results.*} $= 5{,}165$ declarations), yet still missed $66$ declarations and mis-resolved $577$ names ($643$ total errors, $12.29\%$), mainly because it restricted tokens to ASCII (missing all $160$ Unicode declarations such as \code{MainStatements}$_2$ and $\kappa$\code{\_spec}) and did not strip \code{\_root\_.} prefixes (missing all $5$ \code{\_root\_.}-qualified declarations, emitting e.g.\ \code{GaussianFoundations.Places.}\allowbreak\code{\_root\_.GaussianFoundations.Lin.Place} at line~11039).
+
+To fix this cleanly, we implemented \code{01\_gln\_statement\_faithfulness\_auditor\_v1\_1.py} with four upgrades:
+\begin{enumerate}
+  \item \textbf{True LIFO scope stack.} Tracks every \code{namespace} ($851$), \code{section} ($1{,}005$), \code{noncomputable section} ($558$), and \code{end} ($2{,}418$) directive with $0$ stack errors and final stack depth $0$, along with \code{open}, \code{open scoped}, \code{export} ($27$ directives), and \code{variable} binders.
+  \item \textbf{Full Unicode identifier tokenization and \code{\_root\_.} stripping.} Recovers $160/160$ Unicode declarations and $5/5$ \code{\_root\_.} declarations (lines~10254, 10891, 11039, 16723, 18322), resolving line~11061 to \code{GaussianFoundations.Places.Smith} and line~11039 to \code{GaussianFoundations.Lin.Place}.
+  \item \textbf{Complete declaration inventory and \code{deriving} synthesis.} Parses all $5{,}231$ declarations ($5{,}202$ pre-\code{Results} $+$ $29$ \code{Results.*}: $3{,}367$ \code{def}, $689$ \code{structure}, $438$ \code{theorem}, $377$ \code{abbrev}, $299$ \code{instance}, $44$ \code{class}, $10$ \code{lemma}, $6$ \code{inductive}, $1$ \code{alias}), matching \code{@Anuja-Khatri}'s $5{,}202$ pre-headline count with zero delta, plus $11$ \code{deriving}-generated instances.
+  \item \textbf{$1$--$2$ hop constructive witness polarity engine.} Distinguishes universal hypotheses ($\forall \ldots,\, P \to \cdots$) from positive/existential witness assertions ($\exists \ldots,\, P$) across $13$ major custom interface predicates (\code{IsLocalLanglandsData}, \code{Datum.IsLanglands}, \code{IsVariety}, \code{IsSmoothProper}, \code{Model.Geometric}, \code{Model.Isobaric}, \code{AutomorphicRepresentation.Rep}, \code{CompletedLDataExist}, \code{MainStatements}$_2$\code{.Langlands}, \code{ArthurParameters.Chevalley}, \code{ArthurParameters.Split}, \code{Places.Smith}, and \code{AbelianMotives.Base}).
+\end{enumerate}
+
+Table~\ref{tab:parser} benchmarks parser resolution accuracy against ground-truth declarations and the $521$ non-\code{.\_proof\_*} targets inside \code{comparator.json} ($29$ headlines $+$ $492$ helper assertions $= 521$).
+The three \code{comparator.json} targets absent from explicit syntax are compiler-generated \code{deriving} instances (\code{instCompactSpaceCompletion}, \code{instIsTopologicalGroupCompletion}, \code{instTotallyDisconnectedSpaceCompletion}) attached to \code{MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.Completion} at lines~30223--30224; modeling \code{deriving} lifts non-proof recall from $518/521$ ($99.42\%$) to $521/521$ ($100.00\%$).
+
+\begin{table}[htbp]
+\centering
+\caption{Parser resolution benchmark on \code{Challenge.lean} ($37{,}779$ lines, $5{,}231 = 5{,}202 + 29$ total declarations) and ground-truth \code{comparator.json} non-proof targets ($521 = 29 + 492$).}
+\label{tab:parser}
+\tablesize
+\begin{tabularx}{\textwidth}{Y r r r r}
+\toprule
+Parser Implementation & Full-File Accuracy ($5{,}231$) & \tcode{comparator.json} Recall ($521$) & Unicode ($160$) & \tcode{\_root\_.} ($5$) \\
+\midrule
+Naive namespace-only ASCII & $3{,}415 / 5{,}231$ ($65.28\%$) & $457 / 521$ ($87.72\%$) & $0 / 160$ & $0 / 5$ \\
+v1.0.0 baseline scanner & $4{,}588 / 5{,}231$ ($87.71\%$) & $472 / 521$ ($90.60\%$) & $0 / 160$ & $0 / 5$ \\
+\textbf{v1.1.0 explicit LIFO + Unicode} & \textbf{$5{,}231 / 5{,}231$ ($100.00\%$)} & \textbf{$518 / 521$ ($99.42\%$)} & \textbf{$160 / 160$} & \textbf{$5 / 5$} \\
+\textbf{v1.1.0 + \tcode{deriving} modeling} & \textbf{$5{,}231 / 5{,}231$ ($100.00\%$)} & \textbf{$521 / 521$ ($100.00\%$)} & \textbf{$160 / 160$} & \textbf{$5 / 5$} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+On polarity, the engine confirms two central structural invariants.
+First, \code{LocalCorrespondence.IsLocalLanglandsData} (\code{L8273}) appears as a direct universal guard in exactly $12$ \code{Results.*} headlines ($15$ direct clauses) and is existentially discharged by a single declaration in the entire $37{,}779$-line file: \code{Results.words} $\to$ \code{LocalCorrespondence.LLC} (\code{L8289}).
+Second, \code{LocalLanglandsTheory.Datum.IsLanglands} (\code{L9890}) is discharged existentially along $5$ unfolded $1$--$2$ hop paths (through $4$ witness definitions led by \code{LocalLanglandsTheory.LanglandsGroup} at \code{L9894}), including the verified $2$-hop chain \code{Results.riemann\_hypothesis\_automorphic\_and\_sato\_tate} $\to$ \code{SectionsAndComplements.Close.Gb.SatoTate} (\code{L33271}) $\to$ \code{LocalLanglandsTheory.LanglandsGroup} (\code{L9894}).
+
+\subsection{Complete 29/29 Three-Way Cross-Reconciliation Matrix and Methodological Delta Proof}
+Table~\ref{tab:threeway} aligns all $29$ \code{Results.*} headlines side-by-side across three independent methodologies: (1)~our v1.0.0 and v1.1.0 static analyzers (body-explicit vs.\ full dot-notation/variable closure), (2)~\code{@LostInIntrospection}'s Stage~2 compiled Lean kernel DuckDB export~\cite{lostinintrospection2026} (Raw Cone, Non-Compiler Cone, and Mathlib Leaves), and (3)~\code{@Anuja-Khatri}'s text-parsed statement map~\cite{anujakhatri2026} (Repo Names, Reached Declarations, and direct LLC guards).
+
+\begin{table}[htbp]
+\centering
+\caption{Complete $29/29$ three-way cross-reconciliation matrix comparing \code{mathadoor-labs} (v1.0.0 and v1.1.0 Body/Full), Stage~2 compiled DuckDB~\cite{lostinintrospection2026} (Raw, Non-Comp, and Mathlib Leaves), and the statement map~\cite{anujakhatri2026} (Direct Names, Reached, and LLC Guards). Direct names match~\cite{anujakhatri2026} on $28/29$ headlines; LLC guards match on $29/29$ ($15 = 15$).}
+\label{tab:threeway}
+\tablesize
+\setlength{\tabcolsep}{2.2pt}
+\renewcommand{\arraystretch}{0.95}
+\begin{tabularx}{\textwidth}{r Y r r r r r r r r}
+\toprule
+\# & \tcode{Results.*} Headline & v1.0 & v1.1 D & v1.1 R & DK-R & DK-NC & DK-ML & SM N/R & LLC \\
+\midrule
+1 & \tcode{words} & 21/584 & 22/22 & 979/1098 & 2530 & 1372 & 2055 & 22/1021 & 2/2 \\
+2 & \tcode{cusp\_forms\_are\_covers} & 4/164 & 4/4 & 539/625 & 639 & 448 & 967 & 4/598 & 0/0 \\
+3 & \tcode{ramanujan\_selberg} & 8/232 & 8/8 & 393/476 & 125 & 112 & 570 & 8/404 & 1/1 \\
+4 & \tcode{riemann\_hyp\_std\_...}$^{*}$ & 14/185 & 14/14 & 327/387 & 541 & 441 & 957 & 14/326 & 1/1 \\
+5 & \tcode{base\_change\_ind\_...}$^{*}$ & 10/198 & 10/10 & 575/672 & 638 & 500 & 1002 & 10/835 & 2/2 \\
+6 & \tcode{purity\_and\_rh...}$^{*}$ & 8/350 & 8/8 & 567/676 & 974 & 571 & 1304 & 8/546 & 1/1 \\
+7 & \tcode{eigenvalue\_quarter...}$^{*}$ & 8/259 & 8/8 & 461/572 & 164 & 132 & 545 & 8/447 & 0/0 \\
+8 & \tcode{cusp\_forms\_equiv...}$^{*}$ & 15/353 & 30/31 & 816/1017 & 602 & 464 & 891 & 23/858 & 0/0 \\
+9 & \tcode{functoriality\_all\_...}$^{*}$ & 11/463 & 12/12 & 1214/1330 & 2059 & 1311 & 1688 & 12/1361 & 0/0 \\
+10 & \tcode{galois\_to\_automorphic} & 6/154 & 6/6 & 659/744 & 550 & 357 & 1055 & 6/634 & 1/1 \\
+11 & \tcode{rh\_automorphic\_st...}$^{*}$ & 19/373 & 19/20 & 647/737 & 1273 & 865 & 1512 & 19/683 & 2/2 \\
+12 & \tcode{automorphic\_to\_galois} & 15/420 & 15/15 & 748/831 & 1242 & 679 & 1436 & 15/794 & 1/1 \\
+13 & \tcode{arithmetic\_reps\_dR}$^{*}$ & 6/86 & 6/6 & 447/518 & 961 & 576 & 1355 & 6/436 & 1/1 \\
+14 & \tcode{weight\_monodromy\_thm}$^{*}$ & 5/134 & 5/5 & 562/595 & 1317 & 645 & 1421 & 5/544 & 0/0 \\
+15 & \tcode{artin\_type\_implies...}$^{*}$ & 7/137 & 7/7 & 565/638 & 954 & 516 & 1071 & 7/571 & 1/1 \\
+16 & \tcode{weights\_zero\_one\_...}$^{*}$ & 9/301 & 11/11 & 641/739 & 1364 & 798 & 1733 & 11/623 & 1/1 \\
+17 & \tcode{hasse\_weil\_smooth\_...}$^{*}$ & 12/536 & 13/13 & 840/959 & 1445 & 910 & 1585 & 13/878 & 1/1 \\
+18 & \tcode{section\_conjecture\_...}$^{*}$ & 57/285 & 58/59 & 298/384 & 892 & 534 & 1063 & 58/292 & 0/0 \\
+19 & \tcode{p\_curvature\_theorem} & 12/28 & 12/12 & 24/41 & 235 & 147 & 533 & 12/24 & 0/0 \\
+20 & \tcode{ramanujan} & 0/0 & 1/1 & 394/476 & 125 & 112 & 570 & 1/405 & 0/0 \\
+21 & \tcode{riemannForMotives} & 0/0 & 3/3 & 1081/1222 & 2186 & 1322 & 2128 & 3/1110 & 0/0 \\
+22 & \tcode{automorphyOfMotives} & 0/0 & 2/2 & 1008/1127 & 1534 & 987 & 1693 & 2/1040 & 0/0 \\
+23 & \tcode{grandRiemann} & 0/0 & 2/2 & 723/812 & 1400 & 968 & 1568 & 2/753 & 0/0 \\
+24 & \tcode{eigenvalueOneQuarter} & 0/0 & 2/2 & 789/906 & 1018 & 568 & 1151 & 2/772 & 0/0 \\
+25 & \tcode{points\_are\_zeros\_...}$^{*}$ & 4/90 & 4/4 & 108/153 & 185 & 123 & 258 & 4/107 & 0/0 \\
+26 & \tcode{shtukas\_definition} & 2/119 & 3/3 & 247/396 & 652 & 468 & 652 & 3/257 & 0/0 \\
+27 & \tcode{periodRings} & 2/85 & 2/2 & 257/258 & 715 & 321 & 620 & 2/203 & 0/0 \\
+28 & \tcode{arthurForm} & 5/15 & 5/6 & 11/36 & 74 & 48 & 336 & 5/11 & 0/0 \\
+29 & \tcode{genericTempered} & 1/9 & 1/1 & 5/29 & 59 & 41 & 327 & 1/5 & 0/0 \\
+\midrule
+\multicolumn{2}{l}{\emph{Aggregate sum across 29 headlines}} & \emph{5560} & --- & \emph{15925/18454} & \emph{26453} & \emph{16336} & \emph{32046} & \emph{16538} & \emph{15/15} \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}\raggedright\tablesize Columns: v1.0 = baseline Dir/Tr; v1.1 D and v1.1 R = Body/Full (with dot-notation + \tcode{variable}); DK-R/DK-NC/DK-ML = Stage~2 DuckDB Raw, Non-Comp, Mathlib Leaves~\cite{lostinintrospection2026}; SM N/R = statement-map Direct Names / Reached~\cite{anujakhatri2026}; LLC = direct \tcode{IsLocalLanglandsData} guard clauses (v1.1 / \cite{anujakhatri2026}). $^{*}$Full verbatim names are listed in Table~\ref{tab:cones29}.
+\end{table}
+
+Aggregate agreement between our v1.1.0 body-explicit parser and the statement map~\cite{anujakhatri2026} is striking: exact integer parity on $28/29$ direct-name counts (the sole difference is \#8 \code{cusp\_forms\_equiv\_irreducible\_representations}, where v1.1.0 captures nested \code{open GeneralLinearForms.MainStatements}$_2$ \code{LanglandsGroupUniqueness in} and \code{r.Gives} dot-notation), exact $29/29$ parity on direct \code{IsLocalLanglandsData} guards ($15 = 15$), and a union of $3{,}432$ reached pre-headline declarations versus $3{,}416$ in~\cite{anujakhatri2026} ($0.47\%$ delta; $4{,}029$ under full dot-notation).
+
+Comparing the Stage~2 compiled DuckDB counts~\cite{lostinintrospection2026} against the statement map~\cite{anujakhatri2026} and v1.1.0 reveals a clean, provable \textbf{two-sided methodological delta} explaining every single divergence in Table~\ref{tab:threeway}:
+\begin{enumerate}
+  \item \textbf{Compiler auxiliaries (\code{Raw} $-$ \code{Non-Comp} $= 10{,}117$).} Across the $29$ headlines, the difference between the compiled DuckDB Raw Cone ($26{,}453$) and Non-Compiler Cone ($16{,}336$) isolates compiler-generated constructors (\code{.mk}), structure projections, recursors (\code{.rec}/\code{.recOn}), and \code{.\_proof\_*}/\code{\_match\_*} auxiliaries emitted into \code{.olean} terms.
+  \item \textbf{Why DuckDB Non-Comp $\ge$ text map on $17/29$ headlines (implicit typeclass and dot-notation gap).} Compiled kernel export captures implicitly synthesized typeclass instances ($299$ explicit $+$ $11$ \code{deriving} instances) and elaborated dot-notation projections omitted by plain text traversal. For example, on \code{Results.genericTempered}, text-only traversal stops at $5$ declarations (\code{v1.1} Body $= 5$, statement map $= 5$), whereas enabling dot-notation chains (\code{G.Ramanujan}) reaches $29$ (\code{v1.1} Full) toward the DuckDB export's $41$ Non-Comp ($59$ Raw).
+  \item \textbf{Why DuckDB Non-Comp $<$ text map and v1.1.0 on $12/29$ headlines (\code{Prop}-valued \code{structure} constructor barrier).} On $12$ headlines, most starkly \code{ramanujan\_selberg} (DuckDB Non-Comp $= 112$ vs.\ statement map $= 404$ and v1.1.0 Body $= 393$) and \code{eigenvalue\_one\_quarter\_implies\_artin} ($132$ vs.\ $447$ and $461$), major mathematical clauses are packaged as fields of \code{Prop}-valued \code{structure}s (such as \code{MainClauses.ArithmeticGeometry.Eigen.OverField} at \code{L22882} and \code{MainClauses.ArithmeticGeometry.MaassFormsAdelic.Result} at \code{L25007}). In Lean~4's kernel, the theorem signature references the inductive type constant $S$, whose own type records only its parameters while the field propositions reside on constructor $S.\code{mk}$. Consequently, a type-level dependency walk over the exported theorem signature halts at $S$ unless it explicitly steps into $S.\code{mk}$. As a direct falsification test, truncating our v1.1.0 static traversal at \code{structure} field bodies drops \code{ramanujan\_selberg} from $393$ to $52$ and \code{eigenvalue\_one\_quarter\_implies\_artin} from $461$ to $107$, strictly below the DuckDB Non-Comp counts. Kernel-export analysis~\cite{lostinintrospection2026} and source-level body traversal (v1.1.0 and~\cite{anujakhatri2026}) are therefore strictly complementary.
+\end{enumerate}
+
+\section{Closing 29/29 Verbatim Statement Fidelity and Complete 29-Headline Bimodal Cone Map}
+\label{sec:remaining14}
+
+In~\cite{lostinintrospection2026} (Issue~\#179), \code{@LostInIntrospection} published verbatim line-anchored audits for $15$ of the $29$ \code{Results.*} headlines (\code{docs/gln\_stratum3\_audit.md}) plus $6$ core $2$--$3$ hop building blocks (\code{docs/gln\_deep\_leaf\_audit.md}: \code{DeRhamPeriods}/\code{BdR}, \code{capelli}, \code{Ad}/\code{G}/\code{AdelicFunction}, \code{WD}/\code{WD.Irr}, \code{Irr}, and \code{RankinSelbergIntegral}, all verified \code{faithful\_to\_classical}), while marking the remaining $14$ headlines as metrics-only.
+To close full $29/29$ verbatim coverage without duplicating prior work ($15 + 14 = 29$, $0$ overlap), we audited every verbatim signature and constituent clause of all $14$ remaining headlines directly in \code{Challenge.lean} (\code{V11\_REMAINING14\_VERBATIM\_AUDIT.json}) and reconciled the single classification discrepancy on \code{Results.shtukas\_definition}.
+
+Table~\ref{tab:verdicts29} assembles a complete, self-contained $29/29$ statement-faithfulness catalog in canonical \code{Challenge.lean} order (\code{\#1}--\code{\#29}, aligned row-for-row with Table~\ref{tab:threeway}):
+\begin{itemize}
+  \item \textbf{Prior $15$-headline audit~\cite{lostinintrospection2026} (canonical issue-body verdicts):} $13$ \code{faithful\_to\_classical} $+$ $1$ \code{faithful\_to\_stated\_abstraction} (\code{points\_are\_zeros\_definition}) $+$ $1$ \code{non\_standard\_requires\_expert\_review} (\code{shtukas\_definition}, reconciled here against \code{gln\_stratum3\_audit.md}'s conflicting \code{faithful\_to\_classical}) $= 15$.
+  \item \textbf{This work ($14$ remaining headlines):} $1$ \code{faithful\_to\_classical} (\code{p\_curvature\_theorem}) $+$ $11$ \code{faithful\_with\_scope\_caveat} $+$ $2$ \code{faithful\_to\_stated\_abstraction} (\code{cusp\_forms\_are\_covers}, \code{cusp\_forms\_equiv\_irreducible\_representations}) $+$ $0$ \code{non\_standard\_requires\_expert\_review} $= 14$.
+  \item \textbf{Unified $29/29$ totals:} $14$ \code{faithful\_to\_classical} $+$ $11$ \code{faithful\_with\_scope\_caveat} $+$ $3$ \code{faithful\_to\_stated\_abstraction} $+$ $1$ \code{non\_standard\_requires\_expert\_review} $= 29$.
+\end{itemize}
+\paragraph{Rubric-Alignment Transparency Note.}
+Readers comparing the two subsets in Table~\ref{tab:verdicts29} should note a deliberate rubric distinction: our $14$-headline audit assigns \code{faithful\_with\_scope\_caveat} whenever outer or inner \code{IsLocalLanglandsData} guards or explicit scope boundaries (such as projective-vs.-proper omissions or the omitted Colmez--Fontaine converse) are present, whereas \code{@LostInIntrospection}~\cite{lostinintrospection2026} tracks local Langlands guards separately while labeling classical theorem statements \code{faithful\_to\_classical}.
+
+\clearpage
+{\setlength{\tabcolsep}{2.1pt}
+\renewcommand{\arraystretch}{0.94}
+\begin{longtable}{>{\tablesize}r >{\tablesize}L{4.00cm} >{\tablesize}l >{\tablesize}c >{\tablesize}L{3.76cm} >{\tablesize}L{4.63cm}}
+\caption{Complete self-contained $29/29$ verbatim statement-faithfulness catalog in canonical \code{Challenge.lean} order (\code{\#1}--\code{\#29}, matching Table~\ref{tab:threeway}), unifying the prior $15$-headline audit~\cite{lostinintrospection2026} ($13 + 1 + 1 = 15$) with our verbatim audit of the remaining $14$ headlines ($1 + 11 + 2 + 0 = 14$). Combined totals: $14$ \code{faithful\_to\_classical}, $11$ \code{faithful\_with\_scope\_caveat}, $3$ \code{faithful\_to\_stated\_abstraction}, and $1$ \code{non\_standard\_requires\_expert\_review} ($14 + 11 + 3 + 1 = 29$).}
+\label{tab:verdicts29}\\
+\toprule
+\# & \tcode{Results.*} Headline & Lines & Source & Verdict & Scope / Semantic Basis \\
+\midrule
+\endfirsthead
+\multicolumn{6}{l}{\tablesize\emph{Table~\ref{tab:verdicts29} (continued): Complete $29/29$ verbatim statement-faithfulness catalog.}}\\
+\toprule
+\# & \tcode{Results.*} Headline & Lines & Source & Verdict & Scope / Semantic Basis \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\tablesize\emph{Continued on next page}}\\
+\endfoot
+\bottomrule
+\multicolumn{6}{@{}p{\textwidth}@{}}{\vspace{2pt}\raggedright\tablesize $^{*}$Full verbatim names appear in Table~\ref{tab:cones29}. LLC notations ($O/I$) count outer top-level / inner-or-inherited \tcode{IsLocalLanglandsData} guard clauses. Totals: prior audit~\cite{lostinintrospection2026} $13 + 1 + 1 = 15$; this work $1 + 11 + 2 + 0 = 14$; combined $14 + 11 + 3 + 1 = 29$. Note rubric difference: this work tags guarded/scoped theorems \tcode{faithful\_with\_scope\_caveat}, whereas~\cite{lostinintrospection2026} records LLC guards separately while labeling classical statements \tcode{faithful\_to\_classical}.}
+\endlastfoot
+1 & \tcode{words} & 37621--625 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_classical} & Unconditional $\exists\,a\,\varepsilon\,r$, \tcode{IsLocal}\allowbreak\tcode{LanglandsData} (9 HT/Henniart axioms) \\
+2 & \tcode{cusp\_forms\_are\_covers} & 37627--628 & This work & \tcode{faithful\_to\_}\allowbreak\tcode{stated\_abstraction} & Global correspondence over custom Gaussian-model cover-group framework (0 LLC) \\
+3 & \tcode{ramanujan\_selberg} & 37630--632 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_classical} & Exact Satake $\|z\|=1$ and global temperedness at all places (\tcode{L19852}--\tcode{L19857}) \\
+4 & \tcode{riemann\_hyp\_std\_...}$^{*}$ & 37634--637 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_classical} & Canonical Mathlib \tcode{\_root\_.}\allowbreak\tcode{RiemannHypothesis} (\tcode{riemannZeta}), plus pairs \\
+5 & \tcode{base\_change\_ind\_...}$^{*}$ & 37639--641 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_classical} & Arbitrary \tcode{[NumberField F]} base change, automorphic induction, Strong Artin \\
+6 & \tcode{purity\_and\_rh...}$^{*}$ & 37643--645 & This work & \tcode{faithful\_with\_}\allowbreak\tcode{scope\_caveat} & Purity \& RH for custom \tcode{HasseWeil}\allowbreak\tcode{WithTrueFactors}; 1 outer + 1 inner LLC \\
+7 & \tcode{eigenvalue\_quarter...}$^{*}$ & 37647--648 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_classical} & Classical Maass $\lambda=1/4$ Hecke algebraicity implies Artin (\tcode{L31131}--\tcode{L31134}) \\
+8 & \tcode{cusp\_forms\_equiv...}$^{*}$ & 37650--656 & This work & \tcode{faithful\_to\_}\allowbreak\tcode{stated\_abstraction} & Langlands-group bijection over custom \tcode{Datum}/\tcode{Langlands}; 1 inner LLC \\
+9 & \tcode{functoriality\_all\_...}$^{*}$ & 37658--659 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_classical} & \tcode{LGroupGalois}\allowbreak\tcode{RepresentationsTheorem}, \tcode{Forms.transfer}/\tcode{trick}/\tcode{lift} \\
+10 & \tcode{galois\_to\_automorphic} & 37661--662 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_classical} & \tcode{Model.Geometric} (\tcode{L23677}): 3 classical Fontaine--Mazur conditions \\
+11 & \tcode{rh\_automorphic\_st...}$^{*}$ & 37664--670 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_classical} & Automorphic RH and Sato--Tate via verbatim \tcode{LocalFactors}/\tcode{IsSerreFactors} \\
+12 & \tcode{automorphic\_to\_galois} & 37672--675 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_classical} & Arbitrary \tcode{[NumberField F]}, rank $r$; Galois $\to\GL_r(\overline{\QQ}_\ell)$, \tcode{IsDeRham} \\
+13 & \tcode{arithmetic\_reps\_dR}$^{*}$ & 37677--679 & This work & \tcode{faithful\_with\_}\allowbreak\tcode{scope\_caveat} & Unconditional \tcode{GlobalDeRham} for pure semisimple reps; conj.\ 3 LLC-guarded \\
+14 & \tcode{weight\_monodromy\_thm}$^{*}$ & 37681--682 & This work & \tcode{faithful\_with\_}\allowbreak\tcode{scope\_caveat} & Small-\'etale $\ell$-adic \tcode{Ext}$^i$, \tcode{IsSmoothProper}, $\ell\neq p$ \& $\ell=p$ (char~0, 0 LLC) \\
+15 & \tcode{artin\_type\_implies...}$^{*}$ & 37684 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_classical} & Arbitrary \tcode{[NumberField F]} continuous $\GL_n(\CC)$ Artin-type $\Rightarrow$ Artin \\
+16 & \tcode{weights\_zero\_one\_...}$^{*}$ & 37686--690 & This work & \tcode{faithful\_with\_}\allowbreak\tcode{scope\_caveat} & Classical \tcode{AbelianVariety}, Faltings Tate/semisimplicity; conj.\ 2 LLC-guarded \\
+17 & \tcode{hasse\_weil\_smooth\_...}$^{*}$ & 37692--697 & This work & \tcode{faithful\_with\_}\allowbreak\tcode{scope\_caveat} & Projective \tcode{HasseWeilSerre} vs.\ non-projective \tcode{Proper}/\tcode{Complete} (1/4 LLC) \\
+18 & \tcode{section\_conjecture\_...}$^{*}$ & 37699--723 & This work & \tcode{faithful\_with\_}\allowbreak\tcode{scope\_caveat} & Classical closed/open/birational + Ihara; 52/57 custom reciprocity/tower (0 LLC) \\
+19 & \tcode{p\_curvature\_theorem} & 37725--728 & This work & \textbf{\tcode{faithful\_to\_classical}} & All 12 conjuncts pure Mathlib + 28 defs incl.\ model/basis independence (0 LLC) \\
+20 & \tcode{ramanujan} & 37730 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_classical} & \tcode{type\_of\%} alias of \#3 (exact Satake $\|z\|=1$ and global temperedness) \\
+21 & \tcode{riemannForMotives} & 37732 & This work & \tcode{faithful\_with\_}\allowbreak\tcode{scope\_caveat} & \tcode{type\_of\%} conjunction inheriting \#6, \#10, \#17 scopes and guards (0/8 LLC) \\
+22 & \tcode{automorphyOfMotives} & 37734 & This work & \tcode{faithful\_with\_}\allowbreak\tcode{scope\_caveat} & \tcode{type\_of\%} conjunction inheriting \#10, \#17 scopes and guards (0/6 LLC) \\
+23 & \tcode{grandRiemann} & 37736 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_classical} & Arbitrary $\GL_n$ isobaric sums and Rankin--Selberg families over \tcode{[NumberField F]} \\
+24 & \tcode{eigenvalueOneQuarter} & 37738 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_classical} & Selberg $\lambda_1 \ge 1/4$ spectral bound and Artin correspondence alias \\
+25 & \tcode{points\_are\_zeros\_...}$^{*}$ & 37753 & \cite{lostinintrospection2026} & \tcode{faithful\_to\_}\allowbreak\tcode{stated\_abstraction} & Abstract \tcode{[Field k] [Ground k]} + Hilbert space (0 \tcode{NumberField} leaves by design) \\
+26 & \tcode{shtukas\_definition} & 37755 & Reconciled & \tcode{non\_standard\_}\allowbreak\tcode{requires\_}\allowbreak\tcode{expert\_review} & Bespoke char-0 \tcode{GaussianFoundations}/\allowbreak ultrafilter shtukas; reconciled vs.\ \tcode{stratum3} \\
+27 & \tcode{periodRings} & 37757 & This work & \tcode{faithful\_with\_}\allowbreak\tcode{scope\_caveat} & Fontaine rings, FES, Berger monodromy, $D_{\mathrm{st}}$ full faithf.\ (no C--F converse) \\
+28 & \tcode{arthurForm} & 37770--773 & This work & \tcode{faithful\_with\_}\allowbreak\tcode{scope\_caveat} & Local unramified Arthur-parameter Ramanujan for split groups (not global packets) \\
+29 & \tcode{genericTempered} & 37775 & This work & \tcode{faithful\_with\_}\allowbreak\tcode{scope\_caveat} & Smallest surface (1 name / 9 defs, 0 LLC); generic $+$ Iwahori-spherical $\Rightarrow$ tempered \\
+\end{longtable}}
+
+\subsection{Key Semantic Clarifications and Resolution of \texorpdfstring{\code{Results.shtukas\_definition}}{Results.shtukas\_definition}}
+Four verbatim findings from Table~\ref{tab:verdicts29} and a targeted re-audit of \code{Results.shtukas\_definition} merit explicit documentation:
+\begin{itemize}
+  \item \textbf{\code{Results.p\_curvature\_theorem} (\code{L37725}--\code{L37728}, \code{faithful\_to\_classical}).} All $12$ conjuncts stand on pure Mathlib plus $28$ self-contained definitions covering Grothendieck's and Katz's $p$-curvature conjectures (smooth integral schemes, Tannakian generic differential Galois Lie algebra, function fields, coordinates, affine line, number-field ODEs) together with explicit spreading-out and basis independence (\code{IndependenceOnVarieties}, \code{IndependenceOverFunctionFields}, \code{LieAlgebraIsSubspace} at \code{L36372}--\code{L36390}).
+  \item \textbf{\code{Results.arthurForm} (\code{L37770}--\code{L37773}) and \code{Results.genericTempered} (\code{L37775}).} Verbatim inspection clarifies \code{ArthurParameters.DualLieAlgebra.exists\_dual} (\code{L37497}--\code{L37498}): it is purely a local dual-Lie-algebra non-vacuity witness inside conjunct~3b, whereas conjunct~1 (\code{ArthurRamanujanSplitReductive}, \code{L37477}--\code{L37478}) states the substantive local unramified Arthur-parameter form of the Ramanujan conjecture ($g_i = u_i q^{d_i/2}$ from a commuting unitary torus automorphism and $\mathfrak{sl}_2$-triple in the dual Lie algebra) for split semisimple and reductive groups rather than global Arthur packets. \code{Results.genericTempered} has the smallest custom surface in the repository ($1$ direct name, $9$ transitive definitions, $0$ LLC guards), stating generic plus Iwahori-spherical implies tempered for split groups at finite places.
+  \item \textbf{\code{Results.periodRings} (\code{L37757}) and \code{Results.weight\_monodromy\_theorem} (\code{L37681}--\code{L37682}).} \code{periodRings} builds directly on Mathlib's \code{WittVector.fontaineTheta}, \code{AdicCompletion}, and \code{Localization} ($0$ LLC guards), proving Fontaine's period-ring laws, the Fundamental Exact Sequence, Berger $p$-adic monodromy, the Weil--Deligne functor, weak admissibility (\code{semistable} $\Rightarrow$ \code{weakly admissible}), and full faithfulness of $D_{\mathrm{st}}$, while omitting Colmez--Fontaine essential surjectivity. \code{weight\_monodromy\_theorem} uses genuine small-\'etale-site $\ell$-adic cohomology (\code{Sheaf X.smallEtaleTopology}, \code{Ext}$^i(1, \ZZ/\ell^n)$, \code{L6691}/\code{L7267}/\code{L7488}--\code{L7516}), proving both $\ell \neq p$ and Jannsen $\ell = p$ (with \code{IsOpen H} finite-index potential semistability, \code{L2090}/\code{L2111}) for arbitrary \code{IsSmoothProper d f} (\code{L26086}) in characteristic~$0$ with $0$ LLC guards.
+  \item \textbf{Discrepancy resolution on \code{Results.shtukas\_definition} (\code{L37755}).} In Issue~\#179, the main issue body tagged \code{Results.shtukas\_definition} as \code{non\_standard\_requires\_expert\_review}, whereas the companion file \code{docs/gln\_stratum3\_audit.md} recorded \code{faithful\_to\_classical}. Verbatim inspection confirms that the canonical verdict is \textbf{\code{non\_standard\_requires\_expert\_review}}: \code{AbelianMotives.Shtukas} (\code{L37222}--\code{L37223}) packages bespoke characteristic-$0$ Gaussian-model, ultrafilter, and probabilistic noise structures (\code{NoisesExist} \code{L28377}, \code{AbelianMotives.Base} \code{L28909}--\code{L28929}, \code{HeightedPlaceSystem} \code{L27988}, \code{LangTheoremOverIntegers} \code{L28702}) proposing an original ``shtukas over $\operatorname{Spec}\ZZ$'' notion rather than Drinfeld's classical moduli stack over a curve $X/\FF_q$~\cite{lafforgue2002}, and conjunct~2 wraps \code{type\_of\% (Crossings.}$\kappa$\code{\_spec B.R.curve)} (\code{L17008}, literally \code{Classical.epsilon\_spec} for a custom crossing-length Radon kernel) alongside filter non-degeneracy \code{thin.NeBot}.
+\end{itemize}
+
+\subsection{Complete 29-Headline Minimal-Cone Size Map and the 8.68x Bimodal Cliff}
+Evaluating exact transitive import closures over the complete $129{,}497$-file graph yields minimal-cone sizes for all $29$ \code{Results.*} headlines (\code{V11\_PER\_HEADLINE\_CONE\_SIZES.json}, Table~\ref{tab:cones29}).
+Two striking architectural properties emerge:
+\begin{enumerate}
+  \item \textbf{A sharp $8.68\times$ bimodal cliff.} Zero full \code{Results.*} headlines lie under $1{,}200$ files. Exactly $6$ Tier-1 headlines occupy $1{,}955$--$8{,}340$ files (\code{points\_are\_zeros\_definition} at $1{,}955$, \code{arthurForm} at $2{,}704$, \code{genericTempered} at $2{,}715$, \code{p\_curvature\_theorem} at $4{,}141$, \code{shtukas\_definition} at $5{,}609$, and \code{periodRings} at $8{,}340$). Immediately beyond \code{periodRings}, an $8.68\times$ jump ($72{,}423 / 8{,}340 \approx 8.68$) separates the remaining $23$ Tier-2 headlines, which cluster tightly between $72{,}423$ and $78{,}623$ files ($10.72\;\mathrm{M}$--$11.45\;\mathrm{M}$ LOC) before \code{section\_conjecture\_theorem} reaches $125{,}262$ files ($96.73\%$, $15.84\;\mathrm{M}$ LOC).
+  \item \textbf{Sole zero-RH-overlap headline and compact conjunct sub-cones.} \code{Results.periodRings} ($8{,}340$ files, $2{,}429{,}401$ LOC) is the only full \code{Results.*} headline with exact $0$-file overlap with our $649$-file RH cone. At the sub-headline level, $8$ concrete non-RH conjunct sub-cones lie strictly inside $9$--$496$ files ($6$ with exact $0$-file RH overlap, led by \code{PCurvature.GrothendieckKatz.Independence.Varieties} at $29$ files / $3{,}844$ LOC and \code{AnabelianGeometry.CoveringTowers.Main} at $267$ files / $34{,}849$ LOC), offering natural targets for future workstation multi-checker replays.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{Complete $29$-headline minimal import-cone map sorted by \code{.lean} file count, revealing the $8.68\times$ bimodal cliff between Tier~1 ($6$ headlines, $1{,}955$--$8{,}340$ files) and Tier~2 ($23$ headlines, $72{,}423$--$125{,}262$ files). Audit marks prior verbatim review~\cite{lostinintrospection2026} vs.\ this work; RH~Ov.\ counts overlap with the $649$-file RH cone.}
+\label{tab:cones29}
+\tablesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{0.94}
+\begin{tabularx}{\textwidth}{r Y c r r r r r}
+\toprule
+Rk & \tcode{Results.*} Headline & Audit & Files & Share & Non-Empty LOC & Depth & RH Ov. \\
+\midrule
+1 & \tcode{points\_are\_zeros\_definition} & \cite{lostinintrospection2026} & 1{,}955 & 1.51\% & 207{,}880 & 15 & 588 \\
+2 & \tcode{arthurForm} & This work & 2{,}704 & 2.09\% & 294{,}496 & 23 & 588 \\
+3 & \tcode{genericTempered} & This work & 2{,}715 & 2.10\% & 297{,}083 & 23 & 588 \\
+4 & \tcode{p\_curvature\_theorem} & This work & 4{,}141 & 3.20\% & 425{,}980 & 34 & 649 \\
+5 & \tcode{shtukas\_definition} & \cite{lostinintrospection2026} & 5{,}609 & 4.33\% & 619{,}496 & 29 & 649 \\
+6 & \textbf{\tcode{periodRings}} \emph{(sole 0-RH headline)} & This work & \textbf{8{,}340} & \textbf{6.44\%} & \textbf{2{,}429{,}401} & \textbf{30} & \textbf{0} \\
+\midrule
+\multicolumn{8}{c}{\emph{--- $8.68\times$ Architectural Cliff ($8{,}340 \to 72{,}423$ files) separating Tier~1 ($6$) from Tier~2 ($23$) ---}} \\
+\midrule
+7 & \tcode{cusp\_forms\_are\_covers} & This work & 72{,}423 & 55.93\% & 10{,}716{,}634 & 44 & 649 \\
+8 & \tcode{purity\_and\_riemann\_hypothesis} & This work & 72{,}478 & 55.97\% & 10{,}722{,}560 & 46 & 649 \\
+9 & \tcode{cusp\_forms\_equiv\_irreducible\_representations} & This work & 72{,}769 & 56.19\% & 10{,}746{,}749 & 44 & 649 \\
+10 & \tcode{riemann\_hypothesis\_automorphic\_and\_sato\_tate} & \cite{lostinintrospection2026} & 72{,}862 & 56.27\% & 10{,}754{,}658 & 45 & 649 \\
+11 & \tcode{functoriality\_all\_representations} & \cite{lostinintrospection2026} & 73{,}024 & 56.39\% & 10{,}772{,}223 & 46 & 649 \\
+12 & \tcode{galois\_to\_automorphic} & \cite{lostinintrospection2026} & 73{,}032 & 56.40\% & 10{,}775{,}536 & 47 & 649 \\
+13 & \tcode{automorphic\_to\_galois} & \cite{lostinintrospection2026} & 73{,}041 & 56.40\% & 10{,}776{,}195 & 44 & 649 \\
+14 & \tcode{arithmetic\_representations\_de\_rham} & This work & 73{,}329 & 56.63\% & 10{,}889{,}609 & 46 & 649 \\
+15 & \tcode{weight\_monodromy\_theorem} & This work & 73{,}329 & 56.63\% & 10{,}889{,}609 & 46 & 649 \\
+16 & \tcode{artin\_type\_implies\_artin} & \cite{lostinintrospection2026} & 73{,}339 & 56.63\% & 10{,}890{,}514 & 45 & 649 \\
+17 & \tcode{base\_change\_induction\_strong\_artin} & \cite{lostinintrospection2026} & 73{,}412 & 56.69\% & 10{,}896{,}035 & 47 & 649 \\
+18 & \tcode{riemann\_hypothesis\_standard\_and\_pairs} & \cite{lostinintrospection2026} & 73{,}412 & 56.69\% & 10{,}896{,}035 & 45 & 649 \\
+19 & \tcode{ramanujan} & \cite{lostinintrospection2026} & 73{,}464 & 56.73\% & 10{,}904{,}696 & 46 & 649 \\
+20 & \tcode{ramanujan\_selberg} & \cite{lostinintrospection2026} & 73{,}464 & 56.73\% & 10{,}904{,}696 & 46 & 649 \\
+21 & \tcode{eigenvalue\_one\_quarter\_implies\_artin} & \cite{lostinintrospection2026} & 73{,}496 & 56.76\% & 10{,}908{,}322 & 45 & 649 \\
+22 & \tcode{hasse\_weil\_smooth\_proper} & This work & 73{,}498 & 56.76\% & 10{,}910{,}083 & 46 & 649 \\
+23 & \tcode{eigenvalueOneQuarter} & \cite{lostinintrospection2026} & 73{,}506 & 56.76\% & 10{,}909{,}227 & 45 & 649 \\
+24 & \tcode{words} & \cite{lostinintrospection2026} & 73{,}599 & 56.83\% & 10{,}916{,}022 & 45 & 649 \\
+25 & \tcode{grandRiemann} & \cite{lostinintrospection2026} & 73{,}610 & 56.84\% & 10{,}912{,}971 & 45 & 649 \\
+26 & \tcode{automorphyOfMotives} & This work & 74{,}043 & 57.18\% & 10{,}959{,}585 & 46 & 649 \\
+27 & \tcode{riemannForMotives} & This work & 74{,}049 & 57.18\% & 10{,}960{,}212 & 46 & 649 \\
+28 & \tcode{weights\_zero\_one\_iff\_abelian\_varieties} & This work & 78{,}623 & 60.71\% & 11{,}446{,}311 & 47 & 649 \\
+29 & \tcode{section\_conjecture\_theorem} & This work & 125{,}262 & 96.73\% & 15{,}836{,}825 & 49 & 649 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Live 37,779-Line Lean~4.34.1 Kernel Forensics and Formal Witness Certificates}
+\label{sec:forensics235}
+
+In~\cite{anujakhatri2026} (GitHub Issue~\#235), \code{@Anuja-Khatri} formulated five sharp semantic questions and three specification reading notes concerning \code{Challenge.lean}, and \code{@itzikgolo}~\cite{itzikgolo2026} contributed decisive Lean~4.34.1 analyses on smooth-proper automorphy and completion uniqueness.
+To settle every question deterministically rather than by heuristic reading, we executed two machine-verified Lean~4.34.1 artifacts strictly against pinned Mathlib~\code{d13f23b7} on CPU ($0\;\mathrm{MiB}$ GPU VRAM, $0\;\mathrm{B}$ mutated on \code{Challenge.lean}):
+\begin{enumerate}
+  \item \textbf{Full-file live elaboration of all $37{,}779$ lines of \code{Challenge.lean}} (\code{V11\_GLMEAS\_LEAN\_PROBE.txt}): elaborated cleanly with exit code~$0$, exposing all $19{,}401$ kernel constants to a live \code{MetaM} environment scanner alongside our standalone probe \code{glmeas\_section\_scoping\_probe.lean}.
+  \item \textbf{Formal Lean~4.34.1 witness and transport certificate} (\code{ToGLAndEpsilonWitnessCert.lean}): $14/14$ theorems machine-checked with $0$ errors, $0$ warnings, $0$ \cmd{sorry}, $0$ \cmd{native\_decide}, and standard axioms \{\code{propext}, \code{Classical.choice}, \code{Quot.sound}\} only (Table~\ref{tab:leancerts}).
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{Summary of all $14/14$ zero-\cmd{sorry} Lean~4.34.1 theorems proved in \code{ToGLAndEpsilonWitnessCert.lean} (standard axioms \{\code{propext}, \code{Classical.choice}, \code{Quot.sound}\} only), certifying witness existence for \code{Classical.epsilon} sites, Borel $\sigma$-algebra equivalence for \code{SymplecticTransfer.glMeas}, and downstream transport invariance of \code{Cover.Compl}~\cite{anujakhatri2026,itzikgolo2026}.}
+\label{tab:leancerts}
+\tablesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{0.95}
+\begin{tabularx}{\textwidth}{L{1.55cm} L{5.15cm} L{1.35cm} Y}
+\toprule
+Topic & Theorem (\tcode{GLNAuditV11.*}) & Target & Machine-Checked Guarantee \\
+\midrule
+Epsilon & \tcode{exists\_toGL\_tilde} \& \tcode{toGL\_tilde\_spec} & \tcode{L927} & $(g^{-1})^{\mathsf{T}}$ unconditionally invertible in $\GL_n(A)$ \\
+Epsilon & \tcode{exists\_toGL\_blk} \& \tcode{toGL\_blk\_spec} & \tcode{L938} & Block lower-triangular inverse whenever $m \le n$ (\tcode{L981} $m<n$) \\
+Epsilon & \tcode{exists\_toGL\_partialLongWeyl} \& \tcode{\_spec} & \tcode{L943} & Self-inverse permutation matrix ($W^2 = I_n$) unconditionally \\
+Epsilon & \tcode{exists\_Jn\_witness} & \tcode{L294} & Anti-diagonal involution ($J_n^2 = I_n$) unconditionally \\
+Epsilon & \tcode{exists\_centralCharacterNegOne\_of\_irred} & \tcode{L907} & $c \in \{1,-1\}$ via $\pm 1$-eigenspaces (no Schur/admissibility needed) \\
+Epsilon & \tcode{exists\_hecke\_loc\_witness} & \tcode{L1641} & Unique \tcode{MonoidHom} pullback $\chi \circ \mathrm{emb}$ \\
+Epsilon & \tcode{exists\_complete\_chart\_of\_equipartition} & \tcode{L27841} & Complementary \tcode{Setoid} chart for every finite equipartition \\
+Borel & \tcode{isInducing\_units\_val\_GL} & \tcode{L78} & \tcode{Units.val} is \tcode{Topology.IsInducing} over any topological field $K$ \\
+Borel & \tcode{borel\_GL\_eq\_units\_instMeasurableSpace} & \tcode{L78} & $\operatorname{borel}(\GL_n(K)) = \tcode{Units.instMeasurableSpace}$ for 2nd-countable $K$ \\
+Borel & \tcode{glMeas\_borelSpace} & \tcode{L78} & Immediate \tcode{BorelSpace (GL} $\iota$ \tcode{A)} for every top.\ comm.\ ring $A$ \\
+Transport & \tcode{cover\_compl\_red\_eq\_transport} & \tcode{L29260} & Terminal \tcode{red\_eq} invariant ($\leftrightarrow$) under \tcode{RankLattice} order-iso \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Projective vs.\ Non-Projective Smooth Proper Scope in \texorpdfstring{\code{hasse\_weil\_smooth\_proper}}{hasse\_weil\_smooth\_proper}}
+\code{Results.hasse\_weil\_smooth\_proper} (\code{L37692}--\code{L37697}, inherited verbatim by \code{riemannForMotives} \code{L37732} and \code{automorphyOfMotives} \code{L37734}) conjoins five top-level blocks, yielding a two-part resolution that credits both \code{@Anuja-Khatri} and \code{@itzikgolo}:
+\begin{enumerate}
+  \item \textbf{Conjuncts~1, 2, and~5 are strictly smooth projective (\code{IsVariety}, \code{L9620}).} \code{@Anuja-Khatri} is completely right about Conjunct~1 in isolation: \code{Field.HasseWeilSerre} (\code{L24290}--\code{L24291}, LLC-guarded) quantifies strictly over \code{IsVariety d f} (\code{L9620}--\code{L9622}, requiring a closed immersion into $\mathrm{Proj}(\text{MvPolynomial})$), as do Conjunct~2 (\code{Projector.Result}, \code{L24450}--\code{L24453}) and Conjunct~5 (base-change preservation of \code{IsVariety} to $\overline{\QQ}$, \code{L37696}--\code{L37697}).
+  \item \textbf{Conjuncts~3 and~4 genuinely establish automorphy and all-place $L$-functions for non-projective \code{IsSmoothProper} schemes (and arbitrary proper/finite-type schemes).} Independently confirming and extending \code{@itzikgolo}'s trace of \code{Complete.GoodReduction} (\code{L26872}--\code{L26882}) and \code{Proper.GoodReduction} (\code{L26765}--\code{L26767}), full inspection reveals four distinct non-projective mechanisms:
+  \begin{itemize}
+    \item \emph{\code{Chow.TensorResult} (\code{L26430}--\code{L26434}):} \code{IsMotiveOf} (\code{L26406}--\code{L26416}) embeds every \code{ProperChow.Variety k} (\code{L26188}--\code{L26192}, requiring only \code{Proper.IsSmoothProper d f}, with zero projectivity assumption) as a direct summand of a projective modification \code{ProperChow.Chart}, and \code{IsReciprocity} (\code{L26418}--\code{L26426}) attaches a unique automorphic tensor-product family with \code{Projector.IsLFunction} and \code{Projector.IsGaloisSide} at all places.
+    \item \emph{\code{Proper.GoodReduction} (\code{L26765}--\code{L26767}, unconditional on \code{k : Fld}):} for every \code{IsSmoothProper d f} (including Hironaka's non-projective smooth proper $3$-folds), asserts \code{IsLFunctionOutside (HasGoodReduction d f)} (\code{L26760}--\code{L26763}), giving an automorphic $L$-function (\code{Proper.IsLFunction}, \code{L26685}--\code{L26694}) matching local $L$- and $\varepsilon$-factors at \emph{all} places (including bad places $v \in S$), monic $\ZZ[X]$ Euler factors of weight $\le i$, functional equation $\Lambda(s) = \eta \Lambda(i+1-s)$, and analytic continuation.
+    \item \emph{\code{Complete.Result} (\code{L26884}--\code{L26885}) and \code{ProperChow.Result} (\code{L26957}--\code{L26959}):} cover all \code{IsSmoothProper d f} over arbitrary \code{[NumberField F]} under \code{IsLocalLanglandsData} (\code{Complete.EndomorphismsOver}, \code{Twists}, \code{TateTwistSubquotients}, and \code{GoodReduction}), while \code{ProperChow.Motive}, \code{Motives}, \code{Endomorphisms}, and \code{EndomorphismsOver} (\code{L26920}--\code{L26959}) explicitly remove the \code{IsPeriodic} restriction of \code{Complete.Endomorphisms}.
+    \item \emph{\code{FiniteType.Whole} (\code{L35320}--\code{L35321}):} covers arbitrary \code{IsSeparatedOfFiniteType} schemes (weight filtration, Nagata compactifications) and arbitrary \code{IsProper} schemes (\code{Traces} \code{L35300}, \code{IsotypicParts} \code{L35308} decomposing into \code{IsMotivicCuspForm} \code{L35182}).
+  \end{itemize}
+  \item \textbf{Exact two remaining projective-only omissions.} Comparing \code{Proper.IsLFunction}\allowbreak\code{OverField} (\code{L26724}--\code{L26735}) against \code{Field.IsLFunction}\allowbreak\code{OfCohomology} (\code{L24268}--\code{L24278}) isolates two projective-only clauses omitted for non-projective \code{IsSmoothProper} schemes: projective Hodge decomposition \code{hodge} (\code{L24275}, invoking $X \to \mathrm{Space}\;F\;n$) and integral-model Lefschetz point-counting (\code{Field.IsWeilSystem} fields \code{model}, \code{count}, and \code{trace}, \code{L24205}--\code{L24214}).
+\end{enumerate}
+
+\subsection{Exact Reach and Non-Vacuity of the \texorpdfstring{\code{IsLocalLanglandsData}}{IsLocalLanglandsData} Guard}
+Across all $29$ \code{Results.*} declarations (\code{L37621}--\code{L37779}), \code{LocalCorrespondence.IsLocalLanglandsData} (\code{L8273}) occurs directly in exactly $12$ headlines ($15$ direct universal guard clauses: $2$ each in \code{words}, \code{base\_change\_induction\_strong\_artin}, and \code{riemann\_hypothesis\_automorphic\_and\_sato\_tate}; $1$ each in $9$ others, with \code{galois\_to\_automorphic} \code{L37661} having its entire body guarded).
+Unfolding definitions adds $2$ one-hop guarded non-alias headlines (\code{cusp\_forms\_equiv\_irreducible\_representations} via \code{AllSums.Groups} \code{L32674}, and \code{functoriality\_all\_representations} via \code{FunctorialLifts.Result}, \code{Gq}, and \code{Gr} at \code{L32881}--\code{L35002}), $1$ two-hop guarded non-alias headline (\code{eigenvalue\_one\_quarter\_implies\_artin} via \code{Congruence.Belongs} \code{L31055}), and all $5$ \code{type\_of\%} alias headlines (\code{ramanujan}, \code{riemannForMotives}, \code{automorphyOfMotives}, \code{grandRiemann}, \code{eigenvalueOneQuarter}).
+Only \code{Results.words} (\code{L37621}) asserts \code{LocalCorrespondence.LLC} (\code{L8289}--\code{L8292}), proving $\exists a\,\varepsilon\,r,\, \code{IsLocalLanglandsData}\;a\,\varepsilon\,r$ plus Henniart uniqueness.
+Hence every guarded clause is non-vacuous in the combined verified \code{comparator.json} batch by modus ponens with \code{Results.words}, whereas any standalone citation of the other guarded headlines must explicitly pair with \code{Results.words}.
+
+\subsection{Exhaustive 55/55 \texorpdfstring{\code{Classical.epsilon}}{Classical.epsilon} Stratification and Four Honest Tier~C Flags}
+Exhaustive scanning of \code{Challenge.lean} finds exactly $55$ \code{Classical.epsilon} occurrences across $55$ distinct qualified definitions (\code{V11\_EPSILON\_55\_CATALOG.json}).
+All $52$ rows of \code{@Anuja-Khatri}'s \code{epsilon\_values.csv} match $1$-to-$1$.
+The $3$ omitted definitions yield an exact reachability correction ($54/55$ reached, $1/55$ dead):
+\begin{itemize}
+  \item \code{RamanujanSelberg.satR} (\code{L6226}): genuinely unreached from all $29$ headlines (its sole caller is dead \code{ArchimedeanWeilGroup.TrS} \code{L9195}--\code{L9198}, guarded by \code{(}$\pi$\code{.loc v).Sph}).
+  \item \code{ShtukaTheory.complete} (\code{L27841}): \textbf{actually reached} by \code{Results.shtukas\_definition} (\code{L37755} $\to$ \code{AbelianMotives.Shtukas} \code{L37222} $\to$ \code{System.dist\_read} \code{L27898} $\to$ \code{Spaces.read} \code{L27870} $\to$ \code{complete}).
+  \item \code{ShtukaTheory.GalRep.frame} (\code{L28265}): \textbf{actually reached} by \code{Results.shtukas\_definition} (\code{L37755} $\to$ \code{AbelianMotives.Shtukas} \code{L37223} $\to$ \code{LangTheoremOverIntegers} \code{L28702} \& \code{Motive.IsPositive} \code{L28625} $\to$ \code{Shtuka.Z} \code{L28302} $\to$ \code{GalRep.shtuka} \code{L28282} $\to$ \code{V.frame}).
+\end{itemize}
+Inspecting every predicate and call site stratifies all $55$ definitions cleanly ($13 + 38 + 4 = 55$):
+\begin{itemize}
+  \item \textbf{Tier~A --- Guaranteed or Formally Proved Inhabited ($13$).} Seven formal Lean~4.34.1 existence proofs in \code{ToGLAndEpsilonWitnessCert.lean} (Table~\ref{tab:leancerts}) certify $5$ definitions across all call sites: all $3/3$ call sites of \code{AutomorphicRepresentationsGL.toGL} (\code{L925}: \code{tilde} \code{L927}, \code{blk} \code{L938} under $m \le n$, \code{partialLongWeylElement}$_2$ \code{L943}), \code{SymplecticTransfer.Jn} (\code{L294}), \code{AutomorphicRepresentationsGL.centralCharacterNegOne} (\code{L907}, proved unconditionally $c = \pm 1$ for every irreducible $\CC$-representation via $\pm 1$-eigenspaces of central order-$2$ \code{scalar (-1)}, requiring neither Schur's lemma nor admissibility), \code{AutomorphicRepresentationsGL.Hecke.loc} (\code{L1641}), and \code{ShtukaTheory.complete} (\code{L27841}, proved inhabited for every finite equipartition). Eight additional definitions (\code{normalizedHaar} \code{L82}, \code{normalizedAddHaar} \code{L85}, \code{unif} \code{L184}, \code{tate} \code{L1351}, \code{sd} \code{L1382}, \code{below} \code{L6003}, \code{Charts.flag} \code{L14413}, \code{mean} \code{L20093}) are guaranteed inhabited by standard compact Haar, local-field uniformizer, or finite-set existence at every call site.
+  \item \textbf{Tier~B --- Hypothesis- or Axiom-Guarded ($38$).} Every one is explicitly certified by specification hypotheses or comparator-checked axioms (\code{Words}, \code{Projector.Result}, \code{PeriodRings.Laws}, \code{IntegralRep.Basics}, \code{Foundations.invariants}, \code{Chow}/\code{ProperChow}, \code{Flag.joint\_and}, \code{Crossings.}$\kappa$\code{\_spec}, \code{Graphs.excessAt\_eq\_drift}, and unreached \code{satR}).
+  \item \textbf{Tier~C --- Honest Spec-Sensitive Flags ($4$).} Table~\ref{tab:tierc} records all four definitions where witness existence or uniqueness is either unasserted in \code{Challenge.lean} or restricted to a partial domain/ultrafilter.
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{All $4$ honest Tier~C \code{Classical.epsilon} flags identified across the $55/55$ inventory (\code{V11\_EPSILON\_55\_CATALOG.json}).}
+\label{tab:tierc}
+\tablesize
+\begin{tabularx}{\textwidth}{L{4.8cm} r L{2.6cm} Y}
+\toprule
+Qualified Definition & Line & Status & Exact Spec-Sensitivity Finding \\
+\midrule
+\tcode{GaussianFoundations.Motives.average} & 17344 & Unasserted spec & \tcode{@[irreducible]} Harder--Narasimhan optimizer; no clause in \tcode{Challenge.lean} asserts witness existence for $(D,w,s,m)$ (fails e.g.\ for $s \le 0$). \\
+\tcode{MainClauses.ArithmeticGeometry.Chow.oneInt} & 25801 & Level predicate unasserted & \tcode{Chow.Pushforward}/\tcode{Laws} constrain \tcode{Chow.one} as cup-product unit, but no clause asserts $\forall n,\,\tcode{level}(\tcode{oneInt}\;\ell\;X)\;n = \tcode{DerivedArrowOver.id}$. \\
+\tcode{ShtukaTheory.AlgebraicPrime.frob} & 27636 & Partial domain \& non-unique & \tcode{v.IsFrob} is \tcode{False} at Archimedean $v.p = 0$ inside total \tcode{Preworld.frob} (\tcode{L27978}); headlines guard $p.\tcode{Prime}$, where lifts are unique only up to inertia. \\
+\tcode{ShtukaTheory.GalRep.frame} & 28265 & Ultrafilter \& choice-sensitive & Missed by the $52$-row CSV~\cite{anujakhatri2026} yet reached by \tcode{shtukas\_definition}; \tcode{Small.frame} (\tcode{L28297}) holds only $\forall^{\mathrm{f}}\,i\in\mathcal{U}$ (outside $\mathcal{U}$, $\inf \emptyset = 0$), and minimal frames are non-unique. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Live Kernel Coherence of \texorpdfstring{\code{SymplecticTransfer.glMeas}}{SymplecticTransfer.glMeas} and Formal Borel Equivalence}
+Live elaboration in Lean~4.34.1 settles \code{SymplecticTransfer.glMeas} (\code{L78}, \code{borel \_}) decisively with zero instance diamonds:
+\begin{enumerate}
+  \item \textbf{Mathlib~\code{@d13f23b7} baseline.} Running \code{glmeas\_section\_scoping\_probe.lean} shows that Mathlib provides no \code{MeasurableSpace} instance on \code{v.adicCompletion F}, \code{AdeleRing (}$\Ocal\;F$\code{) F}, \code{GL (Fin n) (v.adicCompletion F)}, or \code{GL (Fin n) (AdeleRing (}$\Ocal\;F$\code{) F)}, and even on \code{GL (Fin n)} $\RR$ where \code{Units.instMeasurableSpace} (\code{comap Units.val}) synthesizes, \code{BorelSpace (GL (Fin n)} $\RR$\code{)} fails to synthesize.
+  \item \textbf{Section-scoping semantics.} In Lean~4.34.1, \code{attribute [-instance] SymplecticTransfer.glMeas} inside \code{section ... end} (all $5$ sites: \code{L1275}, \code{L7992}, \code{L15507}, \code{L19655}, \code{L20238}) is strictly section-scoped and automatically restores \code{glMeas} upon \code{end}.
+  \item \textbf{Full $19{,}401$-constant live kernel scan.} Scanning every elaborated constant of all $37{,}779$ lines of \code{Challenge.lean} proves:
+  \begin{itemize}
+    \item \code{Units.instMeasurableSpace}: \textbf{$0$ references (\code{[]})} across the entire file --- zero instance diamonds.
+    \item \code{SymplecticTransfer.glMeas} (\code{L78}): exactly \textbf{$1$ reference}, used at \code{intN} (\code{L929}--\code{L930}, namespace \code{AutomorphicRepresentationsGL}) via \code{Subtype.}\allowbreak\code{instMeasurableSpace} on \code{IntegralGLSubgroup} and inherited by \code{PsiJ} (\code{L946}) and \code{PsiE} (\code{L951}).
+    \item \code{AutomorphicRepresentationsGL.}\allowbreak\code{matrixMeasurableSpace} (\code{L935}): $1$ reference (inner integral of \code{PsiJ}, \code{L948}); \code{SymplecticTransfer.fvMeas} (\code{L180}): $2$ references (\code{integralVectorHaar} \code{L199} and \code{hat} \code{L954}); \code{normalizedHaar} (\code{L81}) is polymorphic in \code{[MeasurableSpace H]}.
+    \item \code{AutomorphicRepresentation.IsAut} (\code{L8621}): $0$ \code{MeasurableSpace} constants; \code{HasVanishing}\allowbreak\code{ConstantTerms} (\code{L8626}) uses \code{RamanujanSelberg.}\allowbreak\code{instMeasurableSpace}\allowbreak\code{ForallBlkAd} (\code{L3943}, \code{borel \_}); \code{Spectrum.AlmostAll} and \code{Spectrum.IsL2} (\code{L20267}--\code{L20269}, inside the \code{L20238} disabled section) use local \code{borelG := borel \_} (\code{L20259}).
+  \end{itemize}
+  \item \textbf{Formal $\sigma$-algebra identity and adelic justification.} In \code{ToGLAndEpsilonWitnessCert.lean}, \code{isInducing\_units\_val\_GL} and \code{borel\_GL\_eq\_units\_instMeasurableSpace} ($0$ \cmd{sorry}) formally prove that for every second-countable topological field $K$ with \code{BorelSpace K} ($\RR$, $\CC$, and $F_v = \code{v.adicCompletion F}$ under \code{borel \_}), continuity of $M \mapsto (\det M)^{-1}\operatorname{adj}(M)$ makes \code{Units.val} a topological embedding (\code{Topology.IsInducing}) and yields exact propositional equality of $\sigma$-algebras:
+  \[
+    \operatorname{borel}(\GL(\mathrm{Fin}\;n, K)) \;=\; \code{Units.instMeasurableSpace}.
+  \]
+  Over the adele ring $\AAdel_F = \code{AdeleRing (}\Ocal\;F\code{) F}$, \code{Units.val} is not even a topological embedding (the adelic group topology \code{Units.instTopologicalSpaceUnits} embeds into $M_n(\AAdel_F) \times M_n(\AAdel_F)^{\mathrm{op}}$ to ensure continuous inversion), so \code{borel \_} is the canonical Borel $\sigma$-algebra of the locally compact group $\GL_n(\AAdel_F)$.
+\end{enumerate}
+
+\subsection{Downstream Transport Invariance of \texorpdfstring{\code{Cover.Compl}}{Cover.Compl}}
+In~\cite{itzikgolo2026}, \code{@itzikgolo} formally proved \code{Cover.completion\_unique} in Lean~4.34.1: any two completions $A, B : \code{Completes}\;v$ (\code{L29041}--\code{L29052}) admit a unique isometric order-isomorphism $e : A.L \simeq_o B.L$ satisfying $e(A.\code{of}\;x) = B.\code{of}\;x$ and $\mathrm{rk}(e(a)) = \mathrm{rk}(a)$, explicitly leaving open whether downstream constructions inspect structure beyond $(\simeq_o, \mathrm{rk}, \code{of})$.
+An exhaustive trace across all $37{,}779$ lines of \code{Challenge.lean} finds exactly one $4$-hop downstream chain:
+\begin{quote}\small\centering
+  \code{Cover.Compl} (\code{L29052})
+  $\longrightarrow$ \code{Shares.Lat}, \code{Shares.sub} (\code{L29147}--\code{29159})
+  $\longrightarrow$ \code{Site.Red}, \code{Site.red} (\code{L29218}--\code{29220}) \\
+  $\longrightarrow$ \code{HeightedPlaceSystem.In.red\_eq} (\code{L29260})
+  $\longrightarrow$ \code{Results.shtukas\_definition} (\code{L37755}).
+\end{quote}
+\code{Cover.Compl} exposes only \code{CompleteLattice}, \code{RankLattice}, \code{BoundedLatticeHom of}, and \code{len\_of}.
+In \code{ToGLAndEpsilonWitnessCert.lean}, \code{GLNAuditV11.cover\_compl\_red\_eq\_transport} ($0$ \cmd{sorry}, standard axioms only) formally proves that the sole terminal predicate \code{HeightedPlaceSystem.In.red\_eq} (\code{L29260}) is logically equivalent ($\leftrightarrow$) for any two completions linked by a rank-preserving order-isomorphism $\varphi : A.L \simeq_o B.L$ intertwining $A.\code{of}$ and $B.\code{of}$.
+No \code{Results.*} headline can depend on arbitrary choice inside \code{Cover.Compl}.
+
+\subsection{Specification Hygiene: Bare-Name Shadowing, Instance Scopes, and Non-Hygienic Notations}
+Our automated hygiene scanner (\code{V11\_SCANNER\_RECONCILIATION\_REPORT.json}) and live Lean~4.34.1 probe independently verify all three specification hygiene observations from~\cite{anujakhatri2026}:
+\begin{enumerate}
+  \item \textbf{Shadowed bare names.} \code{@Anuja-Khatri}'s $397$ shadowed bare names ($650$ overlaps) measure the $3{,}416$-declaration reached subset; across all non-instance declarations in \code{Challenge.lean}, $694$ leaf bare names are shadowed ($1{,}371$ extra occurrences; top: \code{Result} $26\times$, \code{act} $18\times$, \code{map} $12\times$). Lean namespaces disambiguate every symbol completely inside the kernel.
+  \item \textbf{\code{attribute [-instance]} and flattener hygiene.} Exact match: $916$ \code{attribute [-instance]} lines spanning $42$ unique instances ($1{,}995$ total removals, led by $204\times$ each for the five \code{AdicCompletion} instances), alongside $115$ \code{set\_option autoImplicit true} sections ($195$ \code{false} sections) and exact $429 + 87 = 516$ \cmd{sorry} breakdown. These are flattener artifacts restoring per-file instance isolation across \code{section; new\_file ... end} boundaries, verified section-scoped in Lean~4.34.1.
+  \item \textbf{\code{set\_option hygiene false} on $\mathbb{K}$ and $\mathbb{W}$ (\code{L18091}, \code{L18093}).} Proved $100\%$ benign with $0$ unintended captures. Across all $37{,}779$ lines, both scoped notations (\code{PadicAlgCl p} and \code{WeilGroup p}) appear on exactly two lines: \code{L18112} (\code{instance action}) and \code{L18114} (\code{instance smul}), immediately following \code{L18109} (\code{variable} \cmd{\{p : }$\NN$\cmd{\}} \code{[hp : Fact p.Prime]}). Full-file kernel elaboration confirms their exact kernel types are \code{MulSemiringAction (QuaternionForms.WeilGroup p) (PadicAlgCl p)} and \code{SMul (QuaternionForms.WeilGroup p) (PadicAlgCl p)} (coerced to the underlying subtype). (The $13$ earlier $\mathbb{W}$ lines at \code{L3034}--\code{L3081} belong to an unrelated closed-section \code{local notation} for \code{WittVector p} without \code{hygiene false}.)
+\end{enumerate}
+
+\section{Three-Way Forensic Cross-Lineage Comparison}
+\label{sec:lineage}
+
+To situate \code{constantterm/gln} within the December~2026 Lean~4 ecosystem strictly on cryptographic evidence, we compared \code{constantterm/gln@9924a353b78b} ($129{,}497$ files) against two pinned public repositories: \code{AndrewVSutherland/alpoge-anon-claude@d4095ece07ab} ($100{,}752$ \code{.lean} git blobs across all $15$ projects and \code{further/})~\cite{sutherland2026} and \code{lsernau/abc-lean@6b1a33c1a329} ($2{,}515$ \code{.lean} blobs, $2{,}511$ under \code{src/})~\cite{sernau2026abc}.
+Using \code{git ls-tree -r HEAD}, we hashed all $129{,}497 \times 100{,}752 \times 2{,}515$ blobs and compared all $9$ pinned Lake dependencies in \code{lake-manifest.json}.
+
+\begin{table}[htbp]
+\centering
+\caption{Cryptographic cross-lineage comparison across toolchains, \code{lake-manifest.json} pins, and exact \code{git} blob SHA-1 digests.}
+\label{tab:lineage}
+\tablesize
+\begin{tabularx}{\textwidth}{L{4.0cm} L{3.6cm} L{3.6cm} Y}
+\toprule
+Forensic Axis & \tcode{constantterm/gln} & \tcode{alpoge-anon-claude} & \tcode{lsernau/abc-lean} \\
+\midrule
+Pinned commit & \tcode{9924a353b78b} & \tcode{d4095ece07ab} & \tcode{6b1a33c1a329} \\
+Lean toolchain & \tcode{lean4:v4.34.1} & \tcode{lean4:v4.34.1} (\textbf{exact}) & \tcode{lean4:v4.36.0} \\
+Mathlib4 commit & \tcode{d13f23b723b8} & \tcode{d13f23b723b8} (\textbf{exact}) & \tcode{fc4f59e577fe} \\
+\tcode{lake-manifest.json} pins & $9/9$ reference & \textbf{$9/9$ bit-identical} & $0/9$ identical \\
+Total \tcode{.lean} files & $129{,}497$ & $100{,}752$ ($100{,}327$ modules) & $2{,}511$ (\tcode{src/}) \\
+Exact shared \tcode{git} blobs vs.\ \tcode{gln} & --- & \textbf{$4$ substantive files} & $0$ files \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{All $4$ bit-for-bit identical \code{.lean} git blobs shared between \code{constantterm/gln@9924a353b78b} and \code{AndrewVSutherland/alpoge-anon-claude@d4095ece07ab}, listing every matching upstream project index.}
+\label{tab:blobs}
+\tablesize
+\begin{tabularx}{\textwidth}{L{2.85cm} r L{4.55cm} Y}
+\toprule
+Git Blob (16) & Lines & Path in \tcode{constantterm/gln} & Matching Paths in \tcode{alpoge-anon-claude} \\
+\midrule
+\tcode{7aff76583ac18cd5} & $111$ & \tcode{AbcConjecture/SerreUniformity/Statement/SerreUniformityQuestion.lean} & \tcode{projects/}\cmd{\{04,06,07,08\}}\tcode{/src/Statements/SerreUniformityQuestion.lean} \\
+\tcode{1e9ef855826bf862} & $36$ & \tcode{AlgebraicGeometry/Resolution/ForMathlib/OpenImmersion.lean} & \tcode{projects/}\cmd{\{01,02,04,05,09\}}\tcode{/src/R/ResolutionOfSingularities/EtaleCoordinates/OpenImmersionAppLE.lean} \\
+\tcode{f1af76bd49e4800a} & $27$ & \tcode{AlgebraicGeometry/Resolution/ForMathlib/AffineOpens.lean} & \tcode{projects/}\cmd{\{01,02,04,05,09\}}\tcode{/src/R/ResolutionOfSingularities/EtaleCoordinates/AffineOpens.lean} \\
+\tcode{c3f67b21a22dce42} & $17$ & \tcode{AbcConjecture/Preliminaries/Tensor/FieldOfTwoElements/Crossing.lean} & \tcode{projects/}\cmd{\{01..15\}}\tcode{/src/Q/WittVectorsAndTensors/TensorValuationMetrics/ZMod.lean} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+As documented in Tables~\ref{tab:lineage} and~\ref{tab:blobs}, \code{constantterm/gln} shares the exact Lean~4.34.1 toolchain, all $9/9$ Lake package commits (\code{mathlib}, \code{batteries}, \code{aesop}, \code{Qq}, \code{proofwidgets}, \code{importGraph}, \code{LeanSearchClient}, \code{plausible}, \code{Cli}), and $4$ substantive bit-identical source files (led by the $111$-line \code{SerreUniformityQuestion.lean}, $4{,}837\;\mathrm{B}$) with \code{AndrewVSutherland/alpoge-anon-claude}.
+We record this strictly as an objective cryptographic provenance measurement without making any authorship attribution claim.
+
+\section{Minimal-Cone Spectrum, 649-File RH Architecture, Multi-Checker Certification, and PBOM~v1.2.0 Seals}
+\label{sec:cones}
+
+Extracting minimal transitive import cones collapses the $129{,}497$-file repository into tractable verification slices (Table~\ref{tab:cones}).
+In particular, \code{GaussianModel.Foundations.RiemannHypothesisAndCodes} isolates the complete pure-Mathlib proof of \code{GaussianFoundations.Main.riemann} of type \code{\_root\_.RiemannHypothesis} (together with Hecke $L$-function and limit-code theorems) into exactly $649$ files ($0.50\%$ of the repository, $-99.50\%$ reduction, $74{,}580$ non-empty lines, BFS depth~$13$, DAG longest path~$32$ edges), all inside \code{GaussianModel/Foundations/}.
+An even tighter sub-cone rooted at \code{GaussianModel.Foundations.Assembly.RiemannHypothesis} uses $586$ files ($0.45\%$, $68{,}935$ lines).
+
+\begin{table}[htbp]
+\centering
+\caption{Minimal transitive import-cone spectrum of \code{constantterm/gln} (commit \code{9924a353b78b}) vs.\ \code{lsernau/abc-lean} (commit \code{6b1a33c1a329}).}
+\label{tab:cones}
+\tablesize
+\begin{tabularx}{\textwidth}{Y r r r r r}
+\toprule
+Root Target / Baseline Cone & Files & Share & Pruned & Non-Empty LOC & Depth \\
+\midrule
+\tcode{GaussianModel.Foundations.Assembly.RiemannHypothesis} & $586$ & $0.45\%$ & $99.55\%$ & $68{,}935$ & $13$ \\
+\textbf{\tcode{GaussianModel.Foundations.RiemannHypothesisAndCodes}} & \textbf{$649$} & \textbf{$0.50\%$} & \textbf{$99.50\%$} & \textbf{$74{,}580$} & \textbf{$13$} \\
+\tcode{Results.Beyond} (\tcode{arthurForm}, \tcode{genericTempered}) & $2{,}753$ & $2.13\%$ & $97.87\%$ & $301{,}519$ & $24$ \\
+\tcode{PCurvature} (\tcode{Results.p\_curvature\_theorem}) & $4{,}141$ & $3.20\%$ & $96.80\%$ & $425{,}980$ & $34$ \\
+\tcode{Results.Definitions} & $69{,}382$ & $53.58\%$ & $46.42\%$ & $10{,}372{,}926$ & $51$ \\
+\tcode{Results.Main} & $128{,}001$ & $98.84\%$ & $1.16\%$ & $16{,}177{,}519$ & $46$ \\
+\tcode{Results.All} & $129{,}496$ & $100.00\%$ & $0.00\%$ & $16{,}343{,}441$ & $47$ \\
+\midrule
+\emph{Baseline:} \tcode{lsernau/abc-lean} \tcode{Theorems.Riemann}~\cite{aksoy2026abcriemann} & $542$ & $21.59\%$ & $78.41\%$ & $101{,}270$ & $28$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Architectural Comparison of the Two Pure-Mathlib RH Cones}
+Figure~\ref{fig:spine} diagrams the four-stage \code{GaussianModel/Foundations} spine.
+Comparing \code{constantterm/gln}'s $649$-file \code{GaussianFoundations.Main.riemann} cone directly against \code{lsernau/abc-lean}'s $542$-file \code{Theorems.Riemann} cone~\cite{aksoy2026abcriemann} reveals two distinct modular packagings of the same conceptual spine:
+\begin{itemize}
+  \item \textbf{Scale and graph geometry.} Although \code{constantterm/gln}'s cone splits into $107$ more files ($+19.74\%$), it is $26{,}690$ lines shorter ($-26.36\%$ fewer LOC: $74{,}580$ vs.\ $101{,}270$), $53.57\%$ shallower in BFS depth ($13$ vs.\ $28$), and $54.29\%$ shorter along its longest DAG chain ($32$ vs.\ $70$ edges).
+  \item \textbf{Four-stage logical spine inside \code{GaussianModel/Foundations} ($31$ sub-pillars):}
+  (1)~\emph{Planar crossing \& complexity measures:} \code{PlanarCrossing} ($78$ files, $10{,}711$ LOC; \code{Main.lean:17} \code{Seed.claim}) and \code{CostComplexityMeasures} ($34$ files, $4{,}837$ LOC) instantiate \code{FirstChargedBitModelsExist} via \code{Cube} ($39$ files, $5{,}142$ LOC) and \code{ChargedBits} ($24$ files, $2{,}725$ LOC) at \code{Assembly/RiemannHypothesis.lean:14};
+  (2)~\emph{Categories, sheaves, Riemann--Roch, \& Castelnuovo:} \code{Categories} ($53$ files, $5{,}209$ LOC), \code{Graphs} ($47$ files, $4{,}977$ LOC; \code{Graphs/Boxes/Castelnuovo.lean:9}), \code{Places} ($31$ files, $4{,}231$ LOC), \code{Sheaves} ($24$ files), \code{Limit} ($23$ files), and \code{RiemannRoch} ($23$ files, $2{,}683$ LOC) assemble \code{CurvesHaveGraphs} at \code{Assembly/RiemannHypothesis.lean:16};
+  (3)~\emph{Theta Weil bound:} \code{Theta} ($38$ files, $3{,}697$ LOC; \code{Theta/Main.lean:46}) derives \code{Join.weilBound K : WeilBound K} at \code{Assembly/RiemannHypothesis.lean:18};
+  (4)~\emph{Hecke $L$-functions, Landau, Wiener--Ikehara, \& $\zeta(s)$:} \code{Hecke} ($36$ files, $4{,}329$ LOC) bridges \code{WeilBound} to classical zeta zeros via \code{Hecke/Landau.lean:83}, \code{Hecke/WienerIkehara.lean:88}, \code{Hecke/Zeta.lean:53} (\code{residue\_rat}), \code{Hecke/Zeta.lean:20} (\code{series\_rat}), and \code{Hecke/Zeta.lean:33} (\code{zeta}), concluding \code{GaussianFoundations.Main.riemann : \_root\_.RiemannHypothesis} at \code{RiemannHypothesisAndCodes.lean:9}.
+  \item \textbf{Five certified pure-Mathlib theorems inside one $649$-file cone.} Beyond \code{\_root\_.RiemannHypothesis}, the same root proves four additional number-field $L$-function theorems stated in $74$ lines of pure \code{import Mathlib} Lean (\code{Statement/}\allowbreak\code{HeckeRiemannHypothesis.lean:28} [$50$ lines] and \code{Statement/}\allowbreak\code{CriticalLine.lean:17} [$24$ lines]): \code{hecke} (line~11), \code{hecke\_ideles} (line~13), \code{hecke\_line} (line~15), and \code{primeSums} (line~17 of \code{RiemannHypothesisAndCodes.lean}).
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  node distance=3.5mm and 3.5mm,
+  box/.style={draw=blue!45!black, fill=blue!5, rounded corners=2pt, align=center, font=\tablesize, inner sep=3.5pt, minimum height=10.5mm},
+  topbox/.style={draw=teal!55!black, fill=teal!7, rounded corners=2pt, align=center, font=\tablesize\bfseries, inner sep=3.5pt, minimum height=10.5mm},
+  arr/.style={-{Stealth[length=2.2mm]}, thick, draw=blue!45!black}
+]
+\node[box, text width=3.55cm] (s1) {\textbf{Stage 1: \mbox{Planar} \& Bits}\\ \tcode{PlanarCrossing} (78), \tcode{CostComplexity} (34), \tcode{Cube} (39), \tcode{ChargedBits} (24)};
+\node[box, text width=3.55cm, right=of s1] (s2) {\textbf{Stage 2: Curves \& Boxes}\\ \tcode{Categories} (53), \tcode{Graphs} (47, \tcode{Castelnuovo}), \tcode{Places} (31), \tcode{RiemannRoch} (23)};
+\node[box, text width=2.50cm, right=of s2] (s3) {\textbf{Stage 3: Weil}\\ \tcode{Theta} (38), \tcode{Assembly}\\ \tcode{Join.weilBound}};
+\node[topbox, text width=3.70cm, right=of s3] (s4) {\textbf{Stage 4: Zeta RH}\\ \tcode{Hecke} (36, \mbox{Landau}, Wiener--Ikehara, $\eta$-trick)\\ \tcode{\_root\_.RiemannHypothesis}};
+\draw[arr] (s1) -- (s2);
+\draw[arr] (s2) -- (s3);
+\draw[arr] (s3) -- (s4);
+\end{tikzpicture}
+\caption{Four-stage logical spine of the $649$-file ($74{,}580$ LOC, BFS depth~$13$, longest path~$32$) minimal RH cone rooted at \code{RiemannHypothesisAndCodes} ($0.50\%$ of \code{constantterm/gln}). Numbers in parentheses denote \code{.lean} files per major sub-pillar.}
+\label{fig:spine}
+\end{figure}
+
+\subsection{Local From-Scratch Build, Seven-Checker Cone Replay, and Dual PBOM~v1.2.0 Seals}
+\label{sec:multicheck}
+
+We extracted all $649$ byte-identical upstream \code{.lean} files into a standalone Lean~4.34.1 Lake project alongside an $11$-line wrapper (\code{AuditCheck.lean}, checking exact definitional identity \code{GaussianFoundations.Main.riemann : \_root\_.RiemannHypothesis} and printing axioms on all five targets), fetched the prebuilt Mathlib~\code{d13f23b7} cache ($2.34\;\mathrm{s}$, $815.25\;\mathrm{MiB}$ RSS), and compiled all $649$ cone modules plus \code{AuditCheck.lean} from scratch on CPU ($24$-thread Intel Core Ultra~9 275HX, $64\;\mathrm{GiB}$ RAM [$62\;\mathrm{GiB}$ usable], Linux~7.0.0-38-generic \code{x86\_64}; $264.67\;\mathrm{s}$, $7{,}588.35\;\mathrm{MiB}$ peak RSS, $0\;\mathrm{MiB}$ GPU VRAM).
+Because $32$ leaf files use the umbrella \code{import Mathlib}, whole-closure \cmd{leanchecker {-}{-}fresh} replays the imported Mathlib closure together with all $649$ cone files ($1{,}228.70\;\mathrm{s}$, $8{,}964.64\;\mathrm{MiB}$ RSS).
+
+To replay the proof across independent external kernels without ABI mismatch between Lean~4.34.1 and Lean~4.36.0 \code{.olean} internals, we built \code{leanprover/lean4export} (tag \code{v4.34.0}, commit \code{076e8e5}) pinned to \code{lean4:v4.34.1} and exported the exact transitive declaration closure of all five targets (\code{riemann}, \code{hecke}, \code{hecke\_ideles}, \code{hecke\_line}, \code{primeSums}) to a single $1{,}410.66\;\mathrm{MB}$ ($1{,}410{,}658{,}854\;\mathrm{B}$, $25{,}854{,}107$ lines) NDJSON stream in $42.87\;\mathrm{s}$ (SHA-256 prefix \code{18e1d51d8d4206b6}).
+The stream contains exactly $118{,}226$ declarations, decomposing into $118{,}222$ non-\code{quot} records ($3$ \code{axiom}, $21{,}062$ \code{def}, $95{,}291$ \code{thm}, $55$ \code{opaque}, $1{,}811$ \code{inductive}) plus $4$ built-in \code{quot} records ($118{,}222 + 4 = 118{,}226$).
+Isolating this $1{,}410.66\;\mathrm{MB}$ minimal cone avoids the $99.7\;\mathrm{GB}$ monolithic \cmd{con-ron} arena-capacity ceiling~\cite{sutherland2026gln}, allowing \cmd{con-ron {-}{-}verified} to certify all $118{,}222$ non-\code{quot} declarations in $96.22\;\mathrm{s}$ ($3{,}792.68\;\mathrm{MiB}$ RSS), while Rust \cmd{nanoda\_bin} (\code{num\_threads = 1}, unlimited \cmd{RLIMIT\_STACK}) exercises the Rust kernel disabled by \code{enable\_nanoda: false} in $136.89\;\mathrm{s}$ ($1{,}414.61\;\mathrm{MiB}$ RSS; cf.~\cite{carneiro2024lean4lean,sutherland2026gln}).
+Table~\ref{tab:multicheck} records all seven independent verifier runs ($7/7$ \textbf{PASS}, $1{,}937.36\;\mathrm{s}$ cumulative verification time; $705.62\;\mathrm{s}$ across the five export-based external kernels), confirming exact $118{,}222$ non-\code{quot} parity in \cmd{con-leche} and \cmd{con-ron} and standard axioms \{\code{propext}, \code{Classical.choice}, \code{Quot.sound}\} only.
+
+\begin{table}[htbp]
+\centering
+\caption{Independent $7/7$ multi-checker certification of the $649$-file \code{GaussianModel.Foundations.RiemannHypothesisAndCodes} cone (\code{constantterm/gln@9924a353b78b}, $0\;\mathrm{B}$ upstream mutation, $0\;\mathrm{MiB}$ GPU VRAM). All five export checkers verified the identical $1{,}410.66\;\mathrm{MB}$ NDJSON stream (SHA-256 \code{18e1d51d8d4206b6}, $118{,}226 = 118{,}222\text{ non-\code{quot}} + 4\text{ \code{quot}}$).}
+\label{tab:multicheck}
+\tablesize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabularx}{\textwidth}{L{4.25cm} L{2.40cm} r r c Y}
+\toprule
+Checker Binary & Implementation & Time (s) & RSS (MiB) & Result & Verified Scope / Parity Note \\
+\midrule
+\tcode{lean} (\tcode{v4.34.1}) & Lean~4 C++ kernel & $3.04$ & $7{,}162.20$ & \textbf{PASS} & Exact \tcode{\_root\_.RiemannHypothesis}; $3$ std.\ axioms on all $5$ targets \\
+\tcode{leanchecker --fresh} & Lean~4.34.1 C++ & $1{,}228.70$ & $8{,}964.64$ & \textbf{PASS} & Full \tcode{AuditCheck} $+$ Mathlib \tcode{.olean} closure replay \\
+\tcode{leanchecker --from-export} & Lean~4.36.0 C++ & $189.97$ & $2{,}047.86$ & \textbf{PASS} & Independent C++ replay of NDJSON (\tcode{18e1d51d...}) \\
+\tcode{leanchecker-paranoid} & Lean~4.36.0 C++ & $237.77$ & $2{,}375.48$ & \textbf{PASS} & Paranoid extra type/defeq checks on NDJSON \\
+\textbf{\tcode{nanoda\_bin}} & \textbf{Rust kernel} & \textbf{$136.89$} & \textbf{$1{,}414.61$} & \textbf{PASS} & \textbf{Exercises Rust kernel (\tcode{enable\_nanoda: false} in config)} \\
+\tcode{con-leche --verified} & Verified Lean & $44.77$ & $2{,}073.83$ & \textbf{PASS} & Exact parity: accepted $118{,}222$ non-\tcode{quot} decls \\
+\tcode{con-ron --verified} & Verified Rust & $96.22$ & $3{,}792.68$ & \textbf{PASS} & Exact parity: accepted $118{,}222$ non-\tcode{quot} decls \\
+\midrule
+\emph{Cumulative ($7/7$ PASS)} & $4$ codebases & $1{,}937.36$ & $8{,}964.64$ & \textbf{7/7} & $0$ non-std.\ axioms; $0\;\mathrm{B}$ mutated on \tcode{constantterm/gln} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Two companion \textbf{PBOM~v1.2.0} provenance manifests (in-toto predicate \code{https://mathadoor-labs.github.io/schemas/pbom/v1.2}, $0$ JSON Schema Draft~2020-12 errors, $0/12$ anti-cheat hits, \code{CLEAN} vacuity, structured three-layer \code{upstream\_mathematical\_lineage}, $0\;\mathrm{B}$ upstream mutation) seal the formal artifacts:
+(1)~\code{pbom\_cone\_gln\_riemann\_v1\_2.json} over the $650$-file RH cone ($649$ upstream files $+$ \code{AuditCheck.lean}, $74{,}591$ non-empty LOC, max depth~$13$, $9$ pinned Lake dependencies, \code{tree\_sha256} prefix \code{0e7907628efdf9c8}), and
+(2)~\code{PBOM\_GLN\_AUDIT\_V1\_1\_v1\_2.json} over our two original Layer-3 Apache-2.0 Lean~4.34.1 certificates (\code{ToGLAndEpsilonWitnessCert.lean} and \code{glmeas\_section\_scoping\_probe.lean}, $759$ non-empty LOC, $14/14$ zero-\cmd{sorry} theorems, $9$ identical pinned Lake dependencies, \code{tree\_sha256} prefix \code{c99534efffbcaaed}).
+
+\section{Reproducibility, Limitations, and Conclusion}
+\label{sec:conclusion}
+
+All original Python audit and reconciliation scripts, JSON certificates, our two original Layer-3 Apache-2.0 Lean~4.34.1 witness/probe certificates, both PBOM~v1.2.0 manifests, and CI checks are staged for release alongside this monograph under Concept DOI \href{https://doi.org/10.5281/zenodo.25795464}{\cmd{10.5281/zenodo.25795464}} and the companion repository \url{https://github.com/mathadoor-labs/gln-independent-audit} (archival bundle \code{gln\_independent\_audit\_v1\_1\_artifact.tar.gz}; zero redistributed third-party \code{.lean} files).
+An independent reviewer can verify the SHA-256 manifest, exact rational arithmetic, all v1.0.0 and v1.1.0 table numbers, three-way reconciliation invariants, live kernel scan counts, and PBOM~v1.2.0 seals with zero third-party Python dependencies in a single command (while full Draft~2020-12 schema validation runs via \cmd{jsonschema} in \code{.github/workflows/pbom-v12-verify.yml}):
+\begin{quote}\small\raggedright
+\cmd{sha256sum -c SHA256SUMS.txt \&\& python3 scripts/verify\_v1\_1\_paper\_numbers.py {-}{-}require-cert}
+\end{quote}
+
+Three honest scope boundaries remain open for future community effort:
+\begin{enumerate}
+  \item \textbf{Cluster-scale replay beyond the $649$-file RH cone.} Our workstation $7/7$ multi-checker certification covers the $649$-file \code{GaussianFoundations.Main.riemann} cone ($0.50\%$ of the repository); replaying all $129{,}496$ files in \code{Results.All} ($16.34\;\mathrm{M}$ LOC) across every external checker requires multi-node memory beyond a single $64\;\mathrm{GiB}$ workstation (cf.\ Sutherland~\cite{sutherland2026gln}), though the $8$ compact non-RH sub-cones identified in Section~\ref{sec:remaining14} ($\le 496$ files) provide immediate next workstation targets.
+  \item \textbf{Specialist mathematical review of Stratum~III interfaces and Tier~C \code{Classical.epsilon} sites.} While v1.1.0 closes $29/29$ verbatim statement coverage in a unified self-contained catalog, resolves all five semantic audit questions raised in~\cite{anujakhatri2026,itzikgolo2026}, and supplies $14/14$ formal Lean proofs for key witness and transport obligations, complete mathematical adjudication of deep Stratum~III abstractions (\code{Fam}, \code{IsCohomology}, \code{IsWeilSystem}, characteristic-$0$ \code{AbelianMotives.Shtukas}) and the four Tier~C \code{Classical.epsilon} flags (\code{Motives.average}, \code{Chow.oneInt}, \code{AlgebraicPrime.frob}, \code{GalRep.frame}) remains a domain-specialist task.
+  \item \textbf{Strict software-provenance scope.} The cryptographic matches documented in Section~\ref{sec:lineage} ($9/9$ Lake pins and $4$ exact git blobs shared with \code{alpoge-anon-claude}) record reproducible build-dependency and blob facts only and make no inference regarding author identity.
+\end{enumerate}
+
+Taken together, the v1.0.0 baseline and v1.1.0 forensic closures demonstrate how independent audits using distinct toolchains---cluster-scale monolithic checking, DuckDB kernel-graph indexing, text-based specification mapping, upgraded LIFO static analysis, and live Lean~4.34.1 witness proofs---converge to a transparent, line-anchored, machine-verifiable map of ultra-large formal proof releases.
+
+\vspace{0.8em}
+\raggedbottom
+\begin{thebibliography}{33}
+
+\bibitem{constantterm2026gln}
+Anonymous (\code{constantterm}), \emph{\code{gln}: Langlands reciprocity, Ramanujan, Selberg, grand Riemann, Fontaine--Mazur, section conjecture, and $p$-curvature in Lean~4} (\cmd{Apache-2.0}, commit~\code{9924a353b78b}), \url{https://github.com/constantterm/gln}, December~29, 2026.
+
+\bibitem{sutherland2026}
+A.~V.~Sutherland and L.~Alp\"oge, \emph{\code{alpoge-anon-claude}: Readable edition, verification record, and 60 standalone Further Theorems} (\cmd{Apache-2.0}, commit~\code{d4095ece07ab}), \url{https://github.com/AndrewVSutherland/alpoge-anon-claude}, December~2026.
+
+\bibitem{sernau2026abc}
+L.~Sernau (Anthropic, PBC), \emph{\code{abc-lean}: abc, Riemann, Vojta and related theorems in Lean~4} (\cmd{Apache-2.0}, commit~\code{6b1a33c1a329}), \url{https://github.com/lsernau/abc-lean}, December~2026.
+
+\bibitem{demoura2021lean4}
+L.~de~Moura and S.~Ullrich, \emph{The Lean~4 Theorem Prover and Programming Language}, in Automated Deduction -- CADE~28, LNCS vol.~12699, Springer, 2021, pp.~625--635, \href{https://doi.org/10.1007/978-3-030-79876-5_37}{\cmd{doi:10.1007/978-3-030-79876-5\_37}}.
+
+\bibitem{mathlib2020}
+The mathlib Community, \emph{The Lean Mathematical Library}, in Proc.\ 9th ACM SIGPLAN Int.\ Conf.\ on Certified Programs and Proofs (CPP~2020), ACM, 2020, pp.~367--381, \href{https://doi.org/10.1145/3372885.3373824}{\cmd{doi:10.1145/3372885.3373824}}.
+
+\bibitem{bailey2026nanoda}
+C.~Bailey (\code{ammkrn}), \emph{\code{nanoda\_lib} / \code{nanoda\_bin}: An Independent Type Checker for Lean~4 in Rust}, \url{https://github.com/ammkrn/nanoda_lib}, 2021--2026.
+
+\bibitem{leanfro2026conron}
+Lean~FRO, \emph{\code{con-leche} (verified external Lean~4 checker) and \code{con-ron} (its Rust port)}, shipped in \code{leanprover/lean4:v4.36.0}, \url{https://github.com/leanprover/con-leche} and \url{https://github.com/leanprover/con-ron}, 2026.
+
+\bibitem{carneiro2024lean4lean}
+M.~Carneiro, \emph{Lean4Lean: Verifying a Typechecker for Lean, in Lean}, \href{https://arxiv.org/abs/2403.14064}{\cmd{arXiv:2403.14064}}, 2024--2026.
+
+\bibitem{schiller2026}
+E.~Schiller, \emph{Does a Trivially True Predicate Invalidate a Kernel-Checked Proof? An Independent Build and Dependency Audit of the Alp\"oge Lean Archive for the Riemann Hypothesis}, \href{https://arxiv.org/abs/2611.37492}{\cmd{arXiv:2611.37492}}, November~2026.
+
+\bibitem{riemann1859}
+B.~Riemann, \emph{Ueber die Anzahl der Primzahlen unter einer gegebenen Gr\"osse}, Monatsber.\ K\"onigl.\ Preuss.\ Akad.\ Wiss.\ Berlin (1859), 671--680; reprinted in \emph{Gesammelte Mathematische Werke}, Cambridge Univ.\ Press, pp.~136--144, \href{https://doi.org/10.1017/CBO9781139568050.008}{\cmd{doi:10.1017/CBO9781139568050.008}}.
+
+\bibitem{landau1905}
+E.~Landau, \emph{\"Uber einen Satz von Tschebyschef}, Math.\ Ann.\ \textbf{61} (1905), 527--550.
+
+\bibitem{hecke1917}
+E.~Hecke, \emph{\"Uber die Zetafunktion beliebiger algebraischer Zahlk\"orper}, Nachr.\ Ges.\ Wiss.\ G\"ottingen, Math.-Phys.\ Kl.\ (1917), 77--89.
+
+\bibitem{selberg1965}
+A.~Selberg, \emph{On the estimation of Fourier coefficients of modular forms}, Proc.\ Sympos.\ Pure Math., Vol.~VIII, Amer.\ Math.\ Soc., 1965, pp.~1--15, \href{https://doi.org/10.1090/pspum/008/0182610}{\cmd{doi:10.1090/pspum/008/0182610}}.
+
+\bibitem{langlands1970}
+R.~P.~Langlands, \emph{Problems in the theory of automorphic forms}, in Lectures in Modern Analysis and Applications~III, Lecture Notes in Mathematics, vol.~170, Springer, 1970, pp.~18--61, \href{https://doi.org/10.1007/BFb0079065}{\cmd{doi:10.1007/BFb0079065}}.
+
+\bibitem{katz1970}
+N.~M.~Katz, \emph{Nilpotent connections and the monodromy theorem: Applications of a result of Turrittin}, Publ.\ Math.\ Inst.\ Hautes \'Etudes Sci.\ \textbf{39} (1970), 175--232, \href{https://doi.org/10.1007/BF02684688}{\cmd{doi:10.1007/BF02684688}}.
+
+\bibitem{katz1972}
+N.~M.~Katz, \emph{Algebraic solutions of differential equations ($p$-curvature and the Hodge filtration)}, Invent.\ Math.\ \textbf{18} (1972), 1--118, \href{https://doi.org/10.1007/bf01389714}{\cmd{doi:10.1007/bf01389714}}.
+
+\bibitem{deligne1974}
+P.~Deligne, \emph{La conjecture de Weil: I}, Publ.\ Math.\ Inst.\ Hautes \'Etudes Sci.\ \textbf{43} (1974), 273--307, \href{https://doi.org/10.1007/bf02684373}{\cmd{doi:10.1007/bf02684373}}.
+
+\bibitem{deligne1980}
+P.~Deligne, \emph{La conjecture de Weil: II}, Publ.\ Math.\ Inst.\ Hautes \'Etudes Sci.\ \textbf{52} (1980), 137--252, \href{https://doi.org/10.1007/BF02684780}{\cmd{doi:10.1007/BF02684780}}.
+
+\bibitem{fontainemazur1995}
+J.-M.~Fontaine and B.~Mazur, \emph{Geometric Galois representations}, in Elliptic Curves, Modular Forms, \& Fermat's Last Theorem (Hong Kong, 1993), Series in Number Theory, vol.~I, International Press, 1995, pp.~41--78.
+
+\bibitem{henniart2000}
+G.~Henniart, \emph{Une preuve simple des conjectures de Langlands pour $\GL(n)$ sur un corps $p$-adique}, Invent.\ Math.\ \textbf{139} (2000), 439--455, \href{https://doi.org/10.1007/s002220050012}{\cmd{doi:10.1007/s002220050012}}.
+
+\bibitem{lafforgue2002}
+L.~Lafforgue, \emph{Chtoucas de Drinfeld et correspondance de Langlands}, Invent.\ Math.\ \textbf{147} (2002), 1--241, \href{https://doi.org/10.1007/s002220100174}{\cmd{doi:10.1007/s002220100174}}.
+
+\bibitem{sutherland2026gln}
+A.~V.~Sutherland, \emph{Verification files for Lean proofs of Langlands reciprocity for $\GL_n$ and related results}, MIT, \url{https://math.mit.edu/~drew/gln/}, December~29, 2026.
+
+\bibitem{moralomonte2026rhexas}
+E.~MoraLomonte, \emph{\code{rhexas-gln}: Structural audit, Mathlib bridge proofs, and sliced checker receipts for \code{constantterm/gln}}, \url{https://github.com/moralomonte/rhexas-gln}, December~30, 2026.
+
+\bibitem{lostinintrospection2026}
+\code{LostInIntrospection}, \emph{\code{lean4export-dag}: Independent statement-fidelity and Stage~2 kernel-graph audit of \code{constantterm/gln@2e2c0bfdd88e}} (commit~\code{cc2c3bae}), GitHub Issue~\#179, \url{https://github.com/constantterm/gln/issues/179} and \url{https://github.com/LostInIntrospection/lean4export-dag}, December~30, 2026.
+
+\bibitem{anujakhatri2026}
+\code{Anuja-Khatri}, \emph{\code{consilience-gln-statement-map}: Statement map, \code{Classical.epsilon} catalog, and five semantic audit questions for \code{constantterm/gln@9924a353b78b}} (commit~\code{28afe07a}), GitHub Issue~\#235, \url{https://github.com/constantterm/gln/issues/235} and \url{https://github.com/Anuja-Khatri/consilience-gln-statement-map}, December~30, 2026.
+
+\bibitem{itzikgolo2026}
+\code{itzikgolo}, \emph{Comments on \code{Complete.GoodReduction}/\code{Proper.GoodReduction} and formal Lean~4.34.1 proof of \code{Cover.completion\_unique}}, GitHub Issue~\#235 (\code{constantterm/gln}), \url{https://github.com/constantterm/gln/issues/235}, December~31, 2026.
+
+\bibitem{thomas2026forensics}
+\code{leenathomas01}, \emph{\code{gln-proof-forensics}: Dependency cone and normalized line-overlap analysis of \code{constantterm/gln}}, \url{https://github.com/leenathomas01/gln-proof-forensics}, December~29, 2026.
+
+\bibitem{aksoy2026pbom}
+K.~E.~Aksoy, \emph{Proof Bill of Materials (PBOM~v1.2): A Machine-Verifiable Provenance, Licensing, Lineage, and Multi-Checker Attestation Profile for Formal Mathematical Artifacts}, Zenodo (Concept DOI; release~v1.2.0), \href{https://doi.org/10.5281/zenodo.25561538}{\cmd{doi:10.5281/zenodo.25561538}}, December~2026.
+
+\bibitem{aksoy2026corgk}
+K.~E.~Aksoy, \emph{Standalone Lean~4 Extraction, Architectural Map, and Line-Anchored Exposition of the $\mathrm{U}(3)$ Lifting, $\mathrm{GSp}_4$ $\mathrm{Sha}$-Tangent, Cyclotomic Inertia, and Polynomial Selmer Bounds (\code{CorGK}) from Alp\"oge's Original Archive}, Zenodo (Concept DOI; release~v1.2.0), \href{https://doi.org/10.5281/zenodo.25281864}{\cmd{doi:10.5281/zenodo.25281864}}, December~2026.
+
+\bibitem{aksoy2026abcfurther}
+K.~E.~Aksoy, \emph{Minimal-Cone Extractions of the Witt Vanishing Engine and Selected Further Diophantine Theorems (Morton--Silverman, Erd\H{o}s--Ulam, and B\"uchi) from the December~2026 \emph{abc} Lean~4 Releases}, Zenodo (Concept DOI; release~v1.1.0), \href{https://doi.org/10.5281/zenodo.25487889}{\cmd{doi:10.5281/zenodo.25487889}}, December~2026.
+
+\bibitem{aksoy2026abcriemann}
+K.~E.~Aksoy, \emph{An Eight-Pillar Line-Anchored Architectural Exposition of the Machine-Checked \emph{abc} Conjecture Proof, ``The Definition,'' and Its Unified Riemann Hypothesis Bridge in Lean~4}, Zenodo (Concept DOI; release~v1.0.0), \href{https://doi.org/10.5281/zenodo.25786622}{\cmd{doi:10.5281/zenodo.25786622}}, \url{https://github.com/mathadoor-labs/abc-riemann-lean4-blueprint}, December~30, 2026.
+
+\bibitem{aksoy2026glnauditv1}
+K.~E.~Aksoy, \emph{Independent Audit of \code{constantterm/gln}: Statement-Faithfulness Stratification of All 29 Headline Theorems, Forensic Cross-Lineage Analysis, and Multi-Checker Certification of Its 649-File Riemann Hypothesis Cone in Lean~4}, Zenodo (Concept DOI \href{https://doi.org/10.5281/zenodo.25795464}{\cmd{doi:10.5281/zenodo.25795464}}; Version~1.0.0 archival record \href{https://doi.org/10.5281/zenodo.25795465}{\cmd{doi:10.5281/zenodo.25795465}}), \url{https://github.com/mathadoor-labs/gln-independent-audit}, December~30, 2026.
+
+\end{thebibliography}
+
+\end{document}

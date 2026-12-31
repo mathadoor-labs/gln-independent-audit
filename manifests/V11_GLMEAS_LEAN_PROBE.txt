@@ -1,0 +1,131 @@
+================================================================================
+LIVE LEAN v4.34.1 ELABORATOR & FULL-FILE KERNEL PROBE TRANSCRIPT (Q4 & NOTE 6)
+Target:    external/gln/Challenge.lean (37,779 lines)
+SHA-256:   7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d
+Toolchain: leanprover/lean4:v4.34.1 | Mathlib rev: d13f23b723b8a846827a245b89c10fc7d3f11612
+Mode:      CPU-ONLY (CUDA_VISIBLE_DEVICES="", 0 MiB VRAM, read-only LEAN_PATH)
+================================================================================
+
+--------------------------------------------------------------------------------
+PART A: LIVE MATHLIB DEFAULTS & `attribute [-instance]` SECTION-SCOPING PROBE
+Source: v1_1_synthesis/lean_forensics/glmeas_section_scoping_probe.lean
+Result: EXIT CODE 0 (0 errors, 0 warnings) | independent air-gapped Lean 4.34.1 CLI check PASS
+--------------------------------------------------------------------------------
+=== PROBE 1: MATHLIB @ d13f23b7 DEFAULTS (NO CUSTOM INSTANCES) ===
+[SYNTH OK]   TopologicalSpace (GL (Fin n) ℝ)  ==>  Units.instTopologicalSpaceUnits
+[SYNTH OK]   TopologicalSpace (GL (Fin n) (HeightOneSpectrum.adicCompletion F v))  ==>  Units.instTopologicalSpaceUnits
+[SYNTH OK]   TopologicalSpace (GL (Fin n) (AdeleRing (𝓞 F) F))  ==>  Units.instTopologicalSpaceUnits
+[SYNTH OK]   MeasurableSpace (GL (Fin n) ℝ)  ==>  Units.instMeasurableSpace
+[SYNTH NONE] BorelSpace (GL (Fin n) ℝ)  ==>  FAILED (no instance)
+[SYNTH NONE] MeasurableSpace (HeightOneSpectrum.adicCompletion F v)  ==>  FAILED (no instance)
+[SYNTH NONE] MeasurableSpace (AdeleRing (𝓞 F) F)  ==>  FAILED (no instance)
+[SYNTH NONE] MeasurableSpace (GL (Fin n) (HeightOneSpectrum.adicCompletion F v))  ==>  FAILED (no instance)
+[SYNTH NONE] MeasurableSpace (GL (Fin n) (AdeleRing (𝓞 F) F))  ==>  FAILED (no instance)
+
+=== PROBE 2: WITH SymplecticTransfer.glMeas & fvMeas ACTIVE ===
+[SYNTH OK]   MeasurableSpace (HeightOneSpectrum.adicCompletion F v)  ==>  MirrorSymplecticTransfer.fvMeas v
+[SYNTH OK]   MeasurableSpace (GL (Fin n) (HeightOneSpectrum.adicCompletion F v))  ==>  MirrorSymplecticTransfer.glMeas
+[SYNTH OK]   MeasurableSpace (GL (Fin n) (AdeleRing (𝓞 F) F))  ==>  MirrorSymplecticTransfer.glMeas
+[SYNTH OK]   MeasurableSpace (GL (Fin n) ℝ)  ==>  MirrorSymplecticTransfer.glMeas
+
+=== PROBE 3a: INSIDE L1275 attribute [-instance] SECTION ===
+[SYNTH OK]   MeasurableSpace (GL (Fin n) ℝ)  ==>  Units.instMeasurableSpace
+[SYNTH NONE] MeasurableSpace (GL (Fin n) (HeightOneSpectrum.adicCompletion F v))  ==>  FAILED (no instance)
+[SYNTH NONE] MeasurableSpace (GL (Fin n) (AdeleRing (𝓞 F) F))  ==>  FAILED (no instance)
+
+=== PROBE 3b: IMMEDIATELY AFTER L1275 section `end` (AUTO-RESTORED!) ===
+[SYNTH OK]   MeasurableSpace (GL (Fin n) (HeightOneSpectrum.adicCompletion F v))  ==>  MirrorSymplecticTransfer.glMeas
+[SYNTH OK]   MeasurableSpace (GL (Fin n) (AdeleRing (𝓞 F) F))  ==>  MirrorSymplecticTransfer.glMeas
+[SYNTH OK]   MeasurableSpace (GL (Fin n) ℝ)  ==>  MirrorSymplecticTransfer.glMeas
+
+=== PROBE 3c: INSIDE L20238 + L20259 local borelG SECTION ===
+[SYNTH OK]   MeasurableSpace (GL (Fin n) (AdeleRing (𝓞 F) F))  ==>  borelG F n
+
+=== PROBE 3d: IMMEDIATELY AFTER L20238 section `end` (AUTO-RESTORED!) ===
+[SYNTH OK]   MeasurableSpace (GL (Fin n) (AdeleRing (𝓞 F) F))  ==>  MirrorSymplecticTransfer.glMeas
+
+--------------------------------------------------------------------------------
+PART B: FULL-FILE 37,779-LINE VERBATIM `Challenge.lean` LIVE LEAN v4.34.1 KERNEL SCAN
+Command: read-only pipe of external/gln/Challenge.lean + MetaM kernel constant scan
+Result:  EXIT CODE 0 (all 19,401 kernel constants elaborated cleanly!)
+--------------------------------------------------------------------------------
+=== FULL CHALLENGE.LEAN (37,779 LINES) LIVE LEAN v4.34.1 KERNEL SCAN ===
+TOTAL_ELABORATED_CONSTANTS: 19401
+USES_Units_instMeasurableSpace (0): []
+USES_SymplecticTransfer_glMeas (1): [AutomorphicRepresentationsGL.intN]
+USES_matrixMeasurableSpace (1): [AutomorphicRepresentationsGL.PsiJ]
+USES_SymplecticTransfer_fvMeas (2): [AutomorphicRepresentationsGL.hat, SymplecticTransfer.integralVectorHaar]
+USES_borel (28): [ArthurParameters.Chevalley.instMeasurableSpaceSpace, ArthurParameters.Split.instMeasurableSpaceSpace, ArthurParameters.Unitary.IsTempered, AutomorphicRepresentationsGL.g1Meas, AutomorphicRepresentationsGL.matrixMeasurableSpace, FontaineMazurTheory.SatoTate.IsEquidistributed, GaussianFoundations.Flow.instMeasurableSpaceCarrier, GeneralLinearForms.GodementJacquet.instMeasurableSpaceAdicCompletionRingOfIntegers, GeneralLinearForms.MainStatements₂.Spectrum.borelG, GeneralLinearForms.MainStatements₂.borelLocal, GeneralLinearForms.MainStatements₂.mean, GeneralLinearForms.MainStatements₂.mean._proof_1, LocalCorrespondence.LF.instMeasurableSpaceK, LocalCorrespondence.LF.instMeasurableSpaceSubtypeGeneralLinearGroupFinAdicCompletionRingOfIntegersFVMemSubgroupKO, LocalHarmonicAnalysis.Lr.gM, MainClauses.AnabelianReciprocity.Forms.Functional.LocalHeightLE, MainClauses.AnabelianReciprocity.Forms.Functional.LocalHeightLE._proof_1, MainClauses.ArithmeticGeometry.Eigen.IsAlmostSquareIntegrable, MainClauses.ArithmeticGeometry.Eigen.IsAlmostSquareIntegrableOnSL, MainClauses.ArithmeticGeometry.Infinity.WeaklyRegular, QuaternionForms.WeilGroup.measurableSpace, RamanujanSelberg.instMeasurableSpaceForallBlkAd, RamanujanSelberg.instMeasurableSpaceQuotientGSubgroupRationalTimesCentre, RamanujanSelberg.instMeasurableSpaceSubtypeGeneralLinearGroupFinMemSubgroupKerUnitsDetOfTopologicalSpace, ShtukaTheory.instMeasurableSpaceGalQ, SymplecticTransfer.fvMeas, SymplecticTransfer.glMeas, WeilDeligneTheory.Pt.instMeasurableSpaceK]
+
+TARGET SymplecticTransfer.glMeas:
+  type: {A : Type} → [inst : CommRing A] → {ι : Type} → [inst_1 : Fintype ι] → [inst_2 : DecidableEq ι] → [TopologicalSpace A] → MeasurableSpace (GL ι A)
+  key_consts: [MeasurableSpace, borel]
+
+TARGET SymplecticTransfer.normalizedHaar:
+  type: (H : Type) → [Group H] → [TopologicalSpace H] → [inst : MeasurableSpace H] → Set H → MeasureTheory.Measure H
+  key_consts: [MeasurableSpace, MeasureTheory.Measure, SymplecticTransfer.normalizedHaar._proof_1, MeasureTheory.Measure.IsHaarMeasure, MeasureTheory.Measure.instFunLike]
+
+TARGET SymplecticTransfer.normalizedAddHaar:
+  type: (H : Type) → [AddGroup H] → [TopologicalSpace H] → [inst : MeasurableSpace H] → Set H → MeasureTheory.Measure H
+  key_consts: [MeasurableSpace, MeasureTheory.Measure, SymplecticTransfer.normalizedHaar._proof_1, MeasureTheory.Measure.IsAddHaarMeasure, MeasureTheory.Measure.instFunLike]
+
+TARGET AutomorphicRepresentationsGL.matrixMeasurableSpace:
+  type: {K : Type} → [inst : Field K] → [inst_1 : NumberField K] → {v : AdelicSymplecticBasics.Pl K} → {a b : ℕ} → MeasurableSpace (Fin a → Fin b → AdelicSymplecticBasics.Fv K v)
+  key_consts: [MeasurableSpace, borel]
+
+TARGET AutomorphicRepresentationsGL.intN:
+  type: {K : Type} → [inst : Field K] → [inst_1 : NumberField K] → {v : AdelicSymplecticBasics.Pl K} → {m : ℕ} → (AutomorphicComparison.GLv (Fin m) v → ℂ) → ℂ
+  key_consts: [MeasureTheory.integral, Subtype.instMeasurableSpace, SymplecticTransfer.glMeas, SymplecticTransfer.normalizedHaar]
+
+TARGET AutomorphicRepresentationsGL.PsiJ:
+  type: {K : Type} → [inst : Field K] → [inst_1 : NumberField K] → {v : AdelicSymplecticBasics.Pl K} → {n m : ℕ} → AddChar (AdelicSymplecticBasics.Fv K v) Circle → ℕ → (AutomorphicComparison.GLv (Fin n) v → ℂ) → (AutomorphicComparison.GLv (Fin m) v → ℂ) → ℂ → ℂ
+  key_consts: [AutomorphicRepresentationsGL.intN, MeasureTheory.integral, AutomorphicRepresentationsGL.matrixMeasurableSpace, SymplecticTransfer.normalizedAddHaar]
+
+TARGET AutomorphicRepresentationsGL.PsiE:
+  type: {K : Type} → [inst : Field K] → [inst_1 : NumberField K] → {v : AdelicSymplecticBasics.Pl K} → {n : ℕ} → (AutomorphicComparison.GLv (Fin n) v → ℂ) → (AutomorphicComparison.GLv (Fin n) v → ℂ) → ((Fin n → AdelicSymplecticBasics.Fv K v) → ℂ) → ℂ → ℂ
+  key_consts: [AutomorphicRepresentationsGL.intN]
+
+TARGET AutomorphicRepresentation.IsAut:
+  type: {F : Type} → [inst : Field F] → [inst_1 : NumberField F] → {n : ℕ} → AutomorphicRepresentation.AdelicFunction F n → Prop
+  key_consts: []
+
+TARGET AutomorphicRepresentation.HasVanishingConstantTerms:
+  type: {F : Type} → [inst : Field F] → [inst_1 : NumberField F] → {n : ℕ} → AutomorphicRepresentation.AdelicFunction F n → Prop
+  key_consts: [MeasureTheory.Measure, RamanujanSelberg.instMeasurableSpaceForallBlkAd, MeasureTheory.Measure.IsAddHaarMeasure, MeasureTheory.IsAddFundamentalDomain, MeasureTheory.integral, MeasureTheory.Measure.restrict]
+
+TARGET GeneralLinearForms.MainStatements₂.Spectrum.AlmostAll:
+  type: {k : Type} → [inst : Field k] → [inst_1 : NumberField k] → {n : ℕ} → (RamanujanSelberg.G k n → Prop) → Prop
+  key_consts: [MeasureTheory.Measure, GeneralLinearForms.MainStatements₂.Spectrum.borelG, MeasureTheory.Measure.IsHaarMeasure, MeasureTheory.ae, MeasureTheory.Measure.instFunLike]
+
+TARGET GeneralLinearForms.MainStatements₂.Spectrum.IsL2:
+  type: {k : Type} → [inst : Field k] → [inst_1 : NumberField k] → {n : ℕ} → MeasureTheory.Measure (RamanujanSelberg.G k n ⧸ RamanujanSelberg.RationalTimesCentre k n) → ((RamanujanSelberg.Ad k)ˣ →* ℂ) → (RamanujanSelberg.G k n → ℂ) → Prop
+  key_consts: [MeasureTheory.Measure, RamanujanSelberg.instMeasurableSpaceQuotientGSubgroupRationalTimesCentre, Measurable, GeneralLinearForms.MainStatements₂.Spectrum.borelG, MeasureTheory.lintegral]
+
+TARGET QuaternionForms.Local.Fields.action:
+  type: {p : ℕ} → [hp : Fact (Nat.Prime p)] → MulSemiringAction (↥(QuaternionForms.WeilGroup p)) (PadicAlgCl p)
+  key_consts: [PadicAlgCl, QuaternionForms.WeilGroup, QuaternionForms.WeilGroup.gal]
+
+TARGET QuaternionForms.Local.Fields.smul:
+  type: {p : ℕ} → [hp : Fact (Nat.Prime p)] → SMul (↥(QuaternionForms.WeilGroup p)) (PadicAlgCl p)
+  key_consts: [PadicAlgCl, QuaternionForms.WeilGroup]
+
+--------------------------------------------------------------------------------
+PART C: FORMAL LEAN v4.34.1 CERTIFICATE AXIOMS
+Source: v1_1_synthesis/lean_forensics/ToGLAndEpsilonWitnessCert.lean
+Result: EXIT CODE 0 (14/14 theorems, 0 sorry, 0 native_decide) | independent air-gapped Lean 4.34.1 CLI check PASS
+--------------------------------------------------------------------------------
+'GLNAuditV11.exists_toGL_tilde' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNAuditV11.toGL_tilde_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNAuditV11.exists_toGL_blk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNAuditV11.toGL_blk_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNAuditV11.exists_toGL_partialLongWeyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNAuditV11.toGL_partialLongWeyl_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNAuditV11.exists_Jn_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNAuditV11.exists_centralCharacterNegOne_of_irred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNAuditV11.exists_hecke_loc_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNAuditV11.exists_complete_chart_of_equipartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNAuditV11.isInducing_units_val_GL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNAuditV11.borel_GL_eq_units_instMeasurableSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNAuditV11.glMeas_borelSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLNAuditV11.cover_compl_red_eq_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+================================================================================

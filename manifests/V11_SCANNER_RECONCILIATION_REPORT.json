@@ -1,0 +1,3083 @@
+{
+  "report_id": "V11_SCANNER_RECONCILIATION_REPORT",
+  "scanner_version": "1.1.0",
+  "generated_utc": "2026-12-30T23:08:15Z",
+  "elapsed_seconds": 2.534,
+  "upstream_repo": "https://github.com/constantterm/gln",
+  "pinned_commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "challenge_file": "external/gln/Challenge.lean",
+  "challenge_sha256": "7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d",
+  "total_decls": 5231,
+  "pre_results_decls": 5202,
+  "results_headline_decls": 29,
+  "decl_kinds_total": {
+    "abbrev": 377,
+    "def": 3367,
+    "instance": 299,
+    "structure": 689,
+    "theorem": 438,
+    "lemma": 10,
+    "class": 44,
+    "alias": 1,
+    "inductive": 6
+  },
+  "challenge_metadata": {
+    "total_lines": 37779,
+    "results_start_line": 37619,
+    "scope_counts": {
+      "section": 1005,
+      "end": 2418,
+      "noncomputable_section": 558,
+      "namespace": 851
+    },
+    "lifo_stack_errors_count": 0,
+    "lifo_stack_errors": [],
+    "lifo_final_stack_depth": 0,
+    "deriving_generated_instances": [
+      {
+        "source_decl": "PeriodRingTheory.B0",
+        "line": 3117,
+        "derived_class": "CommRing",
+        "generated_instance_name": "PeriodRingTheory.instCommRingB0"
+      },
+      {
+        "source_decl": "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.K₁",
+        "line": 29963,
+        "derived_class": "CommGroup",
+        "generated_instance_name": "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.instCommGroupK₁"
+      },
+      {
+        "source_decl": "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.CompletedGroupRing",
+        "line": 30020,
+        "derived_class": "Ring",
+        "generated_instance_name": "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.instRingCompletedGroupRing"
+      },
+      {
+        "source_decl": "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.CompletedGroupRing",
+        "line": 30020,
+        "derived_class": "Algebra",
+        "generated_instance_name": "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.instAlgebraCompletedGroupRing"
+      },
+      {
+        "source_decl": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.Completion",
+        "line": 30223,
+        "derived_class": "Group",
+        "generated_instance_name": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instGroupCompletion"
+      },
+      {
+        "source_decl": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.Completion",
+        "line": 30223,
+        "derived_class": "TopologicalSpace",
+        "generated_instance_name": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instTopologicalSpaceCompletion"
+      },
+      {
+        "source_decl": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.Completion",
+        "line": 30223,
+        "derived_class": "IsTopologicalGroup",
+        "generated_instance_name": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instIsTopologicalGroupCompletion"
+      },
+      {
+        "source_decl": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.Completion",
+        "line": 30223,
+        "derived_class": "CompactSpace",
+        "generated_instance_name": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instCompactSpaceCompletion"
+      },
+      {
+        "source_decl": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.Completion",
+        "line": 30223,
+        "derived_class": "T2Space",
+        "generated_instance_name": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instT2SpaceCompletion"
+      },
+      {
+        "source_decl": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.Completion",
+        "line": 30223,
+        "derived_class": "TotallyDisconnectedSpace",
+        "generated_instance_name": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instTotallyDisconnectedSpaceCompletion"
+      },
+      {
+        "source_decl": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.SurfaceGroup",
+        "line": 30264,
+        "derived_class": "Group",
+        "generated_instance_name": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instGroupSurfaceGroup"
+      }
+    ],
+    "export_directives_count": 27,
+    "deriving_generated_instances_count": 11
+  },
+  "resolution_benchmark": {
+    "total_v11_declarations": 5231,
+    "v10_total_declarations": 5165,
+    "smith_L11061_verification": {
+      "line": 11061,
+      "expected": "GaussianFoundations.Places.Smith",
+      "naive_ns_only_resolved": "GaussianFoundations.Smith",
+      "v10_resolved": "GaussianFoundations.Places.Smith",
+      "v11_resolved": "GaussianFoundations.Places.Smith",
+      "passed": true
+    },
+    "root_prefix_L11039_verification": {
+      "line": 11039,
+      "expected": "GaussianFoundations.Lin.Place",
+      "v10_resolved": "GaussianFoundations.Places._root_.GaussianFoundations.Lin.Place",
+      "v11_resolved": "GaussianFoundations.Lin.Place",
+      "passed": true
+    },
+    "full_file_resolution_accuracy": {
+      "naive_ns_only_exact": 3415,
+      "naive_ns_only_errors": 1816,
+      "naive_ns_only_error_pct": 34.72,
+      "v10_exact": 4588,
+      "v10_wrong_name_or_ns": 577,
+      "v10_missed_completely": 66,
+      "v10_total_errors": 643,
+      "v10_accuracy_pct": 87.71,
+      "v10_error_pct": 12.29,
+      "v11_exact": 5231,
+      "v11_accuracy_pct": 100.0
+    },
+    "unicode_and_root_recovery": {
+      "unicode_decls_total": 160,
+      "v10_unicode_exact": 0,
+      "v11_unicode_exact": 160,
+      "root_prefixed_decls_total": 5,
+      "v10_root_exact": 0,
+      "v11_root_exact": 5,
+      "root_prefixed_decls": [
+        {
+          "line": 10254,
+          "full_name": "GaussianFoundations.sup_eq_map"
+        },
+        {
+          "line": 10891,
+          "full_name": "GaussianFoundations.Lin.Sheaf"
+        },
+        {
+          "line": 11039,
+          "full_name": "GaussianFoundations.Lin.Place"
+        },
+        {
+          "line": 16723,
+          "full_name": "GaussianFoundations.PrimeDivisors.ord"
+        },
+        {
+          "line": 18322,
+          "full_name": "GaussianFoundations.Flag.Map.monotone"
+        }
+      ]
+    },
+    "comparator_ground_truth_benchmark": {
+      "total_non_proof_targets": 521,
+      "naive_ns_only_hits": 457,
+      "naive_ns_only_recall_pct": 87.72,
+      "v10_hits": 472,
+      "v10_recall_pct": 90.6,
+      "v11_explicit_hits": 518,
+      "v11_explicit_recall_pct": 99.42,
+      "v11_with_deriving_hits": 521,
+      "v11_with_deriving_recall_pct": 100.0,
+      "v11_explicit_misses_all_deriving_L30224": [
+        "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instCompactSpaceCompletion",
+        "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instIsTopologicalGroupCompletion",
+        "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.instTotallyDisconnectedSpaceCompletion"
+      ]
+    }
+  },
+  "polarity_audit": {
+    "key_verifications": {
+      "IsLocalLanglandsData_direct_guarded_headlines": 12,
+      "IsLocalLanglandsData_direct_guarded_clauses": 15,
+      "IsLocalLanglandsData_sole_existential_witness": [
+        {
+          "decl": "LocalCorrespondence.LLC",
+          "line": 8289
+        }
+      ],
+      "IsLocalLanglandsData_unfolded_existential_paths": [
+        {
+          "hops": 1,
+          "role": "existential_assertion",
+          "path": [
+            "Results.words",
+            "LocalCorrespondence.LLC"
+          ],
+          "witness_line": 8289
+        }
+      ],
+      "Datum_IsLanglands_existential_witness_defs": [
+        {
+          "decl": "LocalLanglandsTheory.LanglandsGroup",
+          "line": 9894
+        },
+        {
+          "decl": "GeneralLinearForms.Langlands.Cover.Carries",
+          "line": 23272
+        },
+        {
+          "decl": "MainClauses.ArithmeticGeometry.AllSums.Groups",
+          "line": 32671
+        },
+        {
+          "decl": "SectionsAndComplements.Close.Gr.OverField",
+          "line": 33093
+        }
+      ],
+      "Datum_IsLanglands_unfolded_existential_paths_count": 5,
+      "Datum_IsLanglands_sato_tate_to_langlands_group_verified": true
+    },
+    "predicates_audited_count": 13,
+    "predicate_polarity_table": [
+      {
+        "predicate": "LocalCorrespondence.IsLocalLanglandsData",
+        "label": "Local Langlands Data Predicate",
+        "defined_line": 8273,
+        "direct_results_universal_headlines": [
+          "Results.words",
+          "Results.ramanujan_selberg",
+          "Results.riemann_hypothesis_standard_and_pairs",
+          "Results.base_change_induction_strong_artin",
+          "Results.purity_and_riemann_hypothesis",
+          "Results.galois_to_automorphic",
+          "Results.riemann_hypothesis_automorphic_and_sato_tate",
+          "Results.automorphic_to_galois",
+          "Results.arithmetic_representations_de_rham",
+          "Results.artin_type_implies_artin",
+          "Results.weights_zero_one_iff_abelian_varieties",
+          "Results.hasse_weil_smooth_proper"
+        ],
+        "direct_results_universal_clauses": 15,
+        "direct_results_existential_headlines": [],
+        "direct_results_positive_headlines": [],
+        "unfolded_1_2_hop_existential_paths": [
+          {
+            "hops": 1,
+            "role": "existential_assertion",
+            "path": [
+              "Results.words",
+              "LocalCorrespondence.LLC"
+            ],
+            "witness_line": 8289
+          }
+        ],
+        "unfolded_1_2_hop_universal_paths": [
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.words",
+              "LocalCorrespondence.LLC"
+            ],
+            "witness_line": 8289
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.words",
+              "MainClauses.ArithmeticGeometry.FlathDecomposition.Result"
+            ],
+            "witness_line": 30884
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_standard_and_pairs",
+              "SectionsAndComplements.Close.Gu.Products"
+            ],
+            "witness_line": 33538
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.base_change_induction_strong_artin",
+              "SectionsAndComplements.Close.Gu.Descents"
+            ],
+            "witness_line": 33536
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.purity_and_riemann_hypothesis",
+              "MainClauses.ArithmeticGeometry.Purity.Result"
+            ],
+            "witness_line": 31748
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.cusp_forms_equiv_irreducible_representations",
+              "MainClauses.ArithmeticGeometry.AllSums.Groups"
+            ],
+            "witness_line": 32671
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.FunctorialLifts.Result"
+            ],
+            "witness_line": 32881
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gq.Result"
+            ],
+            "witness_line": 34871
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gq.More"
+            ],
+            "witness_line": 34948
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gq.OtherForms"
+            ],
+            "witness_line": 35002
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gr.Result"
+            ],
+            "witness_line": 33099
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gr.ResultAdic"
+            ],
+            "witness_line": 33312
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "SectionsAndComplements.Close.Gr.Result"
+            ],
+            "witness_line": 33099
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.automorphic_to_galois",
+              "MainClauses.ArithmeticGeometry.Place.Result"
+            ],
+            "witness_line": 32025
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.automorphic_to_galois",
+              "SectionsAndComplements.Close.Gs.Result"
+            ],
+            "witness_line": 33809
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Complete.Result"
+            ],
+            "witness_line": 26884
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.ProperChow.Result"
+            ],
+            "witness_line": 26957
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.FiniteType.Whole",
+              "MainClauses.ArithmeticGeometry.FiniteType.Result"
+            ],
+            "witness_line": 35222
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.FiniteType.Whole"
+            ],
+            "witness_line": 35320
+          }
+        ],
+        "all_challenge_existential_witness_defs": [
+          {
+            "decl": "LocalCorrespondence.LLC",
+            "line": 8289
+          }
+        ],
+        "all_challenge_universal_guard_defs_count": 21,
+        "alias_inherited_universal_headlines": [
+          "Results.ramanujan",
+          "Results.riemannForMotives",
+          "Results.automorphyOfMotives",
+          "Results.grandRiemann",
+          "Results.eigenvalueOneQuarter"
+        ]
+      },
+      {
+        "predicate": "LocalLanglandsTheory.Datum.IsLanglands",
+        "label": "Global Langlands Group Datum Predicate",
+        "defined_line": 9890,
+        "direct_results_universal_headlines": [
+          "Results.riemann_hypothesis_automorphic_and_sato_tate"
+        ],
+        "direct_results_universal_clauses": 1,
+        "direct_results_existential_headlines": [],
+        "direct_results_positive_headlines": [],
+        "unfolded_1_2_hop_existential_paths": [
+          {
+            "hops": 2,
+            "role": "existential_assertion",
+            "path": [
+              "Results.base_change_induction_strong_artin",
+              "MainClauses.ArithmeticGeometry.Transfers",
+              "LocalLanglandsTheory.LanglandsGroup"
+            ],
+            "witness_line": 9894
+          },
+          {
+            "hops": 1,
+            "role": "existential_assertion",
+            "path": [
+              "Results.cusp_forms_equiv_irreducible_representations",
+              "MainClauses.ArithmeticGeometry.AllSums.Groups"
+            ],
+            "witness_line": 32671
+          },
+          {
+            "hops": 2,
+            "role": "existential_assertion",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gr.Result",
+              "SectionsAndComplements.Close.Gr.OverField"
+            ],
+            "witness_line": 33093
+          },
+          {
+            "hops": 2,
+            "role": "existential_assertion",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "SectionsAndComplements.Close.Gr.Result",
+              "SectionsAndComplements.Close.Gr.OverField"
+            ],
+            "witness_line": 33093
+          },
+          {
+            "hops": 2,
+            "role": "existential_assertion",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "SectionsAndComplements.Close.Gb.SatoTate",
+              "LocalLanglandsTheory.LanglandsGroup"
+            ],
+            "witness_line": 9894
+          }
+        ],
+        "unfolded_1_2_hop_universal_paths": [
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.cusp_forms_are_covers",
+              "MainClauses.ArithmeticGeometry.CoverRepresentations.CoverEveryPlace.Result"
+            ],
+            "witness_line": 23353
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.cusp_forms_are_covers",
+              "MainClauses.ArithmeticGeometry.AllSums.Covers"
+            ],
+            "witness_line": 32677
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.base_change_induction_strong_artin",
+              "MainClauses.ArithmeticGeometry.Transfers"
+            ],
+            "witness_line": 23021
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.base_change_induction_strong_artin",
+              "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Extension"
+            ],
+            "witness_line": 25276
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.base_change_induction_strong_artin",
+              "SectionsAndComplements.Close.Gu.Descents",
+              "SectionsAndComplements.Close.Gu.Extension"
+            ],
+            "witness_line": 33502
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.cusp_forms_equiv_irreducible_representations",
+              "MainClauses.ArithmeticGeometry.WeilDeligneParameters",
+              "MainClauses.ArithmeticGeometry.GlobalCorrespondence"
+            ],
+            "witness_line": 23132
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.cusp_forms_equiv_irreducible_representations",
+              "MainClauses.ArithmeticGeometry.WeilDeligneParameters",
+              "MainClauses.ArithmeticGeometry.WeilDeligneForm"
+            ],
+            "witness_line": 23214
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.cusp_forms_equiv_irreducible_representations",
+              "MainClauses.ArithmeticGeometry.AllSums.Groups"
+            ],
+            "witness_line": 32671
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.cusp_forms_equiv_irreducible_representations",
+              "SectionsAndComplements.Close.Gr.Uniqueness"
+            ],
+            "witness_line": 33415
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.LGroupGaloisRepresentationsTheorem",
+              "MainClauses.ArithmeticGeometry.Transfers"
+            ],
+            "witness_line": 23021
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.LGroupGaloisRepresentationsTheorem",
+              "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.AsaiLifts"
+            ],
+            "witness_line": 25227
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.LGroupGaloisRepresentationsTheorem",
+              "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Squares"
+            ],
+            "witness_line": 25238
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gq.OtherForms"
+            ],
+            "witness_line": 35002
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.OtherForms"
+            ],
+            "witness_line": 25292
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.WeilForm.Result",
+              "SectionsAndComplements.Close.WeilForm.GlobalParameters"
+            ],
+            "witness_line": 32237
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gr.Result",
+              "SectionsAndComplements.Close.Gr.OverField"
+            ],
+            "witness_line": 33093
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "SectionsAndComplements.Close.Gr.Result",
+              "SectionsAndComplements.Close.Gr.OverField"
+            ],
+            "witness_line": 33093
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "SectionsAndComplements.Close.Gb.SatoTate"
+            ],
+            "witness_line": 33271
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "SectionsAndComplements.Close.Gr.TwoGroups"
+            ],
+            "witness_line": 33372
+          }
+        ],
+        "all_challenge_existential_witness_defs": [
+          {
+            "decl": "LocalLanglandsTheory.LanglandsGroup",
+            "line": 9894
+          },
+          {
+            "decl": "GeneralLinearForms.Langlands.Cover.Carries",
+            "line": 23272
+          },
+          {
+            "decl": "MainClauses.ArithmeticGeometry.AllSums.Groups",
+            "line": 32671
+          },
+          {
+            "decl": "SectionsAndComplements.Close.Gr.OverField",
+            "line": 33093
+          }
+        ],
+        "all_challenge_universal_guard_defs_count": 23,
+        "alias_inherited_universal_headlines": [
+          "Results.grandRiemann"
+        ]
+      },
+      {
+        "predicate": "ReciprocityAllWeights.EtaleCohomologyOfVarieties.IsVariety",
+        "label": "Smooth Projective Variety Predicate (IsVariety)",
+        "defined_line": 9620,
+        "direct_results_universal_headlines": [
+          "Results.hasse_weil_smooth_proper"
+        ],
+        "direct_results_universal_clauses": 1,
+        "direct_results_existential_headlines": [],
+        "direct_results_positive_headlines": [
+          "Results.hasse_weil_smooth_proper"
+        ],
+        "unfolded_1_2_hop_existential_paths": [],
+        "unfolded_1_2_hop_universal_paths": [
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.words",
+              "MainClauses.ArithmeticGeometry.Ring.Applications",
+              "MainClauses.ArithmeticGeometry.Ring.OverLocalFields"
+            ],
+            "witness_line": 27430
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.words",
+              "MainClauses.ArithmeticGeometry.Ring.Applications",
+              "MainClauses.ArithmeticGeometry.Ring.OverNumberFields"
+            ],
+            "witness_line": 27437
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.galois_to_automorphic",
+              "MainClauses.ArithmeticGeometry.Field.TateTwistSubquotients"
+            ],
+            "witness_line": 24293
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "MainClauses.ArithmeticGeometry.Joint.Cohomology"
+            ],
+            "witness_line": 25471
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "MainClauses.ArithmeticGeometry.Field.SatoTate"
+            ],
+            "witness_line": 24297
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "SectionsAndComplements.Close.Gb.SatoTate",
+              "SectionsAndComplements.Close.Gb.Cohomology"
+            ],
+            "witness_line": 33256
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.weight_monodromy_theorem",
+              "MainClauses.ArithmeticGeometry.Proper.WeightMonodromy"
+            ],
+            "witness_line": 26110
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Field.HasseWeilSerre"
+            ],
+            "witness_line": 24290
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Projector.Result",
+              "MainClauses.ArithmeticGeometry.Projector.Endomorphisms"
+            ],
+            "witness_line": 24434
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Projector.Result",
+              "MainClauses.ArithmeticGeometry.Projector.Correspondences"
+            ],
+            "witness_line": 24440
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Projector.Result",
+              "MainClauses.ArithmeticGeometry.Projector.Traces"
+            ],
+            "witness_line": 24446
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Chow.MotiveResult",
+              "MainClauses.ArithmeticGeometry.Chow.Pushforward"
+            ],
+            "witness_line": 26028
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Chow.TensorResult",
+              "MainClauses.ArithmeticGeometry.Chow.Kunneth"
+            ],
+            "witness_line": 26370
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Complete.Result",
+              "MainClauses.ArithmeticGeometry.Rest.Proj.Traces"
+            ],
+            "witness_line": 26658
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Complete.Result",
+              "MainClauses.ArithmeticGeometry.Complete.Duality"
+            ],
+            "witness_line": 26843
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Complete.Result",
+              "MainClauses.ArithmeticGeometry.Rest.Proj.Endomorphisms"
+            ],
+            "witness_line": 26652
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Complete.Result",
+              "MainClauses.ArithmeticGeometry.Complete.Motives"
+            ],
+            "witness_line": 26853
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.ProperChow.Result",
+              "MainClauses.ArithmeticGeometry.Rest.Proj.Traces"
+            ],
+            "witness_line": 26658
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.ProperChow.Result",
+              "MainClauses.ArithmeticGeometry.Complete.Duality"
+            ],
+            "witness_line": 26843
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.ProperChow.Result",
+              "MainClauses.ArithmeticGeometry.Complete.Motives"
+            ],
+            "witness_line": 26853
+          }
+        ],
+        "all_challenge_existential_witness_defs": [],
+        "all_challenge_universal_guard_defs_count": 24,
+        "alias_inherited_universal_headlines": [
+          "Results.riemannForMotives",
+          "Results.automorphyOfMotives"
+        ]
+      },
+      {
+        "predicate": "MainClauses.ArithmeticGeometry.Proper.IsSmoothProper",
+        "label": "Smooth Proper Scheme Predicate (IsSmoothProper)",
+        "defined_line": 26086,
+        "direct_results_universal_headlines": [],
+        "direct_results_universal_clauses": 0,
+        "direct_results_existential_headlines": [],
+        "direct_results_positive_headlines": [],
+        "unfolded_1_2_hop_existential_paths": [],
+        "unfolded_1_2_hop_universal_paths": [
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.weight_monodromy_theorem",
+              "MainClauses.ArithmeticGeometry.Proper.WeightMonodromy",
+              "MainClauses.ArithmeticGeometry.Proper.WeightMonodromyOverPadicFields"
+            ],
+            "witness_line": 26088
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.weight_monodromy_theorem",
+              "MainClauses.ArithmeticGeometry.Proper.WeightMonodromy",
+              "MainClauses.ArithmeticGeometry.Proper.JannsenWeightMonodromyPadic"
+            ],
+            "witness_line": 26094
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.weight_monodromy_theorem",
+              "MainClauses.ArithmeticGeometry.Proper.WeightMonodromy",
+              "MainClauses.ArithmeticGeometry.Proper.PureAtAllPlaces"
+            ],
+            "witness_line": 26103
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Proper.GoodReduction"
+            ],
+            "witness_line": 26765
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Complete.Result",
+              "MainClauses.ArithmeticGeometry.Complete.Endomorphisms"
+            ],
+            "witness_line": 26788
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Complete.Result",
+              "MainClauses.ArithmeticGeometry.Complete.Traces"
+            ],
+            "witness_line": 26796
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Complete.Result",
+              "MainClauses.ArithmeticGeometry.Complete.EndomorphismsOver"
+            ],
+            "witness_line": 26836
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Complete.Result",
+              "MainClauses.ArithmeticGeometry.Complete.Twists"
+            ],
+            "witness_line": 26858
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Complete.Result",
+              "MainClauses.ArithmeticGeometry.Complete.TateTwistSubquotients"
+            ],
+            "witness_line": 26865
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.Complete.Result",
+              "MainClauses.ArithmeticGeometry.Complete.GoodReduction"
+            ],
+            "witness_line": 26872
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.ProperChow.Result",
+              "MainClauses.ArithmeticGeometry.ProperChow.Duality"
+            ],
+            "witness_line": 26907
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.ProperChow.Result",
+              "MainClauses.ArithmeticGeometry.ProperChow.Examples"
+            ],
+            "witness_line": 26914
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.ProperChow.Result",
+              "MainClauses.ArithmeticGeometry.ProperChow.Traces"
+            ],
+            "witness_line": 26931
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.ProperChow.Result",
+              "MainClauses.ArithmeticGeometry.ProperChow.Motives"
+            ],
+            "witness_line": 26939
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.ProperChow.Result",
+              "MainClauses.ArithmeticGeometry.ProperChow.Endomorphisms"
+            ],
+            "witness_line": 26945
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.ProperChow.Result",
+              "MainClauses.ArithmeticGeometry.ProperChow.EndomorphismsOver"
+            ],
+            "witness_line": 26951
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.ProperChow.Result",
+              "MainClauses.ArithmeticGeometry.Complete.Twists"
+            ],
+            "witness_line": 26858
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.ProperChow.Result",
+              "MainClauses.ArithmeticGeometry.Complete.TateTwistSubquotients"
+            ],
+            "witness_line": 26865
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.hasse_weil_smooth_proper",
+              "MainClauses.ArithmeticGeometry.ProperChow.Result",
+              "MainClauses.ArithmeticGeometry.Complete.GoodReduction"
+            ],
+            "witness_line": 26872
+          }
+        ],
+        "all_challenge_existential_witness_defs": [
+          {
+            "decl": "MainClauses.ArithmeticGeometry.Proper.HasGoodReduction",
+            "line": 26756
+          },
+          {
+            "decl": "MainClauses.ArithmeticGeometry.Complete.HasGoodReduction",
+            "line": 26824
+          }
+        ],
+        "all_challenge_universal_guard_defs_count": 16,
+        "alias_inherited_universal_headlines": []
+      },
+      {
+        "predicate": "MainClauses.ArithmeticGeometry.Model.Geometric",
+        "label": "Geometric Galois Representation Predicate (Model.Geometric)",
+        "defined_line": 23677,
+        "direct_results_universal_headlines": [],
+        "direct_results_universal_clauses": 0,
+        "direct_results_existential_headlines": [],
+        "direct_results_positive_headlines": [],
+        "unfolded_1_2_hop_existential_paths": [
+          {
+            "hops": 2,
+            "role": "existential_assertion",
+            "path": [
+              "Results.purity_and_riemann_hypothesis",
+              "MainClauses.ArithmeticGeometry.Purity.Result",
+              "MainClauses.ArithmeticGeometry.Purity.Unramified"
+            ],
+            "witness_line": 31739
+          }
+        ],
+        "unfolded_1_2_hop_universal_paths": [
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.purity_and_riemann_hypothesis",
+              "MainClauses.ArithmeticGeometry.Field.PureRepresentations"
+            ],
+            "witness_line": 24284
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.purity_and_riemann_hypothesis",
+              "MainClauses.ArithmeticGeometry.Purity.Result",
+              "MainClauses.ArithmeticGeometry.Purity.PureSystems"
+            ],
+            "witness_line": 31722
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gq.Result",
+              "SectionsAndComplements.Close.Gq.Galois"
+            ],
+            "witness_line": 34788
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.galois_to_automorphic",
+              "MainClauses.ArithmeticGeometry.Field.GeometricRepresentations"
+            ],
+            "witness_line": 24287
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.galois_to_automorphic",
+              "MainClauses.ArithmeticGeometry.Place.Compatibility"
+            ],
+            "witness_line": 32017
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.galois_to_automorphic",
+              "SectionsAndComplements.Close.Gs.Automorphy"
+            ],
+            "witness_line": 33803
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.galois_to_automorphic",
+              "MainClauses.ArithmeticGeometry.Field.PureRepresentations"
+            ],
+            "witness_line": 24284
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "MainClauses.ArithmeticGeometry.Field.SatoTate"
+            ],
+            "witness_line": 24297
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.automorphic_to_galois",
+              "MainClauses.ArithmeticGeometry.Place.Result",
+              "MainClauses.ArithmeticGeometry.Place.Compatibility"
+            ],
+            "witness_line": 32017
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.automorphic_to_galois",
+              "MainClauses.ArithmeticGeometry.Place.Result",
+              "MainClauses.ArithmeticGeometry.Place.Independence"
+            ],
+            "witness_line": 32020
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.automorphic_to_galois",
+              "SectionsAndComplements.Close.Gs.Result",
+              "SectionsAndComplements.Close.Gs.Automorphy"
+            ],
+            "witness_line": 33803
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.automorphic_to_galois",
+              "SectionsAndComplements.Close.Gs.Result",
+              "SectionsAndComplements.Close.Gs.Rationality"
+            ],
+            "witness_line": 33806
+          }
+        ],
+        "all_challenge_existential_witness_defs": [
+          {
+            "decl": "MainClauses.ArithmeticGeometry.Purity.Unramified",
+            "line": 31739
+          }
+        ],
+        "all_challenge_universal_guard_defs_count": 10,
+        "alias_inherited_universal_headlines": []
+      },
+      {
+        "predicate": "MainClauses.ArithmeticGeometry.Model.Isobaric",
+        "label": "Isobaric Automorphic Representation Predicate (Model.Isobaric)",
+        "defined_line": 23577,
+        "direct_results_universal_headlines": [],
+        "direct_results_universal_clauses": 0,
+        "direct_results_existential_headlines": [],
+        "direct_results_positive_headlines": [],
+        "unfolded_1_2_hop_existential_paths": [
+          {
+            "hops": 1,
+            "role": "existential_assertion",
+            "path": [
+              "Results.galois_to_automorphic",
+              "MainClauses.ArithmeticGeometry.Field.GeometricRepresentations"
+            ],
+            "witness_line": 24287
+          }
+        ],
+        "unfolded_1_2_hop_universal_paths": [
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.words",
+              "MainClauses.ArithmeticGeometry.Model.MultiplicityOne"
+            ],
+            "witness_line": 23634
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.base_change_induction_strong_artin",
+              "MainClauses.ArithmeticGeometry.Model.Transfers"
+            ],
+            "witness_line": 23641
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.base_change_induction_strong_artin",
+              "MainClauses.ArithmeticGeometry.Model.StrongArtin"
+            ],
+            "witness_line": 23645
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gq.Result"
+            ],
+            "witness_line": 34871
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gq.Result",
+              "SectionsAndComplements.Close.Gq.TensorLifts"
+            ],
+            "witness_line": 34729
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gq.Result",
+              "SectionsAndComplements.Close.Gq.LGroups"
+            ],
+            "witness_line": 34867
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gq.More",
+              "SectionsAndComplements.Close.Gq.TwistedTransfers"
+            ],
+            "witness_line": 34927
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.functoriality_all_representations",
+              "SectionsAndComplements.Close.Gq.OtherForms"
+            ],
+            "witness_line": 35002
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.galois_to_automorphic",
+              "MainClauses.ArithmeticGeometry.Field.GeometricRepresentations"
+            ],
+            "witness_line": 24287
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.galois_to_automorphic",
+              "MainClauses.ArithmeticGeometry.Place.Compatibility"
+            ],
+            "witness_line": 32017
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.galois_to_automorphic",
+              "SectionsAndComplements.Close.Gs.Automorphy"
+            ],
+            "witness_line": 33803
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "SectionsAndComplements.Close.Gb.GrandRiemann"
+            ],
+            "witness_line": 32998
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "MainClauses.ArithmeticGeometry.Field.SatoTate"
+            ],
+            "witness_line": 24297
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "SectionsAndComplements.Close.Gb.SatoTate",
+              "SectionsAndComplements.Close.Gb.Twists"
+            ],
+            "witness_line": 33160
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_automorphic_and_sato_tate",
+              "SectionsAndComplements.Close.Gb.SatoTate",
+              "SectionsAndComplements.Close.Gb.Algebraic"
+            ],
+            "witness_line": 33251
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.automorphic_to_galois",
+              "MainClauses.ArithmeticGeometry.Place.Result",
+              "MainClauses.ArithmeticGeometry.Place.Compatibility"
+            ],
+            "witness_line": 32017
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.automorphic_to_galois",
+              "MainClauses.ArithmeticGeometry.Place.Result",
+              "MainClauses.ArithmeticGeometry.Place.Independence"
+            ],
+            "witness_line": 32020
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.automorphic_to_galois",
+              "SectionsAndComplements.Close.Gs.Result",
+              "SectionsAndComplements.Close.Gs.Automorphy"
+            ],
+            "witness_line": 33803
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.automorphic_to_galois",
+              "SectionsAndComplements.Close.Gs.Result",
+              "SectionsAndComplements.Close.Gs.Rationality"
+            ],
+            "witness_line": 33806
+          }
+        ],
+        "all_challenge_existential_witness_defs": [
+          {
+            "decl": "MainClauses.ArithmeticGeometry.Field.GeometricRepresentations",
+            "line": 24287
+          },
+          {
+            "decl": "SectionsAndComplements.Close.Gb.IsPartOf",
+            "line": 33211
+          },
+          {
+            "decl": "SectionsAndComplements.Close.Gq.IsPart",
+            "line": 34611
+          }
+        ],
+        "all_challenge_universal_guard_defs_count": 37,
+        "alias_inherited_universal_headlines": []
+      },
+      {
+        "predicate": "AutomorphicRepresentation.Rep",
+        "label": "Automorphic Representation Record (AutomorphicRepresentation.Rep)",
+        "defined_line": 8638,
+        "direct_results_universal_headlines": [],
+        "direct_results_universal_clauses": 0,
+        "direct_results_existential_headlines": [],
+        "direct_results_positive_headlines": [],
+        "unfolded_1_2_hop_existential_paths": [
+          {
+            "hops": 1,
+            "role": "existential_assertion",
+            "path": [
+              "Results.cusp_forms_are_covers",
+              "MainClauses.ArithmeticGeometry.AllSums.Covers"
+            ],
+            "witness_line": 32677
+          },
+          {
+            "hops": 2,
+            "role": "existential_assertion",
+            "path": [
+              "Results.cusp_forms_are_covers",
+              "MainClauses.ArithmeticGeometry.AllSums.Covers",
+              "AutomorphicRepresentation.Rep.HasCentralExponent₃"
+            ],
+            "witness_line": 8652
+          },
+          {
+            "hops": 2,
+            "role": "existential_assertion",
+            "path": [
+              "Results.cusp_forms_are_covers",
+              "MainClauses.ArithmeticGeometry.AllSums.Covers",
+              "MainClauses.ArithmeticGeometry.AllSums.CuspForms"
+            ],
+            "witness_line": 32664
+          },
+          {
+            "hops": 1,
+            "role": "existential_assertion",
+            "path": [
+              "Results.ramanujan_selberg",
+              "MainClauses.ArithmeticGeometry.Infinity.Result"
+            ],
+            "witness_line": 31430
+          },
+          {
+            "hops": 2,
+            "role": "existential_assertion",
+            "path": [
+              "Results.ramanujan_selberg",
+              "MainClauses.ArithmeticGeometry.Infinity.Result",
+              "AutomorphicRepresentation.Rep.Unitary"
+            ],
+            "witness_line": 8650
+          },
+          {
+            "hops": 1,
+            "role": "existential_assertion",
+            "path": [
+              "Results.cusp_forms_equiv_irreducible_representations",
+              "MainClauses.ArithmeticGeometry.AllSums.BorelJacquetCompatibility"
+            ],
+            "witness_line": 33113
+          },
+          {
+            "hops": 1,
+            "role": "existential_assertion",
+            "path": [
+              "Results.weights_zero_one_iff_abelian_varieties",
+              "MainClauses.ArithmeticGeometry.Field.Example"
+            ],
+            "witness_line": 24562
+          },
+          {
+            "hops": 2,
+            "role": "existential_assertion",
+            "path": [
+              "Results.weights_zero_one_iff_abelian_varieties",
+              "MainClauses.ArithmeticGeometry.Field.Example",
+              "AutomorphicRepresentation.Rep.HasCentralExponent₃"
+            ],
+            "witness_line": 8652
+          }
+        ],
+        "unfolded_1_2_hop_universal_paths": [
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.words",
+              "MainClauses.ArithmeticGeometry.FlathDecomposition.Result",
+              "MainClauses.ArithmeticGeometry.FlathDecomposition.Factorisation"
+            ],
+            "witness_line": 30877
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.words",
+              "MainClauses.ArithmeticGeometry.FlathDecomposition.Result",
+              "MainClauses.ArithmeticGeometry.FlathDecomposition.Uniqueness"
+            ],
+            "witness_line": 30881
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.cusp_forms_are_covers",
+              "MainClauses.ArithmeticGeometry.AllSums.Covers",
+              "AutomorphicRepresentation.Rep.HasCentralExponent₃"
+            ],
+            "witness_line": 8652
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.cusp_forms_are_covers",
+              "MainClauses.ArithmeticGeometry.AllSums.Covers",
+              "MainClauses.ArithmeticGeometry.AllSums.CuspForms"
+            ],
+            "witness_line": 32664
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.ramanujan_selberg",
+              "MainClauses.ArithmeticGeometry.Model.Ramanujan"
+            ],
+            "witness_line": 23632
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.ramanujan_selberg",
+              "MainClauses.ArithmeticGeometry.Model.Ramanujan",
+              "AutomorphicRepresentation.Rep.Tempered"
+            ],
+            "witness_line": 8666
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.ramanujan_selberg",
+              "MainClauses.ArithmeticGeometry.Infinity.Result",
+              "AutomorphicRepresentation.Rep.Unitary"
+            ],
+            "witness_line": 8650
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.ramanujan_selberg",
+              "MainClauses.ArithmeticGeometry.Infinity.Result"
+            ],
+            "witness_line": 31430
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_standard_and_pairs",
+              "MainClauses.ArithmeticGeometry.Model.GrandRiemann"
+            ],
+            "witness_line": 23636
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.riemann_hypothesis_standard_and_pairs",
+              "SectionsAndComplements.Close.NonUnitaryPairs.GrandRiemann"
+            ],
+            "witness_line": 32941
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.cusp_forms_equiv_irreducible_representations",
+              "MainClauses.ArithmeticGeometry.AllSums.BorelJacquetCompatibility"
+            ],
+            "witness_line": 33113
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.weights_zero_one_iff_abelian_varieties",
+              "MainClauses.ArithmeticGeometry.Field.Example",
+              "AutomorphicRepresentation.Rep.HasCentralExponent₃"
+            ],
+            "witness_line": 8652
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.weights_zero_one_iff_abelian_varieties",
+              "MainClauses.ArithmeticGeometry.Field.Converse"
+            ],
+            "witness_line": 24564
+          }
+        ],
+        "all_challenge_existential_witness_defs": [
+          {
+            "decl": "AutomorphicRepresentation.Rep.Unitary",
+            "line": 8650
+          },
+          {
+            "decl": "AutomorphicRepresentation.Rep.HasCentralExponent₃",
+            "line": 8652
+          },
+          {
+            "decl": "AutomorphicRepresentation.Rep.Loc",
+            "line": 8654
+          },
+          {
+            "decl": "AutomorphicRepresentation.Rep.Receives",
+            "line": 8657
+          },
+          {
+            "decl": "AutomorphicRepresentation.Rep.HasSatakeParameters",
+            "line": 8661
+          },
+          {
+            "decl": "AutomorphicRepresentation.Rep.IsTemperedAlong",
+            "line": 8664
+          },
+          {
+            "decl": "AutomorphicRepresentation.Rep.IsoTo",
+            "line": 8669
+          },
+          {
+            "decl": "AutomorphicRepresentation.Fam.Cuspidal",
+            "line": 9161
+          },
+          {
+            "decl": "MainClauses.ArithmeticGeometry.Field.Belongs",
+            "line": 24550
+          },
+          {
+            "decl": "MainClauses.ArithmeticGeometry.Field.Example",
+            "line": 24562
+          },
+          {
+            "decl": "MainClauses.ArithmeticGeometry.Infinity.Result",
+            "line": 31430
+          },
+          {
+            "decl": "MainClauses.ArithmeticGeometry.AllSums.CuspForms",
+            "line": 32664
+          },
+          {
+            "decl": "MainClauses.ArithmeticGeometry.AllSums.Covers",
+            "line": 32677
+          },
+          {
+            "decl": "SectionsAndComplements.Close.Gb.HasExponents",
+            "line": 32983
+          },
+          {
+            "decl": "SectionsAndComplements.Close.Gr.Poles",
+            "line": 33042
+          },
+          {
+            "decl": "MainClauses.ArithmeticGeometry.AllSums.BorelJacquetCompatibility",
+            "line": 33113
+          },
+          {
+            "decl": "SectionsAndComplements.Close.Gb.IsNormalised",
+            "line": 33148
+          },
+          {
+            "decl": "MainClauses.ArithmeticGeometry.AbelGeometry.IsWeightFamily",
+            "line": 33853
+          }
+        ],
+        "all_challenge_universal_guard_defs_count": 34,
+        "alias_inherited_universal_headlines": []
+      },
+      {
+        "predicate": "CompletedLFunctionResults.CompletedLDataExist",
+        "label": "Completed L-Function Data Existence (CompletedLDataExist)",
+        "defined_line": 9328,
+        "direct_results_universal_headlines": [],
+        "direct_results_universal_clauses": 0,
+        "direct_results_existential_headlines": [],
+        "direct_results_positive_headlines": [
+          "Results.words"
+        ],
+        "unfolded_1_2_hop_existential_paths": [],
+        "unfolded_1_2_hop_universal_paths": [],
+        "all_challenge_existential_witness_defs": [],
+        "all_challenge_universal_guard_defs_count": 0,
+        "alias_inherited_universal_headlines": []
+      },
+      {
+        "predicate": "GeneralLinearForms.MainStatements₂.Langlands",
+        "label": "Abstract Langlands Group Structure (MainStatements₂.Langlands)",
+        "defined_line": 20135,
+        "direct_results_universal_headlines": [
+          "Results.cusp_forms_equiv_irreducible_representations"
+        ],
+        "direct_results_universal_clauses": 1,
+        "direct_results_existential_headlines": [],
+        "direct_results_positive_headlines": [],
+        "unfolded_1_2_hop_existential_paths": [],
+        "unfolded_1_2_hop_universal_paths": [],
+        "all_challenge_existential_witness_defs": [],
+        "all_challenge_universal_guard_defs_count": 0,
+        "alias_inherited_universal_headlines": []
+      },
+      {
+        "predicate": "ArthurParameters.Chevalley",
+        "label": "Chevalley Group Realization (ArthurParameters.Chevalley)",
+        "defined_line": 37267,
+        "direct_results_universal_headlines": [
+          "Results.arthurForm"
+        ],
+        "direct_results_universal_clauses": 1,
+        "direct_results_existential_headlines": [
+          "Results.arthurForm"
+        ],
+        "direct_results_positive_headlines": [],
+        "unfolded_1_2_hop_existential_paths": [
+          {
+            "hops": 1,
+            "role": "existential_assertion",
+            "path": [
+              "Results.arthurForm",
+              "ArthurParameters.Chevalley.InSpectrum"
+            ],
+            "witness_line": 37361
+          }
+        ],
+        "unfolded_1_2_hop_universal_paths": [
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.arthurForm",
+              "ArthurParameters.ArthurRamanujanSplitReductive"
+            ],
+            "witness_line": 37477
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.arthurForm",
+              "ArthurParameters.Chevalley.InSpectrum",
+              "ArthurParameters.Chevalley.IsPlaneWave"
+            ],
+            "witness_line": 37357
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.arthurForm",
+              "ArthurParameters.Chevalley.InSpectrum"
+            ],
+            "witness_line": 37361
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.genericTempered",
+              "ArthurParameters.GenericIwahoriTemperedness"
+            ],
+            "witness_line": 37570
+          }
+        ],
+        "all_challenge_existential_witness_defs": [
+          {
+            "decl": "ArthurParameters.Chevalley.InSpectrum",
+            "line": 37361
+          }
+        ],
+        "all_challenge_universal_guard_defs_count": 14,
+        "alias_inherited_universal_headlines": []
+      },
+      {
+        "predicate": "ArthurParameters.Split",
+        "label": "Split Reductive Group Realization (ArthurParameters.Split)",
+        "defined_line": 37415,
+        "direct_results_universal_headlines": [],
+        "direct_results_universal_clauses": 0,
+        "direct_results_existential_headlines": [],
+        "direct_results_positive_headlines": [],
+        "unfolded_1_2_hop_existential_paths": [
+          {
+            "hops": 2,
+            "role": "existential_assertion",
+            "path": [
+              "Results.arthurForm",
+              "SectionsAndComplements.Close.SplitReductiveGroups.Result",
+              "SectionsAndComplements.Close.SplitReductiveGroups.Groups"
+            ],
+            "witness_line": 37592
+          },
+          {
+            "hops": 2,
+            "role": "existential_assertion",
+            "path": [
+              "Results.arthurForm",
+              "SectionsAndComplements.Close.SplitReductiveGroups.Result",
+              "SectionsAndComplements.Close.SplitReductiveGroups.GeneralLinear"
+            ],
+            "witness_line": 37595
+          }
+        ],
+        "unfolded_1_2_hop_universal_paths": [
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.arthurForm",
+              "ArthurParameters.ArthurRamanujanSplitReductive",
+              "ArthurParameters.Split.Arthur"
+            ],
+            "witness_line": 37469
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.arthurForm",
+              "ArthurParameters.ArthurRamanujanSplitReductive"
+            ],
+            "witness_line": 37477
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.arthurForm",
+              "SectionsAndComplements.Close.SplitReductiveGroups.Result",
+              "SectionsAndComplements.Close.SplitReductiveGroups.Measures"
+            ],
+            "witness_line": 37600
+          },
+          {
+            "hops": 2,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.arthurForm",
+              "SectionsAndComplements.Close.SplitReductiveGroups.Result",
+              "SectionsAndComplements.Close.SplitReductiveGroups.Spectrum"
+            ],
+            "witness_line": 37604
+          },
+          {
+            "hops": 1,
+            "role": "universal_hypothesis",
+            "path": [
+              "Results.genericTempered",
+              "ArthurParameters.GenericIwahoriTemperedness"
+            ],
+            "witness_line": 37570
+          }
+        ],
+        "all_challenge_existential_witness_defs": [
+          {
+            "decl": "ArthurParameters.Split.IsPlaneWave",
+            "line": 37458
+          },
+          {
+            "decl": "ArthurParameters.Split.InSpectrum",
+            "line": 37463
+          },
+          {
+            "decl": "SectionsAndComplements.Close.SplitReductiveGroups.Groups",
+            "line": 37592
+          },
+          {
+            "decl": "SectionsAndComplements.Close.SplitReductiveGroups.GeneralLinear",
+            "line": 37595
+          }
+        ],
+        "all_challenge_universal_guard_defs_count": 20,
+        "alias_inherited_universal_headlines": []
+      },
+      {
+        "predicate": "GaussianFoundations.Places.Smith",
+        "label": "GaussianFoundations Smith Place Class (GaussianFoundations.Places.Smith)",
+        "defined_line": 11061,
+        "direct_results_universal_headlines": [],
+        "direct_results_universal_clauses": 0,
+        "direct_results_existential_headlines": [],
+        "direct_results_positive_headlines": [],
+        "unfolded_1_2_hop_existential_paths": [],
+        "unfolded_1_2_hop_universal_paths": [],
+        "all_challenge_existential_witness_defs": [],
+        "all_challenge_universal_guard_defs_count": 0,
+        "alias_inherited_universal_headlines": []
+      },
+      {
+        "predicate": "AbelianMotives.Base",
+        "label": "Shtukas Abelian Motives Base Structure (AbelianMotives.Base)",
+        "defined_line": 28909,
+        "direct_results_universal_headlines": [
+          "Results.shtukas_definition"
+        ],
+        "direct_results_universal_clauses": 1,
+        "direct_results_existential_headlines": [],
+        "direct_results_positive_headlines": [],
+        "unfolded_1_2_hop_existential_paths": [
+          {
+            "hops": 1,
+            "role": "existential_assertion",
+            "path": [
+              "Results.shtukas_definition",
+              "AbelianMotives.Shtukas"
+            ],
+            "witness_line": 37222
+          }
+        ],
+        "unfolded_1_2_hop_universal_paths": [],
+        "all_challenge_existential_witness_defs": [
+          {
+            "decl": "AbelianMotives.Shtukas",
+            "line": 37222
+          }
+        ],
+        "all_challenge_universal_guard_defs_count": 0,
+        "alias_inherited_universal_headlines": []
+      }
+    ],
+    "per_headline_polarity": {
+      "Results.words": {
+        "direct_llc_guard_clauses": 2,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "CompletedLFunctionResults.CompletedLDataExist": [
+            "positive_assertion"
+          ],
+          "LocalCorrespondence.IsLocalLanglandsData": [
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {
+          "LocalCorrespondence.IsLocalLanglandsData": [
+            {
+              "hops": 1,
+              "role": "existential_assertion",
+              "path": [
+                "Results.words",
+                "LocalCorrespondence.LLC"
+              ],
+              "witness_line": 8289
+            }
+          ]
+        }
+      },
+      "Results.cusp_forms_are_covers": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {
+          "AutomorphicRepresentation.Rep": [
+            {
+              "hops": 1,
+              "role": "existential_assertion",
+              "path": [
+                "Results.cusp_forms_are_covers",
+                "MainClauses.ArithmeticGeometry.AllSums.Covers"
+              ],
+              "witness_line": 32677
+            },
+            {
+              "hops": 2,
+              "role": "existential_assertion",
+              "path": [
+                "Results.cusp_forms_are_covers",
+                "MainClauses.ArithmeticGeometry.AllSums.Covers",
+                "AutomorphicRepresentation.Rep.HasCentralExponent₃"
+              ],
+              "witness_line": 8652
+            },
+            {
+              "hops": 2,
+              "role": "existential_assertion",
+              "path": [
+                "Results.cusp_forms_are_covers",
+                "MainClauses.ArithmeticGeometry.AllSums.Covers",
+                "AutomorphicRepresentation.Rep.HasCentralExponent₃"
+              ],
+              "witness_line": 8652
+            },
+            {
+              "hops": 2,
+              "role": "existential_assertion",
+              "path": [
+                "Results.cusp_forms_are_covers",
+                "MainClauses.ArithmeticGeometry.AllSums.Covers",
+                "MainClauses.ArithmeticGeometry.AllSums.CuspForms"
+              ],
+              "witness_line": 32664
+            }
+          ]
+        }
+      },
+      "Results.ramanujan_selberg": {
+        "direct_llc_guard_clauses": 1,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "LocalCorrespondence.IsLocalLanglandsData": [
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {
+          "AutomorphicRepresentation.Rep": [
+            {
+              "hops": 1,
+              "role": "existential_assertion",
+              "path": [
+                "Results.ramanujan_selberg",
+                "MainClauses.ArithmeticGeometry.Infinity.Result"
+              ],
+              "witness_line": 31430
+            },
+            {
+              "hops": 2,
+              "role": "existential_assertion",
+              "path": [
+                "Results.ramanujan_selberg",
+                "MainClauses.ArithmeticGeometry.Infinity.Result",
+                "AutomorphicRepresentation.Rep.Unitary"
+              ],
+              "witness_line": 8650
+            }
+          ]
+        }
+      },
+      "Results.riemann_hypothesis_standard_and_pairs": {
+        "direct_llc_guard_clauses": 1,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "LocalCorrespondence.IsLocalLanglandsData": [
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.base_change_induction_strong_artin": {
+        "direct_llc_guard_clauses": 2,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "LocalCorrespondence.IsLocalLanglandsData": [
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {
+          "LocalLanglandsTheory.Datum.IsLanglands": [
+            {
+              "hops": 2,
+              "role": "existential_assertion",
+              "path": [
+                "Results.base_change_induction_strong_artin",
+                "MainClauses.ArithmeticGeometry.Transfers",
+                "LocalLanglandsTheory.LanglandsGroup"
+              ],
+              "witness_line": 9894
+            }
+          ]
+        }
+      },
+      "Results.purity_and_riemann_hypothesis": {
+        "direct_llc_guard_clauses": 1,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "LocalCorrespondence.IsLocalLanglandsData": [
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {
+          "MainClauses.ArithmeticGeometry.Model.Geometric": [
+            {
+              "hops": 2,
+              "role": "existential_assertion",
+              "path": [
+                "Results.purity_and_riemann_hypothesis",
+                "MainClauses.ArithmeticGeometry.Purity.Result",
+                "MainClauses.ArithmeticGeometry.Purity.Unramified"
+              ],
+              "witness_line": 31739
+            }
+          ]
+        }
+      },
+      "Results.eigenvalue_one_quarter_implies_artin": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.cusp_forms_equiv_irreducible_representations": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "GeneralLinearForms.MainStatements₂.Langlands": [
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {
+          "LocalLanglandsTheory.Datum.IsLanglands": [
+            {
+              "hops": 1,
+              "role": "existential_assertion",
+              "path": [
+                "Results.cusp_forms_equiv_irreducible_representations",
+                "MainClauses.ArithmeticGeometry.AllSums.Groups"
+              ],
+              "witness_line": 32671
+            }
+          ],
+          "AutomorphicRepresentation.Rep": [
+            {
+              "hops": 1,
+              "role": "existential_assertion",
+              "path": [
+                "Results.cusp_forms_equiv_irreducible_representations",
+                "MainClauses.ArithmeticGeometry.AllSums.BorelJacquetCompatibility"
+              ],
+              "witness_line": 33113
+            }
+          ]
+        }
+      },
+      "Results.functoriality_all_representations": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {
+          "LocalLanglandsTheory.Datum.IsLanglands": [
+            {
+              "hops": 2,
+              "role": "existential_assertion",
+              "path": [
+                "Results.functoriality_all_representations",
+                "SectionsAndComplements.Close.Gr.Result",
+                "SectionsAndComplements.Close.Gr.OverField"
+              ],
+              "witness_line": 33093
+            }
+          ]
+        }
+      },
+      "Results.galois_to_automorphic": {
+        "direct_llc_guard_clauses": 1,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "LocalCorrespondence.IsLocalLanglandsData": [
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {
+          "MainClauses.ArithmeticGeometry.Model.Isobaric": [
+            {
+              "hops": 1,
+              "role": "existential_assertion",
+              "path": [
+                "Results.galois_to_automorphic",
+                "MainClauses.ArithmeticGeometry.Field.GeometricRepresentations"
+              ],
+              "witness_line": 24287
+            }
+          ]
+        }
+      },
+      "Results.riemann_hypothesis_automorphic_and_sato_tate": {
+        "direct_llc_guard_clauses": 2,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "LocalCorrespondence.IsLocalLanglandsData": [
+            "universal_hypothesis"
+          ],
+          "LocalLanglandsTheory.Datum.IsLanglands": [
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {
+          "LocalLanglandsTheory.Datum.IsLanglands": [
+            {
+              "hops": 2,
+              "role": "existential_assertion",
+              "path": [
+                "Results.riemann_hypothesis_automorphic_and_sato_tate",
+                "SectionsAndComplements.Close.Gr.Result",
+                "SectionsAndComplements.Close.Gr.OverField"
+              ],
+              "witness_line": 33093
+            },
+            {
+              "hops": 2,
+              "role": "existential_assertion",
+              "path": [
+                "Results.riemann_hypothesis_automorphic_and_sato_tate",
+                "SectionsAndComplements.Close.Gb.SatoTate",
+                "LocalLanglandsTheory.LanglandsGroup"
+              ],
+              "witness_line": 9894
+            }
+          ]
+        }
+      },
+      "Results.automorphic_to_galois": {
+        "direct_llc_guard_clauses": 1,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "LocalCorrespondence.IsLocalLanglandsData": [
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.arithmetic_representations_de_rham": {
+        "direct_llc_guard_clauses": 1,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "LocalCorrespondence.IsLocalLanglandsData": [
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.weight_monodromy_theorem": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.artin_type_implies_artin": {
+        "direct_llc_guard_clauses": 1,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "LocalCorrespondence.IsLocalLanglandsData": [
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.weights_zero_one_iff_abelian_varieties": {
+        "direct_llc_guard_clauses": 1,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "LocalCorrespondence.IsLocalLanglandsData": [
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {
+          "AutomorphicRepresentation.Rep": [
+            {
+              "hops": 1,
+              "role": "existential_assertion",
+              "path": [
+                "Results.weights_zero_one_iff_abelian_varieties",
+                "MainClauses.ArithmeticGeometry.Field.Example"
+              ],
+              "witness_line": 24562
+            },
+            {
+              "hops": 2,
+              "role": "existential_assertion",
+              "path": [
+                "Results.weights_zero_one_iff_abelian_varieties",
+                "MainClauses.ArithmeticGeometry.Field.Example",
+                "AutomorphicRepresentation.Rep.HasCentralExponent₃"
+              ],
+              "witness_line": 8652
+            },
+            {
+              "hops": 2,
+              "role": "existential_assertion",
+              "path": [
+                "Results.weights_zero_one_iff_abelian_varieties",
+                "MainClauses.ArithmeticGeometry.Field.Example",
+                "AutomorphicRepresentation.Rep.HasCentralExponent₃"
+              ],
+              "witness_line": 8652
+            }
+          ]
+        }
+      },
+      "Results.hasse_weil_smooth_proper": {
+        "direct_llc_guard_clauses": 1,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "LocalCorrespondence.IsLocalLanglandsData": [
+            "universal_hypothesis"
+          ],
+          "ReciprocityAllWeights.EtaleCohomologyOfVarieties.IsVariety": [
+            "positive_assertion",
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.section_conjecture_theorem": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.p_curvature_theorem": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.ramanujan": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": true,
+        "alias_targets": [
+          "Results.ramanujan_selberg"
+        ],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.riemannForMotives": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": true,
+        "alias_targets": [
+          "Results.purity_and_riemann_hypothesis",
+          "Results.galois_to_automorphic",
+          "Results.hasse_weil_smooth_proper"
+        ],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.automorphyOfMotives": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": true,
+        "alias_targets": [
+          "Results.galois_to_automorphic",
+          "Results.hasse_weil_smooth_proper"
+        ],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.grandRiemann": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": true,
+        "alias_targets": [
+          "Results.riemann_hypothesis_standard_and_pairs",
+          "Results.riemann_hypothesis_automorphic_and_sato_tate"
+        ],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.eigenvalueOneQuarter": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": true,
+        "alias_targets": [
+          "Results.eigenvalue_one_quarter_implies_artin",
+          "Results.artin_type_implies_artin"
+        ],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.points_are_zeros_definition": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.shtukas_definition": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "AbelianMotives.Base": [
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {
+          "AbelianMotives.Base": [
+            {
+              "hops": 1,
+              "role": "existential_assertion",
+              "path": [
+                "Results.shtukas_definition",
+                "AbelianMotives.Shtukas"
+              ],
+              "witness_line": 37222
+            }
+          ]
+        }
+      },
+      "Results.periodRings": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {}
+      },
+      "Results.arthurForm": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {
+          "ArthurParameters.Chevalley": [
+            "existential_assertion",
+            "universal_hypothesis"
+          ]
+        },
+        "unfolded_existential_witnesses": {
+          "ArthurParameters.Chevalley": [
+            {
+              "hops": 1,
+              "role": "existential_assertion",
+              "path": [
+                "Results.arthurForm",
+                "ArthurParameters.Chevalley.InSpectrum"
+              ],
+              "witness_line": 37361
+            },
+            {
+              "hops": 1,
+              "role": "existential_assertion",
+              "path": [
+                "Results.arthurForm",
+                "ArthurParameters.Chevalley.InSpectrum"
+              ],
+              "witness_line": 37361
+            },
+            {
+              "hops": 1,
+              "role": "existential_assertion",
+              "path": [
+                "Results.arthurForm",
+                "ArthurParameters.Chevalley.InSpectrum"
+              ],
+              "witness_line": 37361
+            },
+            {
+              "hops": 1,
+              "role": "existential_assertion",
+              "path": [
+                "Results.arthurForm",
+                "ArthurParameters.Chevalley.InSpectrum"
+              ],
+              "witness_line": 37361
+            }
+          ],
+          "ArthurParameters.Split": [
+            {
+              "hops": 2,
+              "role": "existential_assertion",
+              "path": [
+                "Results.arthurForm",
+                "SectionsAndComplements.Close.SplitReductiveGroups.Result",
+                "SectionsAndComplements.Close.SplitReductiveGroups.Groups"
+              ],
+              "witness_line": 37592
+            },
+            {
+              "hops": 2,
+              "role": "existential_assertion",
+              "path": [
+                "Results.arthurForm",
+                "SectionsAndComplements.Close.SplitReductiveGroups.Result",
+                "SectionsAndComplements.Close.SplitReductiveGroups.GeneralLinear"
+              ],
+              "witness_line": 37595
+            }
+          ]
+        }
+      },
+      "Results.genericTempered": {
+        "direct_llc_guard_clauses": 0,
+        "is_alias": false,
+        "alias_targets": [],
+        "direct_predicate_roles": {},
+        "unfolded_existential_witnesses": {}
+      }
+    }
+  },
+  "hygiene_audit": {
+    "shadowed_mathlib_root_names": {
+      "source": "local_mathlib_readonly_plus_canonical",
+      "unique_shadowed_names_all_mathlib": 354,
+      "total_overlapping_decls_all_mathlib": 670,
+      "unique_shadowed_canonical_names": 103,
+      "total_overlapping_canonical_decls": 281,
+      "top30_uppercase_shadowed_names": [
+        {
+          "name": "Rep",
+          "decl_count": 9,
+          "bare_uses_in_challenge": 316
+        },
+        {
+          "name": "Iso",
+          "decl_count": 8,
+          "bare_uses_in_challenge": 38
+        },
+        {
+          "name": "Over",
+          "decl_count": 7,
+          "bare_uses_in_challenge": 59
+        },
+        {
+          "name": "Group",
+          "decl_count": 6,
+          "bare_uses_in_challenge": 116
+        },
+        {
+          "name": "IsIrreducible",
+          "decl_count": 6,
+          "bare_uses_in_challenge": 50
+        },
+        {
+          "name": "IsAlgebraic",
+          "decl_count": 5,
+          "bare_uses_in_challenge": 55
+        },
+        {
+          "name": "LiesOver",
+          "decl_count": 5,
+          "bare_uses_in_challenge": 16
+        },
+        {
+          "name": "HasGoodReduction",
+          "decl_count": 4,
+          "bare_uses_in_challenge": 24
+        },
+        {
+          "name": "IsLocal",
+          "decl_count": 4,
+          "bare_uses_in_challenge": 17
+        },
+        {
+          "name": "IsRestriction",
+          "decl_count": 4,
+          "bare_uses_in_challenge": 40
+        },
+        {
+          "name": "Simple",
+          "decl_count": 4,
+          "bare_uses_in_challenge": 13
+        },
+        {
+          "name": "System",
+          "decl_count": 4,
+          "bare_uses_in_challenge": 27
+        },
+        {
+          "name": "Unramified",
+          "decl_count": 4,
+          "bare_uses_in_challenge": 6
+        },
+        {
+          "name": "Factors",
+          "decl_count": 3,
+          "bare_uses_in_challenge": 11
+        },
+        {
+          "name": "Hom",
+          "decl_count": 3,
+          "bare_uses_in_challenge": 9
+        },
+        {
+          "name": "IsBaseChange",
+          "decl_count": 3,
+          "bare_uses_in_challenge": 59
+        },
+        {
+          "name": "Regular",
+          "decl_count": 3,
+          "bare_uses_in_challenge": 3
+        },
+        {
+          "name": "Smooth",
+          "decl_count": 3,
+          "bare_uses_in_challenge": 14
+        },
+        {
+          "name": "Unitary",
+          "decl_count": 3,
+          "bare_uses_in_challenge": 1
+        },
+        {
+          "name": "Aut",
+          "decl_count": 2,
+          "bare_uses_in_challenge": 26
+        },
+        {
+          "name": "Class",
+          "decl_count": 2,
+          "bare_uses_in_challenge": 88
+        },
+        {
+          "name": "Compact",
+          "decl_count": 2,
+          "bare_uses_in_challenge": 12
+        },
+        {
+          "name": "Composition",
+          "decl_count": 2,
+          "bare_uses_in_challenge": 4
+        },
+        {
+          "name": "Distribution",
+          "decl_count": 2,
+          "bare_uses_in_challenge": 4
+        },
+        {
+          "name": "Div",
+          "decl_count": 2,
+          "bare_uses_in_challenge": 16
+        },
+        {
+          "name": "Exact",
+          "decl_count": 2,
+          "bare_uses_in_challenge": 5
+        },
+        {
+          "name": "Ext",
+          "decl_count": 2,
+          "bare_uses_in_challenge": 28
+        },
+        {
+          "name": "Flag",
+          "decl_count": 2,
+          "bare_uses_in_challenge": 29
+        },
+        {
+          "name": "Free",
+          "decl_count": 2,
+          "bare_uses_in_challenge": 7
+        },
+        {
+          "name": "Irreducible",
+          "decl_count": 2,
+          "bare_uses_in_challenge": 3
+        }
+      ],
+      "root_disambiguation_uses": {
+        "GaussianFoundations": 5,
+        "closure": 1,
+        "Sub": 1,
+        "IsIntegral": 1,
+        "map_one": 1,
+        "map_add": 1,
+        "map_mul": 1,
+        "mul_inv_rev": 1,
+        "MainClauses": 1,
+        "ArthurParameters": 1,
+        "RiemannHypothesis": 1
+      },
+      "ref_235_reported": {
+        "bare_names": 397,
+        "total_overlaps": 650
+      }
+    },
+    "attribute_neg_instance": {
+      "lines": 916,
+      "unique_instances_disabled": 42,
+      "total_disable_entries": 1995,
+      "top_10_disabled": [
+        [
+          "instCommRingAdicCompletion",
+          204
+        ],
+        [
+          "instSemiringAdicCompletion",
+          204
+        ],
+        [
+          "instFieldAdicCompletion",
+          204
+        ],
+        [
+          "instCommSemiringAdicCompletion",
+          204
+        ],
+        [
+          "instValuedAdicCompletionWithZeroMultiplicativeInt",
+          204
+        ],
+        [
+          "GeneralLinearForms.RamanujanBridge.ofRing",
+          203
+        ],
+        [
+          "GeneralLinearForms.CompletedLFunctionComparison.ofGroup",
+          186
+        ],
+        [
+          "GeneralLinearForms.RamanujanBridge.Ops.toMul",
+          93
+        ],
+        [
+          "GeneralLinearForms.CompletedLFunctionComparison.Grp.toMul",
+          89
+        ],
+        [
+          "GeneralLinearForms.RamanujanBridge.Ops.toAdd",
+          73
+        ]
+      ],
+      "ref_235_reported": {
+        "lines": 916,
+        "unique_instances": 42
+      },
+      "exact_match_235": true
+    },
+    "set_option_auto_implicit": {
+      "true_sections": 115,
+      "false_sections": 195,
+      "ref_235_reported_true": 115,
+      "exact_match_235": true
+    },
+    "sorry_breakdown": {
+      "total_sorry_tokens": 516,
+      "total_sorry_decls": 516,
+      "theorem_and_lemma_sorries": 429,
+      "theorem_sorries": 419,
+      "lemma_sorries": 10,
+      "pre_results_theorem_lemma_sorries": 400,
+      "results_headline_sorries": 29,
+      "prop_valued_instance_sorries": 87,
+      "ref_235_reported": {
+        "theorems": 429,
+        "instances": 87,
+        "total": 516
+      },
+      "exact_match_235": true
+    },
+    "classical_epsilon": {
+      "total_defs_in_challenge": 55,
+      "total_occurrences": 55,
+      "ref_235_csv_count": 52,
+      "ref_235_csv_exact_matches": 52,
+      "ref_235_missing_in_v11": [],
+      "extra_defs_discovered_by_v11": [
+        {
+          "declaration": "RamanujanSelberg.satR",
+          "line": 6226
+        },
+        {
+          "declaration": "ShtukaTheory.GalRep.frame",
+          "line": 28265
+        },
+        {
+          "declaration": "ShtukaTheory.complete",
+          "line": 27841
+        }
+      ],
+      "note": "All 52/52 declarations in #235 epsilon_values.csv match verbatim (exact name & line); v1.1.0 additionally flags 3 additional Classical.epsilon definitions omitted from #235's 52-row CSV (1 genuinely unreached: RamanujanSelberg.satR L6226; 2 reached by Results.shtukas_definition via dot-notation/structure fields: ShtukaTheory.complete L27841 and ShtukaTheory.GalRep.frame L28265; true reachability 54/55, 55 total defs / 55 occurrences)."
+    },
+    "choose_and_choice_defs": {
+      "dot_choose_total_decls": 61,
+      "dot_choose_def_abbrev_inst": 60,
+      "classical_choice_decls": [
+        {
+          "declaration": "EtaleCohomologyTheory.instHasDerivedCategorySh",
+          "line": 6894
+        },
+        {
+          "declaration": "GaussianFoundations.Motives.instLocals",
+          "line": 17141
+        }
+      ],
+      "classical_decEq_decls": [
+        {
+          "declaration": "GaussianFoundations.instDecidableEqSite",
+          "line": 10567
+        },
+        {
+          "declaration": "GrothendieckKatz.Construction.instDecidableEqIndex",
+          "line": 35917
+        }
+      ],
+      "ref_235_reported": {
+        "choose": 49,
+        "other_choice": 3,
+        "total_choice": 104
+      }
+    },
+    "notations_and_hygiene_false": {
+      "total_notation_directives": 28,
+      "hygiene_false_count": 2,
+      "hygiene_false_notations": [
+        {
+          "line": 18091,
+          "hygiene_false": true,
+          "statement": "set_option hygiene false in scoped notation \"𝕂\" => PadicAlgCl p"
+        },
+        {
+          "line": 18093,
+          "hygiene_false": true,
+          "statement": "set_option hygiene false in scoped notation \"𝕎\" => WeilGroup p"
+        }
+      ],
+      "expected_lines_18091_18093_verified": true
+    },
+    "global_instances": {
+      "total_instances": 299,
+      "non_local_scoped_global_instances": 287,
+      "global_mathlib_typed_instances_est": 89,
+      "ref_235_reported": 83
+    }
+  },
+  "three_way_reconciliation_summary": {
+    "headlines_reconciled": 29,
+    "exact_direct_name_matches_v11_body_vs_235": 28,
+    "exact_llc_guard_matches_v11_vs_235": 29,
+    "total_llc_guard_clauses_v11": 15,
+    "total_llc_guard_clauses_235": 15,
+    "union_non_results_reached_v11_body": 3432,
+    "union_non_results_reached_v11_full": 4029,
+    "union_non_results_reached_235_reported": 3416,
+    "union_body_vs_235_delta_pct": 0.47,
+    "headlines_179_noncomp_ge_235": 17,
+    "headlines_179_noncomp_lt_235_struct_barrier": 12,
+    "sum_v10_transitive": 5560,
+    "sum_v11_body_reached": 15925,
+    "sum_v11_full_reached": 18454,
+    "sum_179_raw_cone": 26453,
+    "sum_179_non_comp_cone": 16336,
+    "sum_179_mathlib_leaves": 32046,
+    "sum_235_reached": 16538,
+    "discrepancy_flags_count": 18,
+    "discrepancy_flags": [
+      {
+        "headline": "Results.cusp_forms_are_covers",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=448_between_no_struct=227_and_#235=598"
+        ]
+      },
+      {
+        "headline": "Results.ramanujan_selberg",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=112_between_no_struct=52_and_#235=404"
+        ]
+      },
+      {
+        "headline": "Results.base_change_induction_strong_artin",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=500_between_no_struct=264_and_#235=835"
+        ]
+      },
+      {
+        "headline": "Results.eigenvalue_one_quarter_implies_artin",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=132_between_no_struct=107_and_#235=447"
+        ]
+      },
+      {
+        "headline": "Results.cusp_forms_equiv_irreducible_representations",
+        "flags": [
+          "DOT_OR_NESTED_OPEN_GAIN:+8_direct_refs_over_#235",
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=464_between_no_struct=275_and_#235=858"
+        ]
+      },
+      {
+        "headline": "Results.functoriality_all_representations",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=1311_between_no_struct=857_and_#235=1361"
+        ]
+      },
+      {
+        "headline": "Results.galois_to_automorphic",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=357_between_no_struct=94_and_#235=634"
+        ]
+      },
+      {
+        "headline": "Results.riemann_hypothesis_automorphic_and_sato_tate",
+        "flags": [
+          "DOT_OR_NESTED_OPEN_GAIN:+1_direct_refs_over_#235"
+        ]
+      },
+      {
+        "headline": "Results.automorphic_to_galois",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=679_between_no_struct=369_and_#235=794"
+        ]
+      },
+      {
+        "headline": "Results.artin_type_implies_artin",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=516_between_no_struct=267_and_#235=571"
+        ]
+      },
+      {
+        "headline": "Results.section_conjecture_theorem",
+        "flags": [
+          "DOT_OR_NESTED_OPEN_GAIN:+1_direct_refs_over_#235"
+        ]
+      },
+      {
+        "headline": "Results.p_curvature_theorem",
+        "flags": [
+          "IMPLICIT_TYPECLASS_AND_DOT_GAP:#235=24_vs_#179_noncomp=147"
+        ]
+      },
+      {
+        "headline": "Results.ramanujan",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=112_between_no_struct=52_and_#235=405"
+        ]
+      },
+      {
+        "headline": "Results.automorphyOfMotives",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=987_between_no_struct=466_and_#235=1040"
+        ]
+      },
+      {
+        "headline": "Results.eigenvalueOneQuarter",
+        "flags": [
+          "PROP_STRUCTURE_CTOR_BARRIER:#179_NC=568_between_no_struct=319_and_#235=772"
+        ]
+      },
+      {
+        "headline": "Results.shtukas_definition",
+        "flags": [
+          "INTERNAL_179_VERDICT_NOTE:body_non_standard_vs_stratum3_faithful_to_classical"
+        ]
+      },
+      {
+        "headline": "Results.arthurForm",
+        "flags": [
+          "DOT_OR_NESTED_OPEN_GAIN:+1_direct_refs_over_#235",
+          "IMPLICIT_TYPECLASS_AND_DOT_GAP:#235=11_vs_#179_noncomp=48"
+        ]
+      },
+      {
+        "headline": "Results.genericTempered",
+        "flags": [
+          "IMPLICIT_TYPECLASS_AND_DOT_GAP:#235=5_vs_#179_noncomp=41"
+        ]
+      }
+    ],
+    "methodological_delta_explanation": {
+      "stage2_179_raw_vs_noncomp": "Raw Cone minus Non-Comp Cone isolates compiler-generated auxiliaries (.mk constructors, field projections, .rec/.recOn recursors, ._proof_* / _match_* helpers) emitted by Lean 4 during .olean elaboration.",
+      "stage2_179_noncomp_gt_text_235_on_17_headlines": "On 17/29 headlines (e.g. words, riemann_hypothesis_standard_and_pairs, section_conjecture_theorem, p_curvature_theorem, arthurForm, genericTempered), compiled Stage 2 Non-Comp Cone exceeds text-parsed counts because Lean elaborates implicit typeclass instances (299 explicit + deriving), structure projections, and dot-notation methods (e.g. G.Ramanujan in genericTempered: #235=5, v1.1-full=29, #179-NC=41).",
+      "stage2_179_noncomp_lt_text_235_on_12_headlines_structure_barrier": "On 12/29 headlines (e.g. ramanujan_selberg: #179-NC=112 vs #235=404 / v1.1=393; eigenvalue_one_quarter_implies_artin: #179-NC=132 vs #235=447 / v1.1=461; cusp_forms_equiv: #179-NC=464 vs #235=858 / v1.1=816), Prop-valued `structure` declarations (e.g. Eigen.OverField L22882, MaassFormsAdelic.Result L25007) act as inductive-type truncation barriers if a kernel statement-type DAG does not expand `inductive -> ctor (.mk)` edges: stopping static traversal at structure fields drops ramanujan_selberg to 52 and eigenvalue_one_quarter to 107 (strictly below #179-NC), proving why text-based traversal (#235/v1.1) and kernel export (#179) are strictly complementary.",
+      "v10_vs_v11": "v1.0.0 lacked noncomputable section tracking, per-segment end popping, Unicode identifiers, _root_. stripping, open/export tracking, and dot-notation, causing 12.29% (643/5,231) declaration resolution errors and severe transitive under-counting."
+    }
+  }
+}

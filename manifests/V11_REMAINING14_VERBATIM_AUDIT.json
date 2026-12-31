@@ -1,0 +1,1478 @@
+{
+  "report_id": "V11_REMAINING14_VERBATIM_AUDIT",
+  "upstream_repo": "constantterm/gln",
+  "upstream_commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "challenge_lean_path": "external/gln/Challenge.lean",
+  "challenge_lean_sha256": "7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d",
+  "challenge_lean_total_lines": 37779,
+  "coverage_closure": {
+    "issue_179_audited_count": 15,
+    "v1_1_remaining_audited_count": 14,
+    "total_results_headlines_covered": 29,
+    "overlap_count": 0,
+    "discrepancy_re_audited": "Results.shtukas_definition (L37755)"
+  },
+  "remaining14_verdict_distribution": {
+    "faithful_to_classical": 1,
+    "faithful_with_scope_caveat": 11,
+    "faithful_to_stated_abstraction": 2,
+    "non_standard_requires_expert_review": 0
+  },
+  "remaining14_is_local_langlands_data_summary": {
+    "headlines_with_outer_guard": [
+      "Results.arithmetic_representations_de_rham",
+      "Results.hasse_weil_smooth_proper",
+      "Results.weights_zero_one_iff_abelian_varieties",
+      "Results.purity_and_riemann_hypothesis"
+    ],
+    "headlines_with_inner_or_inherited_guard_only": [
+      "Results.riemannForMotives",
+      "Results.automorphyOfMotives",
+      "Results.cusp_forms_equiv_irreducible_representations"
+    ],
+    "completely_unguarded_headlines": [
+      "Results.section_conjecture_theorem",
+      "Results.p_curvature_theorem",
+      "Results.periodRings",
+      "Results.weight_monodromy_theorem",
+      "Results.arthurForm",
+      "Results.genericTempered",
+      "Results.cusp_forms_are_covers"
+    ]
+  },
+  "remaining14_headlines": [
+    {
+      "theorem": "Results.section_conjecture_theorem",
+      "short_name": "section_conjecture_theorem",
+      "challenge_lines": "L37699-L37723",
+      "challenge_start_line": 37699,
+      "challenge_end_line": 37723,
+      "verbatim_signature": "theorem section_conjecture_theorem : (SectionsAndComplements.SectionConjecture ∧ ∀ (K : Type) [Field K] [NumberField K], ∃ X : CategoryTheory.Over (AlgebraicGeometry.Spec (.of K)),\n      AlgebraicGeometry.SmoothOfRelativeDimension 1 X.hom ∧ AlgebraicGeometry.IsProper X.hom ∧ AlgebraicGeometry.GeometricallyConnected X.hom ∧ 2 ≤ SectionsAndComplements.genus X) ∧\n    (SectionsAndComplements.OpenConjecture ∧ SectionsAndComplements.BirationalConjecture) ∧\n    MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.ReciprocityLaw ∧ MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.LawComplements ∧ MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.LocalLaw ∧\n    (MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.LawWithoutRamification ∧ MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.OnePlaceCriterion ∧ MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.SmoothOrNodal ∧ MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.HodgeTateComplements) ∧\n    MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.BothCasesOccur ∧ MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.EntirenessCriterion ∧\n    MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.LObjectTheorem ∧ MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.LObjectArtinValues ∧ MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.LObjectEntirenessCriterion ∧\n    MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.LGroupTheorem ∧ MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.CurvesAreParameters ∧\n    MainClauses.AnabelianReciprocity.Forms.SpectralDecomposition ∧ MainClauses.AnabelianReciprocity.Forms.MultiplicityOne ∧\n    MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.IharaIsomorphism ∧\n    (MainClauses.AnabelianReciprocity.ProP.ProPLawAtEveryPrime ∧ MainClauses.AnabelianReciprocity.ProP.CurvesAreGeometric ∧\n      ∀ (p g : ℕ) [Fact p.Prime] (K : Type) [Field K] [NumberField K], 2 ≤ g →\n        (∃ X : MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.Extension K, MainClauses.AnabelianReciprocity.ProP.IsProSurfaceGroup p g X.Δ ∧ MainClauses.AnabelianReciprocity.ProP.IsGeometric p X) ∧\n        ∃ X : MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.Extension K, MainClauses.AnabelianReciprocity.ProP.IsProSurfaceGroup p g X.Δ ∧ (∀ v, MainClauses.AnabelianReciprocity.ProP.IsUnramifiedAt X v) ∧ ¬ MainClauses.AnabelianReciprocity.ProP.IsGeometric p X) ∧\n    (MainClauses.AnabelianReciprocity.ProP.ProPLawWithCuspsAtEveryPrime ∧ MainClauses.AnabelianReciprocity.ProP.PuncturedCurvesAreGeometric ∧\n      MainClauses.AnabelianReciprocity.ProP.PuncturedCurveIsUnique ∧ MainClauses.AnabelianReciprocity.ProP.BothCasesOccurWithCusps) ∧\n    (MainClauses.AnabelianReciprocity.Tower.MetabelianTheorem ∧ MainClauses.AnabelianReciprocity.Tower.LiftingTheorem ∧ MainClauses.AnabelianReciprocity.Tower.LimitTheorem ∧ MainClauses.AnabelianReciprocity.Tower.OuterActionTheorem ∧\n      MainClauses.AnabelianReciprocity.Tower.ExampleTheorem ∧ MainClauses.AnabelianReciprocity.Tower.EigenformTheorem ∧ MainClauses.AnabelianReciprocity.Tower.AutomorphyTheorem ∧ MainClauses.AnabelianReciprocity.Tower.DeterminationTheorem ∧\n      MainClauses.AnabelianReciprocity.Tower.TowerTheorem ∧ MainClauses.AnabelianReciprocity.Tower.CurveTheorem ∧ MainClauses.AnabelianReciprocity.Tower.DeRhamCriterion ∧ MainClauses.AnabelianReciprocity.Tower.FullCurveTheorem ∧\n      MainClauses.AnabelianReciprocity.Tower.MultiplierTheorem ∧ MainClauses.AnabelianReciprocity.Tower.TowerExistenceTheorem ∧ MainClauses.AnabelianReciprocity.Tower.NormalisationTheorem ∧ MainClauses.AnabelianReciprocity.Tower.NormalisationExampleTheorem ∧\n      MainClauses.AnabelianReciprocity.Tower.ExactMatchingTheorem ∧ MainClauses.AnabelianReciprocity.Tower.ExactTowerTheorem ∧ MainClauses.AnabelianReciprocity.Tower.ExactCurveTheorem ∧\n      MainClauses.AnabelianReciprocity.Tower.AsymmetricCurveTheorem ∧ MainClauses.AnabelianReciprocity.Tower.AsymmetricTowerTheorem) ∧\n    (MainClauses.AnabelianReciprocity.ProP.ClosedProPReciprocityAtEveryPrime ∧ MainClauses.AnabelianReciprocity.ProP.CurveIsUnique ∧\n      MainClauses.AnabelianReciprocity.ProP.EigenformsAreCurves ∧ MainClauses.AnabelianReciprocity.ProP.AsymmetricEigenformsAreCurves ∧\n      MainClauses.AnabelianReciprocity.ProP.ProPReciprocityAtEveryPrime ∧ MainClauses.AnabelianReciprocity.ProP.CurveIsUniqueUpToUniqueIso) := sorry",
+      "direct_custom_defs_v10": 57,
+      "transitive_custom_defs_v10": 285,
+      "minimal_cone_files": 125262,
+      "minimal_cone_nonempty_loc": 15836825,
+      "minimal_cone_bfs_depth": 49,
+      "minimal_cone_overlap_riemann_649": 649,
+      "minimal_cone_size_rank": 29,
+      "audit_index": 1,
+      "mathematical_domain": "Grothendieck anabelian section conjecture (closed, open, birational), Ihara-GT isomorphism, anabelian reciprocity law, pro-p reciprocity, and covering towers",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. Classical Section Conjecture + genus >= 2 curve witness",
+          "lines": "L37699-L37700",
+          "conjuncts": [
+            "SectionsAndComplements.SectionConjecture (L29499-L29501)",
+            "Non-vacuity witness: forall K [NumberField K], exists smooth proper geom. connected curve X of genus >= 2 (L37699-L37700)"
+          ]
+        },
+        {
+          "group": "2. Open & Birational Section Conjectures",
+          "lines": "L37701",
+          "conjuncts": [
+            "SectionsAndComplements.OpenConjecture (L35081-L35083)",
+            "SectionsAndComplements.BirationalConjecture (L35102-L35104)"
+          ]
+        },
+        {
+          "group": "3. Anabelian Reciprocity Law & L-Objects (12 conjuncts)",
+          "lines": "L37702-L37705",
+          "conjuncts": [
+            "ReciprocityLaw (L29796-L29797)",
+            "LawComplements",
+            "LocalLaw",
+            "LawWithoutRamification",
+            "OnePlaceCriterion",
+            "SmoothOrNodal",
+            "HodgeTateComplements",
+            "BothCasesOccur (L29799-L29801)",
+            "EntirenessCriterion",
+            "LObjectTheorem",
+            "LObjectArtinValues",
+            "LObjectEntirenessCriterion"
+          ]
+        },
+        {
+          "group": "4. Hyperbolic Curve L-Group, Teichmuller Forms & Ihara Isomorphism (5 conjuncts)",
+          "lines": "L37706-L37708",
+          "conjuncts": [
+            "HyperbolicCurveLGroup.LGroupTheorem (L30455-L30461)",
+            "HyperbolicCurveLGroup.CurvesAreParameters (L35706)",
+            "Forms.SpectralDecomposition (L30738-L30740)",
+            "Forms.MultiplicityOne (L35655-L35656)",
+            "HyperbolicCurveLGroup.IharaIsomorphism (L30478-L30486)"
+          ]
+        },
+        {
+          "group": "5. Pro-p Reciprocity & Punctured Curves with Cusps (7 conjuncts)",
+          "lines": "L37709-L37714",
+          "conjuncts": [
+            "ProP.ProPLawAtEveryPrime (L37110-L37112)",
+            "ProP.CurvesAreGeometric (L36108-L36110)",
+            "Explicit existence of both geometric and unramified non-geometric pro-p surface-group extensions (L37710-L37712)",
+            "ProP.ProPLawWithCuspsAtEveryPrime (L37205-L37207)",
+            "ProP.PuncturedCurvesAreGeometric",
+            "ProP.PuncturedCurveIsUnique",
+            "ProP.BothCasesOccurWithCusps"
+          ]
+        },
+        {
+          "group": "6. Covering Towers (21 conjuncts) & Closed Pro-p Rigidity (6 conjuncts)",
+          "lines": "L37715-L37723",
+          "conjuncts": [
+            "Tower.{Metabelian, Lifting, Limit, OuterAction, Example, Eigenform, Automorphy, Determination, Tower, Curve, DeRhamCriterion, FullCurve, Multiplier, TowerExistence, Normalisation, NormalisationExample, ExactMatching, ExactTower, ExactCurve, AsymmetricCurve, AsymmetricTower}Theorem (L36304-L36992)",
+            "ProP.ClosedProPReciprocityAtEveryPrime (L37132-L37136)",
+            "ProP.CurveIsUnique",
+            "ProP.EigenformsAreCurves",
+            "ProP.AsymmetricEigenformsAreCurves",
+            "ProP.ProPReciprocityAtEveryPrime (L37127-L37130)",
+            "ProP.CurveIsUniqueUpToUniqueIso (L37186-L37189)"
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 29431,
+          "end_line": 29437,
+          "line_ref": "L29431-L29437",
+          "verbatim_excerpt": "def forms : Submodule K (∀ U : X.left.affineOpens, Ω[Fn X U⁄K]) where\n  carrier := {ω | ∀ (U V : X.left.affineOpens) (h : V.1 ≤ U.1), resForm X h (ω U) = ω V}\n  zero_mem' _ _ _ := map_zero _\n  add_mem' ha hb U V h := by rw [Pi.add_apply, map_add, ha, hb, Pi.add_apply]\n  smul_mem' c _ ha U V h := by rw [Pi.smul_apply, map_smul, ha, Pi.smul_apply]\n\ndef genus : Cardinal := Module.rank K (forms X)"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 29445,
+          "end_line": 29468,
+          "line_ref": "L29445-L29468",
+          "verbatim_excerpt": "abbrev Cover := ObjectProperty.FullSubcategory fun Y : Over X.left => IsFinite Y.hom ∧ Etale Y.hom\n\nabbrev GeomPoint := Over.mk (Spec.map (CommRingCat.ofHom (algebraMap K (AlgebraicClosure K)))) ⟶ X\n\nabbrev RatPoint := Over.mk (𝟙 (Spec (.of K))) ⟶ X\n\nvariable {X}\n\ndef fibre (ξ : GeomPoint X) : Cover X ⥤ Type := ObjectProperty.ι _ ⋙ coyoneda.obj (op (Over.mk ξ.left))\n\ndef pt {ξ : GeomPoint X} {Y : Cover X} (y : (fibre ξ).obj Y) : Spec (.of (AlgebraicClosure K)) ⟶ Y.obj.left :=\n  CommaMorphism.left y\n\ndef spec (σ : Gal K) : Spec (.of (AlgebraicClosure K)) ⟶ Spec (.of (AlgebraicClosure K)) :=\n  Spec.map (CommRingCat.ofHom (σ : AlgebraicClosure K →+* AlgebraicClosure K))\n\ndef Above {ξ ξ' : GeomPoint X} (p : fibre ξ ≅ fibre ξ') (σ : Gal K) : Prop :=\n  ∀ (Y : Cover X) (y : (fibre ξ).obj Y) (L : Type) [Field L] [Algebra K L] [FiniteDimensional K L] (c : Y.obj.left ⟶ Spec (.of L)),\n    c ≫ Spec.map (CommRingCat.ofHom (algebraMap K L)) = Y.obj.hom ≫ X.hom → pt (p.hom.app Y y) ≫ c = spec σ ≫ pt y ≫ c\n\nabbrev EtaleFundamentalGroup (ξ : GeomPoint X) := Aut (fibre ξ)\n\ninstance instTopologicalSpacePi1 (ξ : GeomPoint X) : TopologicalSpace (EtaleFundamentalGroup ξ) :=\n  ⨅ (Y : Cover X) (y : (fibre ξ).obj Y), .induced (fun γ => γ.hom.app Y y) ⊥"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 29493,
+          "end_line": 29502,
+          "line_ref": "L29493-L29502",
+          "verbatim_excerpt": "structure Conclusion (X : Over (Spec (.of K))) : Prop where\n  basePoint : Nonempty (GeomPoint X)\n  projection (ξ : GeomPoint X) : ∃ pr : EtaleFundamentalGroup ξ →ₜ* Gal K, Function.Surjective pr ∧ ∀ γ σ, pr γ = σ ↔ Above γ σ\n  equivalence (ξ : GeomPoint X) : Equivalence (Section.IsGeometricallyConjugate (ξ := ξ))\n  bijection (ξ : GeomPoint X) : ∃ e : RatPoint X ≃ Quot (Section.IsGeometricallyConjugate (ξ := ξ)), ∀ x s, e x = Quot.mk _ s ↔ s.IsSectionOfPoint x\n\ndef SectionConjecture : Prop :=\n  ∀ (K : Type) [Field K] [NumberField K] (X : Over (Spec (.of K))) [SmoothOfRelativeDimension 1 X.hom] [IsProper X.hom]\n    [GeometricallyConnected X.hom], 2 ≤ genus X → Conclusion X\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 35081,
+          "end_line": 35083,
+          "line_ref": "L35081-L35083",
+          "verbatim_excerpt": "def OpenConjecture : Prop :=\n  ∀ (K : Type) [Field K] [NumberField K] (U X : Over (Spec (.of K))) (j : U ⟶ X) [SmoothOfRelativeDimension 1 X.hom] [IsProper X.hom]\n    [GeometricallyConnected X.hom] [IsOpenImmersion j.left] [IsIntegral U.left], 2 < 2 * genus X + cuspDegree j → OpenConclusion j"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 35102,
+          "end_line": 35104,
+          "line_ref": "L35102-L35104",
+          "verbatim_excerpt": "def BirationalConjecture : Prop :=\n  ∀ (K : Type) [Field K] [NumberField K] (X : Over (Spec (.of K))) [SmoothOfRelativeDimension 1 X.hom] [IsProper X.hom]\n    [GeometricallyConnected X.hom] [IsIntegral X.left] (ι : AlgebraicClosure K →ₐ[K] AlgebraicClosure (Fld X)), BirationalConclusion ι"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 30478,
+          "end_line": 30486,
+          "line_ref": "L30478-L30486",
+          "verbatim_excerpt": "structure IharaIsomorphism : Prop where\n  nonempty : Nonempty (algebraicClosure ℚ ℂ →+* AlgebraicClosure ℚ)\n  galoisGroup : ∀ θ : algebraicClosure ℚ ℂ →+* AlgebraicClosure ℚ,\n    ∃ (GT : Subgroup (Out Tripod)) (ι : AnabelianReciprocityLaw.GaloisGroup ℚ ≃ₜ* GT),\n      GT = grothendieckTeichmuller ∧ ∀ σ t, IharaValue θ σ t ↔ ι σ = t\n  projection : ∀ (g n : ℕ) (θ : algebraicClosure ℚ ℂ →+* AlgebraicClosure ℚ), 2 < 2 * g + n →\n    ∃ (L : Subgroup (Out (ProSurface g n) × AnabelianReciprocityLaw.GaloisGroup ℚ)) (𝒢 : Subgroup (Out (ProSurface g n)))\n      (p : L ≃ₜ* 𝒢), L = lGroup g n θ ∧ 𝒢 = admissible g n ∧ ∀ x, (p x).val = x.val.fst\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 37186,
+          "end_line": 37189,
+          "line_ref": "L37186-L37189",
+          "verbatim_excerpt": "def CurveIsUniqueUpToUniqueIso : Prop :=\n  ∀ (p : ℕ) [Fact p.Prime] (K : Type) [Field K] [NumberField K] (X : Extension K), IsProHyperbolic p X →\n    ∀ (C C' : Over (Spec (.of K))) (ξ : GeomPoint C) (ξ' : GeomPoint C') (f : EtaleFundamentalGroup ξ →ₜ* X.E) (f' : EtaleFundamentalGroup ξ' →ₜ* X.E),\n      IsProIdentification p X f → IsProIdentification p X f' → ∃! u : C ≅ C', RespectsIdentifications f f' u"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 0,
+        "inner_def_clauses": 0,
+        "guarded": false,
+        "detail": "Zero IsLocalLanglandsData guards across all 57 direct conjuncts."
+      },
+      "scope_caveats": [
+        "Group 1 (SectionConjecture, OpenConjecture, BirationalConjecture + genus >= 2 witness), IharaIsomorphism, and CurveIsUniqueUpToUniqueIso are directly faithful to classical Grothendieck anabelian geometry using Mathlib Scheme, SmoothOfRelativeDimension 1, IsProper, GeometricallyConnected, KaehlerDifferential, and Grothendieck's finite-etale fibre functor Aut (fibre xi).",
+        "Groups 3-6 bundle 52 extensive author-formulated anabelian-reciprocity, Teichmuller-form, pro-p, and covering-tower extensions over custom Extension K / FormTower / Functional abstractions.",
+        "Several Tower conjuncts carry explicit prime/genus bounds (e.g., 4*g - 1 <= p, 2 <= g or 3 <= g, 5 <= p)."
+      ],
+      "verdict": "faithful_with_scope_caveat",
+      "verdict_rationale": "Core classical targets (closed, open, and birational Section Conjectures, Ihara-GT isomorphism, and pro-p Grothendieck curve rigidity up to unique isomorphism) are stated faithfully over Mathlib schemes and finite-etale fibre functors with explicit non-vacuity and zero LLC guards; rated faithful_with_scope_caveat because 52/57 conjuncts bundle author-specific anabelian-reciprocity/tower extensions with genus/prime side conditions."
+    },
+    {
+      "theorem": "Results.p_curvature_theorem",
+      "short_name": "p_curvature_theorem",
+      "challenge_lines": "L37725-L37728",
+      "challenge_start_line": 37725,
+      "challenge_end_line": 37728,
+      "verbatim_signature": "theorem p_curvature_theorem : GrothendieckKatz.GrothendieckConjecture ∧ GrothendieckKatz.KatzConjecture ∧\n    (GrothendieckKatz.FunctionField ∧ GrothendieckKatz.InCoordinates) ∧ GrothendieckKatz.GrothendieckOnLine ∧\n    (PCurvatureTheory.Grothendieck ∧ PCurvatureTheory.FieldForm ∧ PCurvatureTheory.ReductionForm ∧ PCurvatureTheory.ScalarForm) ∧\n    GrothendieckKatz.IndependenceOnVarieties ∧ GrothendieckKatz.IndependenceOverFunctionFields ∧ GrothendieckKatz.LieAlgebraIsSubspace := sorry",
+      "direct_custom_defs_v10": 12,
+      "transitive_custom_defs_v10": 28,
+      "minimal_cone_files": 4141,
+      "minimal_cone_nonempty_loc": 425980,
+      "minimal_cone_bfs_depth": 34,
+      "minimal_cone_overlap_riemann_649": 649,
+      "minimal_cone_size_rank": 4,
+      "audit_index": 2,
+      "mathematical_domain": "Grothendieck-Katz p-curvature conjecture (schemes, Katz differential Galois Lie algebra, function fields, coordinates, affine line, matrix/scalar ODEs, and spreading-out model/basis independence)",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. Grothendieck & Katz Conjectures (2 conjuncts)",
+          "lines": "L37725",
+          "conjuncts": [
+            "GrothendieckKatz.GrothendieckConjecture (L35887-L35892)",
+            "GrothendieckKatz.KatzConjecture (L35962-L35966)"
+          ]
+        },
+        {
+          "group": "2. Function-Field, Coordinate, and Affine-Line Forms (3 conjuncts)",
+          "lines": "L37726",
+          "conjuncts": [
+            "GrothendieckKatz.FunctionField (L36015-L36018)",
+            "GrothendieckKatz.InCoordinates (L36020-L36028)",
+            "GrothendieckKatz.GrothendieckOnLine (L36051-L36058)"
+          ]
+        },
+        {
+          "group": "3. Concrete Number-Field ODE Forms (4 conjuncts)",
+          "lines": "L37727",
+          "conjuncts": [
+            "PCurvatureTheory.Grothendieck (L35742-L35747; verified faithful in v1.0.0 Prop 3.1(a))",
+            "PCurvatureTheory.FieldForm (L35767-L35773)",
+            "PCurvatureTheory.ReductionForm (L35775-L35782)",
+            "PCurvatureTheory.ScalarForm (L35784-L35790)"
+          ]
+        },
+        {
+          "group": "4. Model/Basis Independence & Lie Algebra Linearity (3 conjuncts)",
+          "lines": "L37728",
+          "conjuncts": [
+            "GrothendieckKatz.IndependenceOnVarieties (L36372-L36378)",
+            "GrothendieckKatz.IndependenceOverFunctionFields (L36380-L36386)",
+            "GrothendieckKatz.LieAlgebraIsSubspace (L36388-L36390)"
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 35722,
+          "end_line": 35728,
+          "line_ref": "L35722-L35728",
+          "verbatim_excerpt": "noncomputable def higher (q : R[X]) (A : Matrix ι ι R[X]) : ℕ → Matrix ι ι R[X]\n  | 0 => 1\n  | n + 1 => q • (higher q A n).map derivative - ((n : R[X]) * derivative q) • higher q A n + higher q A n * A\n\ndef ZeroCurvature (q : R[X]) (A : Matrix ι ι R[X]) (p : ℕ) : Prop :=\n  ∀ i j k, (p : R) ∣ (higher q A p i j).coeff k\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 35742,
+          "end_line": 35747,
+          "line_ref": "L35742-L35747",
+          "verbatim_excerpt": "def Grothendieck : Prop :=\n  ∀ (K : Type) [Field K] [NumberField K] (r : ℕ) (q : (𝓞 K)[X]) (A : Matrix (Fin r) (Fin r) (𝓞 K)[X]), q ≠ 0 →\n    (∃ p₀, ∀ p ≥ p₀, p.Prime → ZeroCurvature q A p) →\n    ∀ (L : Type) [Field L] [Algebra K L] (a : L) (y : Fin r → L⟦X⟧),\n      let expand (f : (𝓞 K)[X]) : L⟦X⟧ := (taylor a (f.map (algebraMap (𝓞 K) L)) : L[X])\n      (∀ i, expand q * PowerSeries.derivative (R := L) (y i) = ∑ j, expand (A i j) * y j) → ∀ i, IsAlgebraic L[X] (y i)"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 35887,
+          "end_line": 35892,
+          "line_ref": "L35887-L35892",
+          "verbatim_excerpt": "def GrothendieckConjecture : Prop :=\n  ∀ (k : Type) [Field k] [CharZero k] (X : Scheme.{0}) [X.Over (Spec (.of k))]\n    [Smooth (X ↘ Spec (.of k))] [IsIntegral X] (E : X.Modules)\n    [SheafOfModules.IsLocallyFree E] [SheafOfModules.IsFiniteType E] (C : BundleConnection k E),\n    C.ZeroPCurvatures ↔\n      ∃ (Y : Scheme.{0}) (π : Y ⟶ X), IsFinite π ∧ Etale π ∧ Surjective π ∧ C.IsTrivialOn π"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 35962,
+          "end_line": 35966,
+          "line_ref": "L35962-L35966",
+          "verbatim_excerpt": "def KatzConjecture : Prop :=\n  ∀ (k L V : Type) [Field k] [CharZero k] [Field L] [Algebra k L] [Algebra.EssFiniteType k L]\n    [AddCommGroup V] [Module L V] (n : ℕ) (e : Basis (Fin n) L V) (C : Connection k L V),\n    ∃ G : AlgebraicGroup L n, C.IsGenericGaloisGroup e G ∧ C.PCurvaturesIn e G.lieAlgebra ∧\n      ∀ H : AlgebraicGroup L n, C.PCurvaturesIn e H.lieAlgebra → G.lieAlgebra ⊆ H.lieAlgebra"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 36015,
+          "end_line": 36028,
+          "line_ref": "L36015-L36028",
+          "verbatim_excerpt": "def FunctionField : Prop :=\n  ∀ (k L : Type) [Field k] [CharZero k] [Field L] [Algebra k L] [Algebra.EssFiniteType k L]\n    (n m : ℕ) (F : Fin m → Matrix (Fin n) (Fin n) L) (g : Fin m → L),\n    IsIntegrable k F g → (ZeroCurvature k F g ↔ Isotrivial k F g)\n\ndef InCoordinates : Prop :=\n  ∀ (k L : Type) [Field k] [CharZero k] [Field L] [Algebra k L] [Algebra.EssFiniteType k L]\n    (n d : ℕ) (x : Fin d → L) (D : Fin d → Derivation k L L)\n    (A : Fin d → Matrix (Fin n) (Fin n) L),\n    IsTranscendenceBasis k x → (∀ i j, D i (x j) = if i = j then 1 else 0) →\n    (∀ i j, (A j).map (D i) + A i * A j = (A i).map (D j) + A j * A i) →\n    (∀ i a b, ZeroModP fun p =>\n      (fun (v : Fin n → L) c => D i (v c) + (A i *ᵥ v) c)^[p] (Pi.single b 1) a) →\n    Isotrivial k A x"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 36372,
+          "end_line": 36390,
+          "line_ref": "L36372-L36390",
+          "verbatim_excerpt": "def IndependenceOnVarieties : Prop :=\n  ∀ (k : Type) [Field k] [CharZero k] (X : Scheme.{0}) [X.Over (Spec (.of k))]\n    [Smooth (X ↘ Spec (.of k))] [IsIntegral X] (E : X.Modules)\n    [SheafOfModules.IsLocallyFree E] [SheafOfModules.IsFiniteType E] (C : BundleConnection k E)\n    (U : X.Opens) (hU : IsAffineOpen U) [Nonempty U] (n : ℕ) (e : Basis (Fin n) Γ(X, U) Γ(E, U)),\n    (∃ 𝓜, (C.onAffine U hU).IsDefinedOver e 𝓜) ∧ ∀ 𝓜, (C.onAffine U hU).IsDefinedOver e 𝓜 →\n      (C.ZeroPCurvatures ↔ (C.onAffine U hU).ModelPCurvaturesIn e 𝓜 {0})\n\ndef IndependenceOverFunctionFields : Prop :=\n  ∀ (k L V : Type) [Field k] [CharZero k] [Field L] [Algebra k L] [Algebra.EssFiniteType k L]\n    [AddCommGroup V] [Module L V] (n : ℕ) (e e' : Basis (Fin n) L V) (C : Connection k L V)\n    (𝔥 : Submodule L (Matrix (Fin n) (Fin n) L)),\n    (∃ 𝓜, C.IsDefinedOver e' 𝓜) ∧ ∀ 𝓜, C.IsDefinedOver e' 𝓜 →\n      (C.PCurvaturesIn e 𝔥 ↔\n        C.ModelPCurvaturesIn e' 𝓜 {e'.toMatrix e * N * e.toMatrix e' | N ∈ 𝔥})\n\ndef LieAlgebraIsSubspace : Prop :=\n  ∀ (L : Type) [Field L] (n : ℕ) (G : AlgebraicGroup L n),\n    ∃ 𝔥 : Submodule L (Matrix (Fin n) (Fin n) L), G.lieAlgebra = 𝔥"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 0,
+        "inner_def_clauses": 0,
+        "guarded": false,
+        "detail": "Zero IsLocalLanglandsData guards across all 12 conjuncts."
+      },
+      "scope_caveats": [
+        "None blocking: all 12 conjuncts are pure Mathlib + 28 self-contained algebraic definitions. Potential spreading-out / model-choice ambiguity in ZeroPCurvatures (L35867) and PCurvaturesIn (L35839) is explicitly closed by conjuncts 10-12 (IndependenceOnVarieties, IndependenceOverFunctionFields, LieAlgebraIsSubspace).",
+        "Note minor hypothesis strengthening in PCurvatureTheory.ScalarForm (L35787): allows either F_p[X^p]-linear independence OR nonzero Wronskian mod p, making the implication strictly stronger."
+      ],
+      "verdict": "faithful_to_classical",
+      "verdict_rationale": "All 12 conjuncts cleanly and faithfully formalize Grothendieck's and Katz's classical p-curvature conjectures (on smooth integral schemes, function fields, coordinates, affine line, matrix/scalar ODEs, and Tannakian differential Galois Lie algebras) directly over Mathlib with explicit model/basis independence and zero custom Gaussian-model or LLC dependencies."
+    },
+    {
+      "theorem": "Results.periodRings",
+      "short_name": "periodRings",
+      "challenge_lines": "L37757",
+      "challenge_start_line": 37757,
+      "challenge_end_line": 37757,
+      "verbatim_signature": "theorem periodRings : MainClauses.ArithmeticGeometry.Ring.Rings ∧ MainClauses.ArithmeticGeometry.Ring.Functors := sorry",
+      "direct_custom_defs_v10": 2,
+      "transitive_custom_defs_v10": 85,
+      "minimal_cone_files": 8340,
+      "minimal_cone_nonempty_loc": 2429401,
+      "minimal_cone_bfs_depth": 30,
+      "minimal_cone_overlap_riemann_649": 0,
+      "minimal_cone_size_rank": 6,
+      "audit_index": 3,
+      "mathematical_domain": "Fontaine p-adic period rings (A_inf, A_cris, B_cris, B_st, B_dR^+, B_dR, ker theta), Fundamental Exact Sequence, Berger p-adic monodromy, Weil-Deligne functor, weak admissibility, and full faithfulness of D_st",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. MainClauses.ArithmeticGeometry.Ring.Rings (6 structural theorems for all primes p)",
+          "lines": "L27256",
+          "conjuncts": [
+            "Envelope p (L27138-L27141): PD-envelope universal property of Acris0",
+            "Universal p (L27143-L27147): p-adically complete universal PD-thickening Acris",
+            "Laws p (L27149-L27170): 18 Fontaine laws (p^flat, Kummer cocycle, t=log([eps]), phi(t)=pt, Galois action, Bcris=Acris[1/t], N phi = p phi N, exactness 0->Bcris->Bst->Bst->0, BdR^+ DVR/complete/ker(theta)=(t), Galois-equivariant Bst->BdR)",
+            "Crystalline p (L27172-L27180): unique embedding Bst->BdR, injectivities, Amax comparison, Fundamental Exact Sequence",
+            "Constants p (L27182-L27189): BdR^{G_K}=K, Bst^{G_K}=K_0, linear disjointness",
+            "Regular p (L27191-L27194): B-regularity of Bst"
+          ]
+        },
+        {
+          "group": "2. MainClauses.ArithmeticGeometry.Ring.Functors (6 functorial theorems for all p, n, K, rho)",
+          "lines": "L27258-L27260",
+          "conjuncts": [
+            "Admissibility K rho (L27198-L27214): finrank bounds, D_cris = D_st^{N=0}, filtered (phi,N)-module, Berger p-adic monodromy (IsDeRham <-> potentially semistable)",
+            "Coefficients K rho (L27216-L27219): coefficient-field invariance",
+            "WeilDeligne K rho (L27221-L27231): Fontaine Weil-Deligne functor, uniqueness, nilpotency, semistable/crystalline criteria",
+            "IsDeRham -> Filtration K rho (L27233-L27237): Hodge-Tate weights & filtration strictness",
+            "IsSemistable -> WeaklyAdmissible K rho (L27239-L27243): Fontaine t_N <= t_H with equality on D_st",
+            "IsSemistable -> FullyFaithful K rho (L27245-L27254): full faithfulness of D_st on semistable reps"
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 1870,
+          "end_line": 1875,
+          "line_ref": "L1870-L1875",
+          "verbatim_excerpt": "abbrev Fl : Type := PreTilt (PadicComplexIntegers₃ p) p\n\nabbrev Ainf : Type := WittVector p (Fl p)\n\nabbrev θ : Ainf p →+* PadicComplexIntegers₃ p := WittVector.fontaineTheta (PadicComplexIntegers₃ p) p\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 1931,
+          "end_line": 1966,
+          "line_ref": "L1931-L1966",
+          "verbatim_excerpt": "def dividedPowerGenerators : Set (AinfP p) :=\n  {y | ∃ x : Ainf p, θ p x = 0 ∧ ∃ n : ℕ, (n ! : AinfP p) * y = algebraMap _ _ x ^ n}\n\ndef Acris0 : Subalgebra (Ainf p) (AinfP p) := Algebra.adjoin _ (dividedPowerGenerators p)\n\ndef Acris : Type := PadicCompletionRing₂ p (Acris0 p)\n\ninstance instCommRingAcris : CommRing (Acris p) := inferInstanceAs (CommRing (PadicCompletionRing₂ p (Acris0 p)))\n\ninstance instAlgebraAinfAcris : Algebra (Ainf p) (Acris p) := inferInstanceAs (Algebra _ (PadicCompletionRing₂ p (Acris0 p)))\n\ndef muSet : Set (Ainf p) := {y | ∃ e : Fl p, e.untilt = 1 ∧ e ≠ 1 ∧ y = tm e - 1}\n\ndef muMon : Submonoid (Acris p) := (Submonoid.closure (muSet p)).map (algebraMap (Ainf p) (Acris p))\n\ndef Bcris : Type := Localization (muMon p)\n\ninstance instCommRingBcris : CommRing (Bcris p) := inferInstanceAs (CommRing (Localization (muMon p)))\n\ninstance instAlgebraAcrisBcris : Algebra (Acris p) (Bcris p) := inferInstanceAs (Algebra _ (Localization (muMon p)))\n\ninstance instIsLocalizationAcrisMuMonBcris : IsLocalization (muMon p) (Bcris p) := sorry\n\ninstance instAlgebraPadicIntBcris : Algebra ℤ_[p] (Bcris p) := ((algebraMap (Acris p) (Bcris p)).comp\n  ((algebraMap (Ainf p) (Acris p)).comp (algebraMap ℤ_[p] (Ainf p)))).toAlgebra\n\nabbrev Bst : Type := Polynomial (Bcris p)\n\nabbrev BdRPlus : Type := BDeRhamPlus (PadicComplexIntegers₃ p) p\n\ninstance instAlgebraAinfPBdRp : Algebra (AinfP p) (BdRPlus p) :=\n  inferInstanceAs (Algebra (AinfP p) (AdicCompletion (kerP p) (AinfP p)))\n\nabbrev BdR : Type := BDeRham (PadicComplexIntegers₃ p) p\n\ninstance instCommRingBdR : CommRing (BdR p) := inferInstanceAs (CommRing (Localization _))"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 27049,
+          "end_line": 27054,
+          "line_ref": "L27049-L27054",
+          "verbatim_excerpt": "def IsCrystalline : Prop := Module.finrank E (Dcris K ρ) = n * Module.finrank ℚ_[p] (unramifiedPart K)\n\ndef IsSemistable : Prop := Module.finrank E (FontaineDst K ρ) = n * Module.finrank ℚ_[p] (unramifiedPart K)\n\ndef IsDeRham : Prop := Module.finrank E (FontaineDdR K ρ) = n * Module.finrank ℚ_[p] K\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 27256,
+          "end_line": 27260,
+          "line_ref": "L27256-L27260",
+          "verbatim_excerpt": "def Rings : Prop := ∀ (p : ℕ) [Fact p.Prime], Envelope p ∧ Universal p ∧ Laws p ∧ Crystalline p ∧ Constants p ∧ Regular p\n\ndef Functors : Prop := ∀ (p : ℕ) [Fact p.Prime] (n : ℕ) (K : PadicCoeffField p) (ρ : Γ p → GL (Fin n) (Qp p)), IsRep K ρ →\n  Admissibility K ρ ∧ Coefficients K ρ ∧ WeilDeligne K ρ ∧ (IsDeRham K ρ → Filtration K ρ) ∧\n    (IsSemistable K ρ → WeaklyAdmissible K ρ ∧ FullyFaithful K ρ)"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 0,
+        "inner_def_clauses": 0,
+        "guarded": false,
+        "detail": "Zero IsLocalLanglandsData guards; completely disjoint from cone_gln_riemann (0 shared files)."
+      },
+      "scope_caveats": [
+        "WeaklyAdmissible (L27239-L27243) + FullyFaithful (L27245-L27254) prove Fontaine's forward theorem (semistable => weakly admissible, plus full faithfulness), NOT Colmez-Fontaine's converse essential surjectivity (every weakly admissible filtered (phi,N)-module is admissible).",
+        "Base field K ranges over finite IntermediateField Q_[p] (PadicAlgCl p) and representations rho take coefficients in Qp p = PadicAlgCl p (bridged to arbitrary subfields E -> Qp p by Coefficients L27216-L27219).",
+        "Equivalence with the parallel PeriodRingTheory.BdR construction used by GlobalDeRham is proved separately in Results.words (RingsAgree / DeRhamDefinitionsAgree / FontaineDefinitionsAgree)."
+      ],
+      "verdict": "faithful_with_scope_caveat",
+      "verdict_rationale": "Fontaine's period rings A_inf, A_cris, B_cris, B_st, B_dR^+, B_dR are constructed faithfully from Mathlib's WittVector.fontaineTheta, AdicCompletion, and Localization with zero LLC guards and zero RH-cone overlap; rated faithful_with_scope_caveat because Functors proves Fontaine's forward admissibility + full faithfulness + Berger monodromy rather than Colmez-Fontaine essential surjectivity, and fixes coefficients inside PadicAlgCl p."
+    },
+    {
+      "theorem": "Results.arithmetic_representations_de_rham",
+      "short_name": "arithmetic_representations_de_rham",
+      "challenge_lines": "L37677-L37679",
+      "challenge_start_line": 37677,
+      "challenge_end_line": 37679,
+      "verbatim_signature": "theorem arithmetic_representations_de_rham : GlobalDeRham.ArithmeticRepresentationsAreDeRham ∧\n    (MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.FontaineMazur ∧ ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.DescentOverNumberFields.FontaineMazur rec F) ∧\n    ∀ (k : CharactersWithLocalConditions.Fld) [NumberField k], MainClauses.ArithmeticGeometry.Dict.AdicRepresentations k := sorry",
+      "direct_custom_defs_v10": 6,
+      "transitive_custom_defs_v10": 86,
+      "minimal_cone_files": 73329,
+      "minimal_cone_nonempty_loc": 10889609,
+      "minimal_cone_bfs_depth": 46,
+      "minimal_cone_overlap_riemann_649": 649,
+      "minimal_cone_size_rank": 14,
+      "audit_index": 4,
+      "mathematical_domain": "Fontaine-Mazur / global de Rham theorem: pure arithmetic l-adic Galois representations are de Rham, plus 6-way/8-way Fontaine-Mazur TFAE equivalences",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. GlobalDeRham.ArithmeticRepresentationsAreDeRham (unconditional)",
+          "lines": "L37677 (def L8549-L8565)",
+          "conjuncts": [
+            "Over arbitrary [NumberField F], [NumberField E], prime l: every continuous semisimple pure weight-w arithmetic l-adic rep (unramified outside finite S, integral Frobenius charpolys P_p in E[X] with all complex roots of modulus (N p)^{w/2}) is FontaineMazurTheory.IsDeRham."
+          ]
+        },
+        {
+          "group": "2. WeightMonodromyEveryPrime.FontaineMazur (unconditional over Fld)",
+          "lines": "L37678 (def L25646-L25659)",
+          "conjuncts": [
+            "6-way List.TFAE for continuous semisimple rho over F : Fld equating IsGeometric, L-algebraic automorphy, IsExact automorphy, all-prime compatible systems, cross-prime Frobenius matching, and irreducible arithmetic-twist decompositions."
+          ]
+        },
+        {
+          "group": "3. DescentOverNumberFields.FontaineMazur (guarded by IsLocalLanglandsData)",
+          "lines": "L37678 (def L31282-L31295)",
+          "conjuncts": [
+            "8-way List.TFAE lifting Fontaine-Mazur equivalence to arbitrary abstract [NumberField F] under IsLocalLanglandsData a eps rec."
+          ]
+        },
+        {
+          "group": "4. Dict.AdicRepresentations (unconditional over Fld)",
+          "lines": "L37679 (def L22607-L22609)",
+          "conjuncts": [
+            "Dictionary equating MainStatements2.Arithmetic r <-> IsGeometric r and matching shifted Satake systems with isobaric automorphic reps."
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 8549,
+          "end_line": 8565,
+          "line_ref": "L8549-L8565",
+          "verbatim_excerpt": "def ArithmeticRepresentationsAreDeRham : Prop :=\n  ∀ (F E : Type) [Field F] [NumberField F] [Field E] [NumberField E] (ℓ : ℕ) [Fact ℓ.Prime]\n    (j : E →+* PadicAlgCl ℓ) (w r : ℕ) (ρ : Gal(AlgebraicClosure F/F) →* GL (Fin r) (PadicAlgCl ℓ))\n    (S : Finset (HeightOneSpectrum (𝓞 F))) (P : HeightOneSpectrum (𝓞 F) → E[X]),\n    Continuous ρ →\n    (∀ 𝔭 ∉ S, ∀ 𝔓 : Ideal (𝓞 (AlgebraicClosure F)), 𝔓.IsMaximal → 𝔓.LiesOver 𝔭.asIdeal →\n      (∀ σ ∈ 𝔓.inertia Gal(AlgebraicClosure F/F), ρ σ = 1) ∧\n      ∀ σ : Gal(AlgebraicClosure F/F),\n        (∀ x : 𝓞 (AlgebraicClosure F), σ • x - x ^ Ideal.absNorm 𝔭.asIdeal ∈ 𝔓) →\n        (ρ σ⁻¹).val.charpoly = (P 𝔭).map j) →\n    (∀ 𝔭 ∉ S, ∀ n, IsIntegral ℤ ((P 𝔭).coeff n)) →\n    (∀ 𝔭 ∉ S, ∀ e : E →+* ℂ, ∀ α ∈ ((P 𝔭).map e).roots,\n      ‖α‖ = (Ideal.absNorm 𝔭.asIdeal : ℝ) ^ ((w : ℝ) / 2)) →\n    (∀ W : Submodule (PadicAlgCl ℓ) (Fin r → PadicAlgCl ℓ), (∀ σ, ∀ v ∈ W, (ρ σ).val *ᵥ v ∈ W) →\n      ∃ W' : Submodule (PadicAlgCl ℓ) (Fin r → PadicAlgCl ℓ), (∀ σ, ∀ v ∈ W', (ρ σ).val *ᵥ v ∈ W') ∧ IsCompl W W') →\n    FontaineMazurTheory.IsDeRham ρ\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 2775,
+          "end_line": 2782,
+          "line_ref": "L2775-L2782",
+          "verbatim_excerpt": "def IsDeRham (ρ : Gal(AlgebraicClosure F/F) →* GL (Fin r) (PadicAlgCl ℓ)) : Prop :=\n  ∀ e : AlgebraicClosure F →+* PadicAlgCl ℓ,\n    Submodule.span (DeRhamPeriods ℓ) {d : DeRhamPeriods ℓ ⊗[ℚ_[ℓ]] (Fin r → PadicAlgCl ℓ) |\n      ∀ (g : Gal(PadicAlgCl ℓ/ℚ_[ℓ])) (σ : Gal(AlgebraicClosure F/F))\n        (φ : DeRhamPeriods ℓ →ₐ[ℚ_[ℓ]] DeRhamPeriods ℓ), (∀ x, e (σ x) = g (e x)) →\n        PeriodRingTheory.IsLift ℓ (PeriodRingTheory.AlgClosureIntegers ℤ_[ℓ] ℚ_[ℓ]) (MulSemiringAction.toRingHom _ _ g) φ.toRingHom →\n        TensorProduct.map φ.toLinearMap ((ρ σ).val.mulVecLin.restrictScalars ℚ_[ℓ]) d = d} = ⊤\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 25646,
+          "end_line": 25659,
+          "line_ref": "L25646-L25659",
+          "verbatim_excerpt": "def FontaineMazur : Prop :=\n  ∀ (F : CharactersWithLocalConditions.Fld) [NumberField F] (c : CharactersWithLocalConditions.Qb ≃ₐ[F] AlgebraicClosure F) (ℓ : ℕ) [Fact ℓ.Prime] (σ : PadicAlgCl ℓ ≃+* ℂ) (r : ℕ)\n    (ρ : Gal(AlgebraicClosure F/F) →* GL (Fin r) (PadicAlgCl ℓ)), Continuous ρ → IsSemisimple ρ →\n    List.TFAE [IsGeometric ρ,\n      ∃ A, IsLAlgebraic A ∧ Matches σ ρ A,\n      ∃ A wt, IsExact σ (ρ.comp c.autCongr.toMonoidHom) A wt,\n      ∃ 𝒮 : CompatibleSystem F r, 𝒮.IsMember c σ ρ ∧ ∀ (ℓ₁ : ℕ) [Fact ℓ₁.Prime] (σ₁ : PadicAlgCl ℓ₁ ≃+* ℂ), ∃ ρ₁, 𝒮.IsMember c σ₁ ρ₁,\n      ∃ (ℓ₁ : ℕ) (_ : Fact ℓ₁.Prime) (σ₁ : PadicAlgCl ℓ₁ ≃+* ℂ) (ρ₁ : Gal(AlgebraicClosure F/F) →* GL (Fin r) (PadicAlgCl ℓ₁)), IsGeometric ρ₁ ∧\n        ∀ᶠ v : HeightOneSpectrum (𝓞 F) in cofinite, ∀ 𝔓 : Ideal (𝓞 (AlgebraicClosure F)), 𝔓.IsMaximal → 𝔓.LiesOver v.asIdeal →\n          ∀ g : Gal(AlgebraicClosure F/F), (∀ x : 𝓞 (AlgebraicClosure F), g • x - x ^ Ideal.absNorm v.asIdeal ∈ 𝔓) →\n            (ρ g⁻¹).val.charpoly.map σ.toRingHom = (ρ₁ g⁻¹).val.charpoly.map σ₁.toRingHom,\n      ∃ (k : ℕ) (n : Fin k → ℕ) (τ : ∀ j, Gal(AlgebraicClosure F/F) →* GL (Fin (n j)) (PadicAlgCl ℓ)),\n        (∀ g, (ρ g).val.charpoly = ∏ j, (τ j g).val.charpoly) ∧ ∀ j, Continuous (τ j) ∧ IsIrreducible (τ j) ∧ ∃ w m, HasArithmeticTwist (τ j) w m] ∧\n    ∀ w, IsGeometric ρ ∧ IsPure σ (ρ.comp c.autCongr.toMonoidHom) w ↔ ∃ m, HasArithmeticTwist ρ w m"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 31282,
+          "end_line": 31295,
+          "line_ref": "L31282-L31295",
+          "verbatim_excerpt": "def FontaineMazur : Prop := ∀ (ℓ r : ℕ) [Fact ℓ.Prime] (ι : PadicAlgCl ℓ ≃+* ℂ) (ρ : Galois F (PadicAlgCl ℓ) r) (c : Continuous ρ), IsSemisimple ρ →\n  List.TFAE [Geometric ρ,\n    ∃ ψ : Fam F r, Isobaric rec ψ .univ ∧ Algebraic ψ ∧ Matching ι ρ ψ,\n    ∃ (k : Fld) (_ : NumberField k) (σ : k ≃+* F) (θ A wt : _), Field.IsChart σ θ ∧ IsExact ι (ρ.comp θ.toMonoidHom) A wt,\n    ∃ ψ : Fam F r, ∀ (k : Fld) [NumberField k] (σ : k ≃+* F) θ, Field.IsChart σ θ → ∃ A, Has σ ψ A ∧ Model.CompatibleAlong ι σ (ρ.comp θ.toMonoidHom) ψ A,\n    ∀ (k : Fld) [NumberField k] (σ : k ≃+* F) θ (i : Qb ≃ₐ[k] AlgebraicClosure k), Model.IsTransport σ θ → ∃ 𝒮 : CompatibleSystem k r, 𝒮.IsMember i ι (ρ.comp θ.toMonoidHom) ∧\n      ∀ (ℓ₁ : ℕ) [Fact ℓ₁.Prime] (ι₁ : PadicAlgCl ℓ₁ ≃+* ℂ), ∃ ρ₁ : Galois F (PadicAlgCl ℓ₁) r, 𝒮.IsMember i ι₁ (ρ₁.comp θ.toMonoidHom),\n    ∃ (ℓ₁ : ℕ) (_ : Fact ℓ₁.Prime) (ι₁ : PadicAlgCl ℓ₁ ≃+* ℂ) (ρ₁ : Galois F (PadicAlgCl ℓ₁) r), Geometric ρ₁ ∧\n      ∀ᶠ v : HeightOneSpectrum (𝓞 F) in cofinite, ∀ 𝔓 : Ideal (𝓞 (AlgebraicClosure F)), 𝔓.IsMaximal → 𝔓.LiesOver v.asIdeal → ∀ g, IsFrobenius v 𝔓 g →\n        (ρ g⁻¹).val.charpoly.map ι.toRingHom = (ρ₁ g⁻¹).val.charpoly.map ι₁.toRingHom,\n    ∃ (s : ℕ) (n : Fin s → ℕ) (τ : ∀ j, Galois F (PadicAlgCl ℓ) (n j)),\n      (∀ g, (ρ g).val.charpoly = ∏ j, (τ j g).val.charpoly) ∧ ∀ j, Continuous (τ j) ∧ IsIrreducible (τ j) ∧ ∃ w m, HasArithmeticTwist (τ j) w m,\n    GeneralLinearForms.MainStatements₂.Arithmetic (K := F) ⟨ρ, c⟩] ∧\n  ∀ w, Geometric ρ ∧ Field.IsPure ι ρ w ↔ ∃ m, HasArithmeticTwist ρ w m"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 1,
+        "inner_def_clauses": 0,
+        "guarded": true,
+        "detail": "Conjunct 3 (DescentOverNumberFields.FontaineMazur at L37678) is guarded by forall a eps rec, IsLocalLanglandsData a eps rec -> (non-vacuous via Results.words LocalCorrespondence.LLC). Conjuncts 1, 2, 4 are unguarded."
+      },
+      "scope_caveats": [
+        "Conjunct 1 (GlobalDeRham.ArithmeticRepresentationsAreDeRham) is unconditional and direct over arbitrary [NumberField F], but requires pure single-weight w and semisimplicity, and uses PeriodRingTheory.BdR (whose agreement with Ring.BdR is proved in Results.words).",
+        "Conjunct 3 carries an outer IsLocalLanglandsData guard (conditional if cited standalone without Results.words).",
+        "Conjuncts 2 and 4 range over embedded F : CharactersWithLocalConditions.Fld and custom automorphic/compatible-system interfaces."
+      ],
+      "verdict": "faithful_with_scope_caveat",
+      "verdict_rationale": "Conjunct 1 is a direct, unconditional formalization of the classical theorem that pure semisimple arithmetic l-adic representations are de Rham, and conjuncts 2-4 capture the full Fontaine-Mazur equivalences; caveats are the IsLocalLanglandsData guard on conjunct 3, single-weight purity in conjunct 1, and embedded Fld + custom automorphic interfaces in conjuncts 2 and 4."
+    },
+    {
+      "theorem": "Results.weight_monodromy_theorem",
+      "short_name": "weight_monodromy_theorem",
+      "challenge_lines": "L37681-L37682",
+      "challenge_start_line": 37681,
+      "challenge_end_line": 37682,
+      "verbatim_signature": "theorem weight_monodromy_theorem : MainClauses.ArithmeticGeometry.Proper.WeightMonodromy ∧ MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.Geometric ∧ MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.Arithmetic ∧\n    ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.DescentOverNumberFields.WeightMonodromy F MainClauses.ArithmeticGeometry.DescentOverNumberFields.AtEveryPlace := sorry",
+      "direct_custom_defs_v10": 5,
+      "transitive_custom_defs_v10": 134,
+      "minimal_cone_files": 73329,
+      "minimal_cone_nonempty_loc": 10889609,
+      "minimal_cone_bfs_depth": 46,
+      "minimal_cone_overlap_riemann_649": 649,
+      "minimal_cone_size_rank": 15,
+      "audit_index": 5,
+      "mathematical_domain": "Deligne's weight-monodromy conjecture (l != p and Jannsen l = p) for arbitrary smooth proper varieties over p-adic and number fields, plus geometric/arithmetic purity at every place",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. Proper.WeightMonodromy (4 subclauses, arbitrary IsSmoothProper)",
+          "lines": "L37681 (def L26086-L26112)",
+          "conjuncts": [
+            "WeightMonodromyOverPadicFields (L26088-L26092): l != p over finite F/Q_p for ANY IsSmoothProper d f (not just projective IsVariety!), giving IsCohomology existence & IsLocallyPure",
+            "JannsenWeightMonodromyPadic (L26094-L26101): l = p over finite F/Q_p for ANY IsSmoothProper d f, giving IsPureAtP and open-subgroup potential semistability (PadicHodge.SSt requires IsOpen H at L2090/L2111)",
+            "PureAtAllPlaces (L26103-L26108): over number field k : Fld for ANY IsSmoothProper d f, purity away/above l + IsDeRham + IsPureAtP",
+            "IsVariety d f -> IsSmoothProper d f (L26111): smooth projective implies smooth proper"
+          ]
+        },
+        {
+          "group": "2. WeightMonodromyEveryPrime.Geometric",
+          "lines": "L37681 (def L25628-L25637)",
+          "conjuncts": [
+            "Every irreducible (or equal-modulus) geometric l-adic rep over F : Fld is pure of unique weight w at every place, has an arithmetic twist, is automorphic, and has semisimple Frobenius when semisimple."
+          ]
+        },
+        {
+          "group": "3. WeightMonodromyEveryPrime.Arithmetic",
+          "lines": "L37681 (def L25639-L25644)",
+          "conjuncts": [
+            "Every continuous weight-w arithmetic l-adic rep (de Rham or semisimple) satisfies Deligne's exact monodromy-filtration bijectivity Set.BijOn (N^i).mulVec (V i) (V (-i)) at every place."
+          ]
+        },
+        {
+          "group": "4. DescentOverNumberFields.WeightMonodromy F AtEveryPlace",
+          "lines": "L37682 (def L31297-L31310)",
+          "conjuncts": [
+            "Lifts weight, geometric, arithmetic, and IsSmoothProper cohomology weight-monodromy (at every place away & above l) to arbitrary abstract [NumberField F]."
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 6689,
+          "end_line": 6691,
+          "line_ref": "L6689-L6691",
+          "verbatim_excerpt": "abbrev SmallScheme₂ : Type 1 := Scheme.{0}\n\nabbrev Sh (Λ : Type) [CommRing Λ] (X : SmallScheme₂) := Sheaf X.smallEtaleTopology (ModuleCat.{0} Λ)"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 7267,
+          "end_line": 7267,
+          "line_ref": "L7267",
+          "verbatim_excerpt": "abbrev ConstantSheafCohomology (X : SmallScheme₂) (M : ModuleCat.{0} Λ) (i : ℕ) : Type := Ext (one Λ X) ((cst Λ X).obj M) i"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 7488,
+          "end_line": 7516,
+          "line_ref": "L7488-L7516",
+          "verbatim_excerpt": "abbrev TorsionEtaleCohomology (X : SmallScheme₂) (n i : ℕ) : Type := ConstantSheafCohomology X (Zn l n) i\n\nvariable {l} in\ndef red (X : SmallScheme₂) {n m : ℕ} (h : m ≤ n) (i : ℕ) : TorsionEtaleCohomology l X n i →ₗ[ℤ_[l]] TorsionEtaleCohomology l X m i := ConstantSheafCohomology.map X (Zn.r h) i\n\ndef IntegralAdicCohomology (X : SmallScheme₂) (i : ℕ) : Submodule ℤ_[l] (∀ n, TorsionEtaleCohomology l X n i) where\n  carrier := {x | ∀ n m (h : m ≤ n), red X h i (x n) = x m}\n  add_mem' hx hy n m h := by rw [Pi.add_apply, map_add, hx n m h, hy n m h, Pi.add_apply]\n  zero_mem' n m h := map_zero _\n  smul_mem' r x hx n m h := by rw [Pi.smul_apply, map_smul, hx n m h, Pi.smul_apply]\n\nvariable {l}\n\ndef IntegralAdicCohomology.map {i j : ℕ} (u : ∀ n, TorsionEtaleCohomology l X n i →ₗ[ℤ_[l]] TorsionEtaleCohomology l Y n j) : IntegralAdicCohomology l X i →ₗ[ℤ_[l]] IntegralAdicCohomology l Y j :=\n  if h : ∀ n m (h : m ≤ n) x, red Y h j (u n x) = u m (red X h i x) then\n    { toFun := fun x => ⟨fun n => u n (x.1 n), fun n m e => by rw [h, x.2 n m e]⟩\n      map_add' := fun x y => Subtype.ext (funext fun n => map_add (u n) _ _)\n      map_smul' := fun r x => Subtype.ext (funext fun n => map_smul (u n) _ _) }\n  else 0\n\nvariable (l)\n\nabbrev RationalAdicCohomology (X : SmallScheme₂) (i : ℕ) : Type := ℚ_[l] ⊗[ℤ_[l]] IntegralAdicCohomology l X i\n\ndef W : UnitarySimilitudeShimura.Coh l where\n  H X i := ModuleCat.of ℚ_[l] (RationalAdicCohomology l X i)\n  pull f i := (IntegralAdicCohomology.map fun n => ConstantSheafCohomology.pull f (Zn l n) i).baseChange ℚ_[l]\n  tr c i := (IntegralAdicCohomology.map fun n => ConstantSheafCohomology.tr c (Zn l n) i).baseChange ℚ_[l]\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 8365,
+          "end_line": 8370,
+          "line_ref": "L8365-L8370",
+          "verbatim_excerpt": "noncomputable def weightPart (Φ : Matrix n n k) (Q : ℕ) (m : ℤ) : Submodule k (n → k) :=\n  ⨆ α ∈ {α : k | ∀ e : k →+* ℂ, ‖e α‖ ^ 2 = (Q : ℝ) ^ m}, Module.End.maxGenEigenspace Φ.mulVecLin α\n\ndef IsPure (Φ N : Matrix n n k) (Q : ℕ) (w : ℤ) : Prop :=\n  ⨆ i : ℤ, weightPart Φ Q (w + i) = ⊤ ∧ ∀ i : ℕ, Set.BijOn (N ^ i).mulVec (weightPart Φ Q (w + i)) (weightPart Φ Q (w - i))\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 26086,
+          "end_line": 26112,
+          "line_ref": "L26086-L26112",
+          "verbatim_excerpt": "def IsSmoothProper (d : ℕ) {X S : Scheme.{0}} (f : X ⟶ S) : Prop := SmoothOfRelativeDimension d f ∧ IsProper f\n\ndef WeightMonodromyOverPadicFields : Prop :=\n  ∀ (p ℓ : ℕ) [Fact p.Prime] [Fact ℓ.Prime], ℓ ≠ p → ∀ (F : IntermediateField ℚ_[p] (PadicAlgCl p)) [FiniteDimensional ℚ_[p] F]\n    (X : Scheme.{0}) (f : X ⟶ Spec (.of F)) (d : ℕ), IsSmoothProper d f → ∀ i : ℕ,\n    (∃ (r : ℕ) (ρ : Gal(PadicAlgCl p/F) →* GL (Fin r) (PadicAlgCl ℓ)), IsCohomology f i ρ) ∧\n    ∀ (r : ℕ) (ρ : Gal(PadicAlgCl p/F) →* GL (Fin r) (PadicAlgCl ℓ)), IsCohomology f i ρ → IsLocallyPure F ρ i\n\ndef JannsenWeightMonodromyPadic : Prop :=\n  ∀ (p : ℕ) [Fact p.Prime] (F : IntermediateField ℚ_[p] (PadicAlgCl p)) [FiniteDimensional ℚ_[p] F]\n    (X : Scheme.{0}) (f : X ⟶ Spec (.of F)) (d : ℕ), IsSmoothProper d f → ∀ i : ℕ,\n    (∃ (r : ℕ) (ρ : Gal(PadicAlgCl p/F) →* GL (Fin r) (PadicAlgCl p)) (L : PadicHodge.LRep p r),\n      IsCohomology f i ρ ∧ ∀ g : Gal(PadicAlgCl p/F), L (g.restrictScalars ℚ_[p]) = ρ g) ∧\n    ∀ (r : ℕ) (ρ : Gal(PadicAlgCl p/F) →* GL (Fin r) (PadicAlgCl p)) (L : PadicHodge.LRep p r),\n      IsCohomology f i ρ → (∀ g : Gal(PadicAlgCl p/F), L (g.restrictScalars ℚ_[p]) = ρ g) →\n      IsPureAtP F.fixingSubgroup L i ∧ ∃ H ≤ F.fixingSubgroup, PadicHodge.SSt H L\n\ndef PureAtAllPlaces : Prop :=\n  ∀ (k : CharactersWithLocalConditions.Fld) [NumberField k] (X : Scheme.{0}) (f : X ⟶ Spec (.of k)) (d : ℕ), IsSmoothProper d f → ∀ (ℓ : ℕ) [Fact ℓ.Prime] (i : ℕ),\n    (∃ (r : ℕ) (ρ : Gal(CharactersWithLocalConditions.Qb/k) →* GL (Fin r) (PadicAlgCl ℓ)), IsCohomology f i ρ) ∧\n    ∀ (r : ℕ) (ρ : Gal(CharactersWithLocalConditions.Qb/k) →* GL (Fin r) (PadicAlgCl ℓ)), IsCohomology f i ρ → IsPureAway ρ i ∧ IsPureAbove ρ i ∧\n      (∀ ι : CharactersWithLocalConditions.Qb ≃ₐ[k] AlgebraicClosure k, FontaineMazurTheory.IsDeRham (ρ.comp ι.autCongr.symm.toMonoidHom)) ∧\n      ∀ e : CharactersWithLocalConditions.Qb →+* PadicAlgCl ℓ, IsPureAtP ((CharactersWithLocalConditions.Gal k).comap (PadicHodge.res e)) (ReciprocityAllWeights.LocalGlobalCompatibility.localRep ρ e) i\n\ndef WeightMonodromy : Prop := WeightMonodromyOverPadicFields ∧ JannsenWeightMonodromyPadic ∧ PureAtAllPlaces ∧\n  ∀ (K : Type) [Field K] (X : Scheme.{0}) (f : X ⟶ Spec (.of K)) (d : ℕ), IsVariety d f → IsSmoothProper d f\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 2089,
+          "end_line": 2113,
+          "line_ref": "L2089-L2113",
+          "verbatim_excerpt": "def IsRepL (H : Subgroup (Γ p)) (ρ : LRep p n) : Prop :=\n  IsOpen (H : Set (Γ p)) ∧ (∀ a ∈ H, ∀ b ∈ H, ρ (a * b) = ρ a * ρ b) ∧\n    ContinuousOn (fun g => (ρ g).val) H\n\nsection\n\nvariable {R B : Type} [CommRing R] [CommRing B] [Algebra R (Qp p)] [Algebra R B]\n\ndef algClosureTensorMap (f : B →ₐ[R] B) : Qp p ⊗[R] B →ₐ[Qp p] Qp p ⊗[R] B :=\n  Algebra.TensorProduct.map (AlgHom.id _ _) f\n\ndef act (σ : Γ p → B →ₐ[R] B) (ρ : LRep p n) (g : Γ p)\n    (W : Matrix (Fin n) (Fin n) (Qp p ⊗[R] B)) : Matrix (Fin n) (Fin n) (Qp p ⊗[R] B) :=\n  (ρ g).val.map (algebraMap _ _) * W.map (algClosureTensorMap (σ g))\n\ndef Adm (σ : Γ p → B →ₐ[R] B) (H : Subgroup (Γ p)) (ρ : LRep p n) : Prop :=\n  ∃ W : GL (Fin n) (Qp p ⊗[R] B), ∀ g ∈ H, act σ ρ g W.val = W.val\n\nend\n\ndef Crys (H : Subgroup (Γ p)) (ρ : LRep p n) : Prop := IsRepL H ρ ∧ Adm σB H ρ\n\ndef SSt (H : Subgroup (Γ p)) (ρ : LRep p n) : Prop := IsRepL H ρ ∧ Adm σS H ρ\n\ndef DeR (H : Subgroup (Γ p)) (ρ : LRep p n) : Prop := IsRepL H ρ ∧ Adm σD H ρ"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 0,
+        "inner_def_clauses": 0,
+        "guarded": false,
+        "detail": "Zero IsLocalLanglandsData guards across all 4 conjuncts."
+      },
+      "scope_caveats": [
+        "Genuine smooth-proper scope (NOT restricted to projective IsVariety): Proper.WeightMonodromy quantifies over IsSmoothProper d f := SmoothOfRelativeDimension d f ∧ IsProper f (L26086), using genuine l-adic etale cohomology W l = Q_[l] tensor lim Ext^i_{X_et}(1, Z/l^n) on Mathlib's X.smallEtaleTopology (L6691, L7267, L7488-L7516).",
+        "Local p-adic statements range over finite extensions F / Q_p inside PadicAlgCl p (characteristic-0 p-adic local fields; excludes equal-characteristic F_q((t)), already settled by Deligne's Weil II).",
+        "WeightMonodromy2.IsPure (L8366) requires simultaneous iota-purity for all ring homs e : PadicAlgCl l ->+* C (stronger than single-embedding purity), and conjuncts 2-3 use embedded F : Fld + custom Weil-Deligne interfaces (lifted to abstract [NumberField F] in conjunct 4)."
+      ],
+      "verdict": "faithful_with_scope_caveat",
+      "verdict_rationale": "Remarkably faithful to Deligne's and Jannsen's weight-monodromy conjectures for arbitrary smooth proper schemes over char-0 p-adic and number fields using genuine small-etale-site l-adic cohomology, exact monodromy-filtration bijections, open-subgroup potential semistability, and zero LLC guards; minor scope caveats are char-0 local fields only and custom Weil-Deligne interfaces."
+    },
+    {
+      "theorem": "Results.hasse_weil_smooth_proper",
+      "short_name": "hasse_weil_smooth_proper",
+      "challenge_lines": "L37692-L37697",
+      "challenge_start_line": 37692,
+      "challenge_end_line": 37697,
+      "verbatim_signature": "theorem hasse_weil_smooth_proper : (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Field.HasseWeilSerre ε rec F) ∧ MainClauses.ArithmeticGeometry.Projector.Result ∧\n    (MainClauses.ArithmeticGeometry.Chow.MotiveResult ∧ MainClauses.ArithmeticGeometry.Chow.TensorResult) ∧\n    (MainClauses.ArithmeticGeometry.Proper.GoodReduction ∧\n      MainClauses.ArithmeticGeometry.Complete.Result ∧ MainClauses.ArithmeticGeometry.ProperChow.Result ∧ MainClauses.ArithmeticGeometry.FiniteType.Whole) ∧\n    ∀ (k : CharactersWithLocalConditions.Fld) (X : AlgebraicGeometry.Scheme.{0}) (f : X ⟶ AlgebraicGeometry.Spec (.of k)) (d : ℕ),\n      ReciprocityAllWeights.EtaleCohomologyOfVarieties.IsVariety d f → ReciprocityAllWeights.EtaleCohomologyOfVarieties.IsVariety d (CategoryTheory.Limits.pullback.snd f (UnitarySimilitudeShimura.spectrumMap₂ (algebraMap k CharactersWithLocalConditions.Qb))) := sorry",
+      "direct_custom_defs_v10": 12,
+      "transitive_custom_defs_v10": 536,
+      "minimal_cone_files": 73498,
+      "minimal_cone_nonempty_loc": 10910083,
+      "minimal_cone_bfs_depth": 46,
+      "minimal_cone_overlap_riemann_649": 649,
+      "minimal_cone_size_rank": 22,
+      "audit_index": 6,
+      "mathematical_domain": "Hasse-Weil-Serre L-functions, automorphy, functional equations, GRH, homological motives, and finite-type/proper/smooth-proper cohomology over number fields",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. Field.HasseWeilSerre (outer IsLocalLanglandsData guard; smooth projective IsVariety only)",
+          "lines": "L37692 (def L24290-L24291)",
+          "conjuncts": [
+            "Over arbitrary [NumberField F] and smooth projective IsVariety d f: yields IsWeilSystem d f b P + full IsLFunctionOfCohomology (with Hodge decomposition & complex Betti numbers)."
+          ]
+        },
+        {
+          "group": "2. Projector.Result (unconditional; smooth projective IsVariety over Fld)",
+          "lines": "L37692 (def L24450-L24453)",
+          "conjuncts": [
+            "Proves WeilCoh (EtaleCohomologyTheory.W l) + Endomorphisms, Correspondences, and rational Traces giving IsAutomorphicMotive for IsVariety d f."
+          ]
+        },
+        {
+          "group": "3. Chow.MotiveResult ∧ Chow.TensorResult (unconditional; smooth projective Variety k)",
+          "lines": "L37693 (defs L26068, L26430-L26433)",
+          "conjuncts": [
+            "Constructs preadditive E-linear idempotent-complete symmetric monoidal category of homological motives Motive k E, Kunneth, cup product, Gysin maps, l-adic realizations, and Automorphy of every homological motive."
+          ]
+        },
+        {
+          "group": "4. Proper.GoodReduction ∧ Complete.Result ∧ ProperChow.Result ∧ FiniteType.Whole (NON-PROJECTIVE IsSmoothProper, IsProper, and IsSeparatedOfFiniteType!)",
+          "lines": "L37694-L37695 (defs L26765, L26884, L26957, L35320)",
+          "conjuncts": [
+            "Proper.GoodReduction (L26765-L26767, unguarded): arbitrary IsSmoothProper d f over k : Fld gets IsLFunctionOutside (HasGoodReduction d f)",
+            "Complete.Result (L26884-L26885, inner LLC guard at L26884): arbitrary IsSmoothProper d f gets periodic Endomorphisms, Traces, Twists (completed L-function + eta=+/-1 functional equation Lambda(s)=eta*Lambda(i+2m+1-s)), TateTwistSubquotients, and Complete.GoodReduction over abstract [NumberField F]",
+            "ProperChow.Result (L26957-L26959, inner LLC guard at L26958): arbitrary IsSmoothProper d f gets Poincare Duality, Gysin pushforwards, Motives, Correspondences, and ARBITRARY (non-periodic) idempotent Endomorphisms/EndomorphismsOver",
+            "FiniteType.Whole (L35320-L35321, inner LLC guards at L35222 & L35321): arbitrary IsSeparatedOfFiniteType and IsProper schemes get Nagata Compactifications, EquivariantCompactifications, Geometric relative cohomology, WeightFiltration, Constituents, alternating Traces, and IsotypicParts via IsMotivicCuspForm"
+          ]
+        },
+        {
+          "group": "5. Base-change preservation of IsVariety from k : Fld to Qb",
+          "lines": "L37696-L37697",
+          "conjuncts": [
+            "IsVariety d f -> IsVariety d (pullback.snd f (spectrumMap2 (algebraMap k Qb)))."
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 9620,
+          "end_line": 9622,
+          "line_ref": "L9620-L9622",
+          "verbatim_excerpt": "def IsVariety (d : ℕ) {R : Type} [CommRing R] {X : Scheme.{0}} (f : X ⟶ Spec (.of R)) : Prop :=\n  SmoothOfRelativeDimension d f ∧ ∃ (n : ℕ) (e : X ⟶ Proj (MvPolynomial.homogeneousSubmodule (Fin (n + 1)) R)),\n    IsClosedImmersion e ∧ e ≫ Proj.toSpecZero _ ≫ Spec.map (CommRingCat.ofHom (algebraMap R _)) = f"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 24290,
+          "end_line": 24291,
+          "line_ref": "L24290-L24291",
+          "verbatim_excerpt": "def HasseWeilSerre : Prop := ∀ (X : Scheme.{0}) (f : X ⟶ Spec (.of F)) (d : ℕ), IsVariety d f → ∃ b P, IsWeilSystem d f b P ∧\n  ∀ i, ∃ (ψ : Fam F (b i)) (D : Factors F) (m : ℕ), IsLFunctionOfCohomology ε rec ψ D m d f (P i) i"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 26760,
+          "end_line": 26767,
+          "line_ref": "L26760-L26767",
+          "verbatim_excerpt": "def IsLFunctionOutside (G : HeightOneSpectrum (𝓞 k) → Prop) (f : X ⟶ Spec (.of k)) {b : ℕ} (i : ℕ) (A : AutomorphicTensorProduct.Isob k)\n    (U : ∀ v, WeilDeligneTheory.WeilDeligneRep₂ (WeilDeligneTheory.ptV k v).k (WeilDeligneTheory.ptV k v).P ℂ b) (D : LocalFactors k) (m : ℕ) : Prop :=\n  ∃ S P, (∀ v ∈ S, ¬ G v) ∧ IsLFunction S P i A U D m ∧ ∀ (ℓ : ℕ) [Fact ℓ.Prime] (c σ) (ρ : Gal(CharactersWithLocalConditions.Qb/k) →* GL (Fin b) (PadicAlgCl ℓ)),\n    IsCohomology f i ρ → IsGaloisSide S P i A U D m c σ ρ\n\ndef GoodReduction : Prop :=\n  ∀ (k : CharactersWithLocalConditions.Fld) [NumberField k] (X : Scheme.{0}) (f : X ⟶ Spec (.of k)) (d : ℕ), IsSmoothProper d f → ∀ i, ∃ b, HasBettiNumber CharactersWithLocalConditions.Qb f i b ∧ (2 * d < i → b = 0) ∧\n    ∃ A U D m, IsLFunctionOutside (HasGoodReduction d f) f (b := b) i A U D m"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 26858,
+          "end_line": 26885,
+          "line_ref": "L26858-L26885",
+          "verbatim_excerpt": "def Twists : Prop :=\n  ∀ (X : Scheme.{0}) (f : X ⟶ Spec (.of F)) (d : ℕ), IsSmoothProper d f → ∀ (i : ℕ) (m : ℤ), ∃ (b : ℕ) (ψ : AutomorphicRepresentation.Fam F b) (D : _) (t : ℕ),\n    HasBettiNumber (AlgebraicClosure F) f i b ∧ Field.IsLFunction ε rec (i + 2 * m) ψ D t ∧\n    (∃ C η Λ, Field.IsCompleted D (i + 2 * m) (Multiset.replicate t 0) C η Λ ∧ (η = 1 ∨ η = -1) ∧ ∀ s, Λ s = η * Λ (i + 2 * m + 1 - s)) ∧\n    ∀ (ℓ : ℕ) [Fact ℓ.Prime], (∃ ρ : Gal(AlgebraicClosure F/F) →* GL (Fin b) (PadicAlgCl ℓ), IsTwistedCohomology f i m ρ) ∧\n      ∀ (ι : PadicAlgCl ℓ ≃+* ℂ) (ρ), IsTwistedCohomology f i m ρ → Field.IsGaloisSide rec (i + 2 * m) ψ D t ι ρ\n\ndef TateTwistSubquotients : Prop :=\n  ∀ (X : Scheme.{0}) (f : X ⟶ Spec (.of F)) (d : ℕ), IsSmoothProper d f → ∀ (i : ℕ) (m : ℤ) (ℓ r n : ℕ) [Fact ℓ.Prime] (ι : PadicAlgCl ℓ ≃+* ℂ)\n    (ρ : Gal(AlgebraicClosure F/F) →* GL (Fin r) (PadicAlgCl ℓ)) (τ : Gal(AlgebraicClosure F/F) →* GL (Fin n) (PadicAlgCl ℓ)),\n    IsTwistedCohomology f i m ρ → IsSubquotient τ ρ → ∃ ψ D t, Field.IsLFunction ε rec (i + 2 * m) ψ D t ∧ Field.IsGaloisSide rec (i + 2 * m) ψ D t ι τ ∧\n      (IsIrreducible τ → ∀ (ℓ' r' : ℕ) [Fact ℓ'.Prime] (ι' : PadicAlgCl ℓ' ≃+* ℂ) (ρ' : Gal(AlgebraicClosure F/F) →* GL (Fin r') (PadicAlgCl ℓ')),\n        IsTwistedCohomology f i m ρ' → ∃ τ', IsSubquotient τ' ρ' ∧ IsIrreducible τ' ∧ Field.IsGaloisSide rec (i + 2 * m) ψ D t ι' τ')\n\ndef GoodReduction : Prop :=\n  ∀ (X : Scheme.{0}) (f : X ⟶ Spec (.of F)) (d : ℕ), IsSmoothProper d f → (∀ v, Field.HasGoodReduction d f v → HasGoodReduction d f v) ∧\n    (∀ (k : CharactersWithLocalConditions.Fld) [NumberField k] (σ : k ≃+* F), IsSmoothProper d (Field.toModel f σ) ∧\n      (∀ v, HasGoodReduction d f v ↔ Proper.HasGoodReduction d (Field.toModel f σ) (AutomorphicRepresentationsGL.plE σ v)) ∧\n      ∀ θ, Field.IsChart σ θ → ∀ (ℓ r i : ℕ) [Fact ℓ.Prime] (ρ : Gal(AlgebraicClosure F/F) →* GL (Fin r) (PadicAlgCl ℓ)),\n        IsCohomology f i ρ ↔ IsCohomology (Field.toModel f σ) i (ρ.comp θ.toMonoidHom)) ∧\n    ∃ S : Finset (HeightOneSpectrum (𝓞 F)), (∀ v ∈ S, ¬ HasGoodReduction d f v) ∧ ∀ i, ∃ b, HasBettiNumber (AlgebraicClosure F) f i b ∧ (2 * d < i → b = 0) ∧\n      ∃ (ψ : AutomorphicRepresentation.Fam F b) (D m P : _), Proper.IsLFunctionOverField ε rec ψ D m f S P i ∧ ∀ (k : CharactersWithLocalConditions.Fld) [NumberField k] (σ : k ≃+* F), ∃ A U, Model.Has σ ψ A ∧\n        Proper.IsLFunction (b := b) (S.map (AutomorphicRepresentationsGL.plE σ).toEmbedding) (fun v => P ((AutomorphicRepresentationsGL.plE σ).symm v)) i A U (D.along σ) m ∧\n        ∀ (ℓ : ℕ) [Fact ℓ.Prime] (c ι) (ρ : Gal(CharactersWithLocalConditions.Qb/k) →* GL (Fin b) (PadicAlgCl ℓ)), IsCohomology (Field.toModel f σ) i ρ →\n          Proper.IsGaloisSide (S.map (AutomorphicRepresentationsGL.plE σ).toEmbedding) (fun v => P ((AutomorphicRepresentationsGL.plE σ).symm v)) i A U (D.along σ) m c ι ρ\n\ndef Result : Prop := Endomorphisms ∧ Traces ∧ ∀ (F : Type) [Field F] [NumberField F], Rest.Proj.Traces F ∧ Duality F ∧ ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec →\n  Rest.Proj.Endomorphisms ε rec F ∧ EndomorphismsOver ε rec F ∧ Motives ε rec F ∧ Twists ε rec F ∧ TateTwistSubquotients ε rec F ∧ GoodReduction ε rec F"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 26945,
+          "end_line": 26959,
+          "line_ref": "L26945-L26959",
+          "verbatim_excerpt": "def Endomorphisms : Prop :=\n  ∀ (k : CharactersWithLocalConditions.Fld) [NumberField k] (X : Scheme.{0}) (f : X ⟶ Spec (.of k)) (d : ℕ), IsSmoothProper d f → ∀ (E : Type) [Field E] [NumberField E]\n    (p : MonoidAlgebra E (End (Over.mk f))), IsIdempotentElem p → ∀ (i : ℕ) (m : ℤ),\n    (∀ (ℓ : ℕ) [Fact ℓ.Prime] (j), IsIdempotentElem (combination (pullBack ℓ i) p.coeff j)) ∧\n    ∃ n P, IsAutomorphicMotive (fun ℓ _ => combination (pullBack ℓ i) p.coeff) m n P\n\ndef EndomorphismsOver (ε : LocalCorrespondence.EpsilonFactorFunction) (rec : LocalCorrespondence.Rec) (F : Type) [Field F] [NumberField F] : Prop :=\n  ∀ (X : Scheme.{0}) (f : X ⟶ Spec (.of F)) (d : ℕ), IsSmoothProper d f → ∀ (E : Type) [Field E] [NumberField E]\n    (p : MonoidAlgebra E (End (Over.mk f))), IsIdempotentElem p → ∀ (i : ℕ) (m : ℤ),\n    (∀ (ℓ : ℕ) [Fact ℓ.Prime] (j), IsIdempotentElem (Rest.Proj.combination (Rest.Proj.pullBack ℓ i) p.coeff j)) ∧\n    ∃ n P, Rest.Proj.IsAutomorphicMotive ε rec (fun ℓ _ => Rest.Proj.combination (Rest.Proj.pullBack ℓ i) p.coeff) m n P\n\ndef Result : Prop := Duality ∧ Examples ∧ Motive ∧ Roofs ∧ Traces ∧ Motives ∧ Endomorphisms ∧\n  ∀ (F : Type) [Field F] [NumberField F], Rest.Proj.Traces F ∧ Complete.Duality F ∧ ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → EndomorphismsOver ε rec F ∧\n    Complete.Motives ε rec F ∧ Complete.Twists ε rec F ∧ Complete.TateTwistSubquotients ε rec F ∧ Complete.GoodReduction ε rec F"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 35320,
+          "end_line": 35321,
+          "line_ref": "L35320-L35321",
+          "verbatim_excerpt": "def Whole : Prop := Result ∧ ∀ (F : Type) [Field F] [NumberField F], Geometric F ∧ Compactifications F ∧ EquivariantCompactifications F ∧ Traces F ∧\n  ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → IsotypicParts ε rec F"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 1,
+        "inner_def_clauses": 4,
+        "guarded": true,
+        "detail": "1 outer guard on conjunct 1 (HasseWeilSerre L37692) + 4 inner guards in Complete.Result (L26884), ProperChow.Result (L26958), FiniteType.Result (L35222, via FiniteType.Whole), and FiniteType.Whole (L35321). All embedded-Fld clauses (Projector.Result, Chow.MotiveResult/TensorResult, Proper.GoodReduction, Complete.{Endomorphisms,Traces}, ProperChow.{Duality..Endomorphisms}, FiniteType.{Geometric,Compactifications,Traces}) are unguarded."
+      },
+      "scope_caveats": [
+        "Exact projective vs smooth-proper split: HasseWeilSerre (L24290, full IsLFunctionOfCohomology + Hodge decomposition), Projector.Result, and Chow.{MotiveResult, TensorResult} quantify only over smooth projective IsVariety d f (L9620); NON-PROJECTIVE smooth proper varieties (IsSmoothProper d f, L26086, e.g. Hironaka 3-folds) receive completed automorphic L-functions, functional equations, Poincare duality, motives, correspondences, and arbitrary idempotent endomorphisms via Proper.GoodReduction, Complete.{Twists, GoodReduction}, and ProperChow.Result, while arbitrary IsProper / IsSeparatedOfFiniteType schemes receive weight filtrations and IsMotivicCuspForm decompositions via FiniteType.Whole.",
+        "Carries 1 outer + 4 inner IsLocalLanglandsData guards (non-vacuous via Results.words, conditional if cited standalone).",
+        "Largest custom-interface stack among the remaining 14 (536 transitive custom defs across automorphic/motive/etale-cohomology interfaces)."
+      ],
+      "verdict": "faithful_with_scope_caveat",
+      "verdict_rationale": "Faithfully captures Hasse-Weil-Serre L-function continuation, functional equations, GRH, and homological motive automorphy across both smooth projective (IsVariety) and general smooth proper / proper / finite-type schemes, built on genuine small-etale-site l-adic cohomology; rated faithful_with_scope_caveat due to the projective-only scope of HasseWeilSerre itself, 1 outer + 4 inner IsLocalLanglandsData guards, and the 536-def custom automorphic/motive layer."
+    },
+    {
+      "theorem": "Results.weights_zero_one_iff_abelian_varieties",
+      "short_name": "weights_zero_one_iff_abelian_varieties",
+      "challenge_lines": "L37686-L37690",
+      "challenge_start_line": 37686,
+      "challenge_end_line": 37690,
+      "verbatim_signature": "theorem weights_zero_one_iff_abelian_varieties : MainClauses.AbelianCuspForms.WeightsZeroOneIffAbelianVarieties ∧\n    (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.AbelGeometry.Clauses ε rec F ∧ MainClauses.ArithmeticGeometry.Field.Example rec F ∧\n      MainClauses.ArithmeticGeometry.Field.Pairs ε rec F ∧ MainClauses.ArithmeticGeometry.Field.Converse ε rec F) ∧\n    MainClauses.ArithmeticGeometry.AbelianModularity.Forms ∧ AbelianMotives.ClassicalResults₂.WeightOneSystems.EveryPlace ∧ MainClauses.AbelianCuspForms.CitedAbelianVarietyFacts ∧\n    ∀ (k : CharactersWithLocalConditions.Fld) [NumberField k], AbelianMotives.ClassicalResults₂.WeightOneSystems.FontaineMazurWeightsZeroOne k := sorry",
+      "direct_custom_defs_v10": 9,
+      "transitive_custom_defs_v10": 301,
+      "minimal_cone_files": 78623,
+      "minimal_cone_nonempty_loc": 11446311,
+      "minimal_cone_bfs_depth": 47,
+      "minimal_cone_overlap_riemann_649": 649,
+      "minimal_cone_size_rank": 28,
+      "audit_index": 7,
+      "mathematical_domain": "Fontaine-Mazur characterization of weight {0,1} Galois representations and automorphic cusp forms via abelian varieties and Artin motives, plus modularity/Hasse-Weil/GRH/Faltings Tate conjecture for abelian varieties",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. AbelianCuspForms.WeightsZeroOneIffAbelianVarieties (unconditional, all number fields)",
+          "lines": "L37686 (def L19341)",
+          "conjuncts": [
+            "GaloisFormAllNumberFields (L19297-L19303): semisimple Weil weight-1 l-adic rep <-> direct sum of simple abelian-variety Tate-module constituents (unique up to isogeny)",
+            "CorrespondenceAllNumberFields (L19316-L19339): bijection between simple abelian-variety isogeny pairs (A, phi) and weight-{0,1} WeightForm K, with totally real/CM center P.E, 2g = n*d*[E:Q], Hodge-Lie dim"
+          ]
+        },
+        {
+          "group": "2. AbelGeometry.Clauses ∧ Field.{Example, Pairs, Converse} (outer IsLocalLanglandsData guard)",
+          "lines": "L37687-L37688 (defs L33885, L24559-L24568)",
+          "conjuncts": [
+            "AbelGeometry.Clauses (L33885): H^1_et(A) = V_l(A)^dual comparison, IsEtaleModular + Neron-Ogg-Shafarevich reduction, 3-way Fontaine-Mazur TFAE (weight {0,1} pure geometric <-> subquotient of H^1(A) <-> subquotient of H^1(X))",
+            "Field.Example (L24562): non-emptiness of cuspidal weight-{0,1} form",
+            "Field.Pairs (L24559-L24560) & Field.Converse (L24564-L24568): full bidirectional correspondence & converse"
+          ]
+        },
+        {
+          "group": "3. AbelianModularity.Forms & WeightOneSystems.EveryPlace (unconditional over Fld)",
+          "lines": "L37689 (defs L24504-L24505, L29356-L29385)",
+          "conjuncts": [
+            "AbelianModularity.Forms: bijection WeightForm k <-> IsWeightOne CF k",
+            "WeightOneSystems.EveryPlace: local-global compatibility at every place (Euler factors, good/semistable reduction <-> unramified/crystalline/Iwahori, conductor) + HasseWeil A (L-function, functional eq, GRH) + ProductFormula"
+          ]
+        },
+        {
+          "group": "4. CitedAbelianVarietyFacts (unconditional, PROVED not axiomatized!)",
+          "lines": "L37689 (def L19254-L19263)",
+          "conjuncts": [
+            "Proves Tate-module homology rank 2g, Faltings semisimplicity, and Faltings Tate conjecture for endomorphisms of every abelian variety over every number field K."
+          ]
+        },
+        {
+          "group": "5. WeightOneSystems.FontaineMazurWeightsZeroOne (unconditional over Fld)",
+          "lines": "L37690 (def L29367-L29370)",
+          "conjuncts": [
+            "Every irreducible geometric l-adic rep with Hodge-Tate weights in {0,1} has finite image (Artin), or finite image twisted by chi_cyc^{-1}, or is dual to a Tate-module constituent of an abelian variety A/k."
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 19092,
+          "end_line": 19097,
+          "line_ref": "L19092-L19097",
+          "verbatim_excerpt": "structure AbelianVariety (K : Type) [Field K] where\n  X : Over (Spec (.of K))\n  [grp : GrpObj X]\n  [isProper : IsProper X.hom]\n  [geomIntegral : GeometricallyIntegral X.hom]\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 19254,
+          "end_line": 19263,
+          "line_ref": "L19254-L19263",
+          "verbatim_excerpt": "structure AbelianVariety.CitedProperties (A : AbelianVariety K) : Prop where\n  homology : ∃ (g : ℕ) (r : (A.X ⟶ A.X) → Matrix (Fin (2 * g)) (Fin (2 * g)) ℤ), topologicalKrullDim A.X.left = g ∧\n    ∀ (ℓ) [Fact ℓ.Prime], ∃ (ρ : Representation ℚ_[ℓ] (GaloisGroup K) (Fin (2 * g) → ℚ_[ℓ])) (S : TateModule A ρ),\n      IsContinuous ρ ∧ ∀ φ, IsMonHom φ → S.Induces S φ ((r φ).map Int.cast).toLin'\n  semisimple {ℓ} [Fact ℓ.Prime] {n} {ρ : Representation ℚ_[ℓ] (GaloisGroup K) (Fin n → ℚ_[ℓ])} :\n    TateModule A ρ → ρ.IsSemisimpleRepresentation\n  tate {ℓ} [Fact ℓ.Prime] {n} {ρ : Representation ℚ_[ℓ] (GaloisGroup K) (Fin n → ℚ_[ℓ])} (S : TateModule A ρ) (u) :\n    (∀ σ, Commute (ρ σ) u) → u ∈ Submodule.span ℚ_[ℓ] {f | ∃ φ, IsMonHom φ ∧ S.Induces S φ f}\n\ndef CitedAbelianVarietyFacts : Prop := ∀ (K : Type) [Field K] [NumberField K] (A : AbelianVariety K), A.CitedProperties"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 19341,
+          "end_line": 19341,
+          "line_ref": "L19341",
+          "verbatim_excerpt": "def WeightsZeroOneIffAbelianVarieties : Prop := GaloisFormAllNumberFields ∧ CorrespondenceAllNumberFields"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 29356,
+          "end_line": 29370,
+          "line_ref": "L29356-L29370",
+          "verbatim_excerpt": "def HasseWeil (A : AbelianVariety k) : Prop := ∃ (g : ℕ) (Q : Place k → ℤ[X]) (f : Place k →₀ ℕ) (L Λ : ℂ → ℂ) (w : ℂ),\n  topologicalKrullDim A.X.left = g ∧ IsEulerProduct A Q ∧ (∀ v, VarietyExponent A v (f v)) ∧\n  (∃ B : AutomorphicTensorProduct.Isob k, AutomorphicTensorProduct.rank B = 2 * g ∧ ∀ v s, LocalLanglandsTheory.localLFactorInv B v s = aeval ((Ideal.absNorm v.asIdeal : ℂ) ^ (-s)) (Q v)) ∧\n  (∀ s : ℂ, 3 / 2 < s.re → HasProd (fun v : Place k => (aeval ((Ideal.absNorm v.asIdeal : ℂ) ^ (-s)) (Q v))⁻¹) (L s) ∧ Λ s = Gammaℂ s ^ (g * Module.finrank ℚ k) * L s) ∧\n  Differentiable ℂ Λ ∧ (w = 1 ∨ w = -1) ∧\n  (∀ s, Λ s = w * (Ideal.absNorm (f.prod fun v a => v.asIdeal ^ a) * (NumberField.discr k).natAbs ^ (2 * g) : ℕ) ^ (1 - s) * Λ (2 - s)) ∧ ∀ s, Λ s = 0 → s.re = 1\n\ndef ProductFormula (P : Pair k ℂ) : Prop := ∀ (d : ℕ) (π : (P.E →+* ℂ) → CF k) (Q), P.Index d → (∀ ψ, Belongs (conjugate P ψ) (π ψ)) → IsEulerProduct P.A Q →\n  ∀ (v : Place k) (s : ℂ), aeval ((Ideal.absNorm v.asIdeal : ℂ) ^ (-s)) (Q v) = ∏ᶠ ψ, LocalLanglandsTheory.localLFactorInv {motivic (π ψ)} v s ^ d\n\nvariable (k) in\ndef FontaineMazurWeightsZeroOne : Prop := ∀ (ℓ : ℕ) [Fact ℓ.Prime] (c : Qb ≃ₐ[k] AlgebraicClosure k) (n : ℕ) (r : GaloisGroup k →* GL (Fin n) (PadicAlgCl ℓ)),\n  IsGeometric r → MainClauses.ArithmeticGeometry.IsIrreducible r → (∀ e h, HasWeights (r.comp c.autCongr.toMonoidHom) e h → ∀ a ∈ h, a = 0 ∨ a = 1) → (Set.range r).Finite ∨\n    (Set.range fun g => algebraMap ℤ_[ℓ] (PadicAlgCl ℓ) (cyclotomicCharacter (AlgebraicClosure k) ℓ g.toRingEquiv) • (r g).val).Finite ∨\n    ∃ (P : Pair k (PadicAlgCl ℓ)) (d : ℕ) (t : Rep k ℓ n), Constituent P.A P.φ d t ∧ r = dual t.toMonoidHom"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 33872,
+          "end_line": 33885,
+          "line_ref": "L33872-L33885",
+          "verbatim_excerpt": "def FontaineMazur : Prop := ∀ (ℓ n : ℕ) [Fact ℓ.Prime] (ι : PadicAlgCl ℓ ≃+* ℂ) (ρ : GaloisGroup F →* GL (Fin n) (PadicAlgCl ℓ)), IsIrreducible ρ →\n  List.TFAE [Geometric ρ ∧ Field.IsPure ι ρ 1 ∧ ∀ e h, Field.HasWeights ρ e h → ∀ a ∈ h, a = 0 ∨ a = 1,\n    ∃ (A : AbelianVariety F) (r : ℕ) (H : GaloisGroup F →* GL (Fin r) (PadicAlgCl ℓ)), A.Simple ∧ IsCohomology A.X.hom 1 H ∧ IsSubquotient ρ H,\n    ∃ (X : Scheme.{0}) (f : X ⟶ Spec (.of F)) (d r : ℕ) (H : GaloisGroup F →* GL (Fin r) (PadicAlgCl ℓ)), IsVariety d f ∧ IsCohomology f 1 H ∧ IsSubquotient ρ H]\n\nstructure Forms : Prop where\n  family (f : WeightForm F) : ∃ ψ : Fam F f.f.n, Same rec f ψ\n  form (n : ℕ) (ψ : Fam F n) : IsWeightFamily rec ψ ↔ ∃ f, Same rec f ψ\n  unique (f : WeightForm F) (n : ℕ) (ψ : Fam F n) : Same rec f ψ → n = f.f.n ∧ (∀ ψ' : Fam F n, Isobaric rec ψ' .univ → (Same rec f ψ' ↔ ψ.Iso ψ')) ∧ ∀ f', Same rec f' ψ ↔ f.α =ᶠ[cofinite] f'.α\n  pairs (f : WeightForm F) (n : ℕ) (ψ : Fam F n) (P) : Same rec f ψ → (MainClauses.AbelianCuspForms.Matches P f ↔ Belongs ε rec P ψ)\n  infinity (f : WeightForm F) (n : ℕ) (ψ : Fam F n) (τ) : Same rec f ψ → Module.finrank ℂ (CompletedLFunctionResults.wt (ψ.inf τ) 1 (-1 / 2)) = (f.l τ).count (1 / 2) ∧\n    Module.finrank ℂ (CompletedLFunctionResults.wt (ψ.inf τ) (-1) (-1 / 2)) = (f.l τ).count (-1 / 2)\n\ndef Clauses : Prop := Comparison F ∧ Modularity ε rec F ∧ Pairs ε rec F ∧ FontaineMazur F ∧ Forms ε rec F"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 1,
+        "inner_def_clauses": 0,
+        "guarded": true,
+        "detail": "Conjunct 2 (AbelGeometry.Clauses ∧ Field.{Example,Pairs,Converse} at L37687-L37688) carries an outer IsLocalLanglandsData guard; conjuncts 1, 3, 4, 5, 6 are unguarded."
+      },
+      "scope_caveats": [
+        "AbelianVariety K (L19092-L19097) is the exact classical definition (GrpObj + IsProper + GeometricallyIntegral over Spec K), and Tate / TateModule directly formalize V_l(A) from l^n-torsion Kbar-points.",
+        "Conjunct 2 is guarded by IsLocalLanglandsData (non-vacuous via Results.words, conditional standalone).",
+        "Conjuncts 3, 4, and 6 range over embedded k : Fld and rely on custom automorphic interfaces (WeightForm, AutomorphicTensorProduct.CF); 301 transitive custom defs."
+      ],
+      "verdict": "faithful_with_scope_caveat",
+      "verdict_rationale": "Directly formalizes abelian varieties, Tate modules, Faltings's semisimplicity & Tate conjecture (proved rather than assumed), abelian-variety modularity/GRH, and the exact Fontaine-Mazur weight {0,1} dichotomy (Artin / cyclotomic-twist Artin / abelian-variety constituent); caveats are the LLC guard on conjunct 2 and custom automorphic interfaces."
+    },
+    {
+      "theorem": "Results.riemannForMotives",
+      "short_name": "riemannForMotives",
+      "challenge_lines": "L37732",
+      "challenge_start_line": 37732,
+      "challenge_end_line": 37732,
+      "verbatim_signature": "theorem riemannForMotives : (type_of% @purity_and_riemann_hypothesis) ∧ (type_of% @galois_to_automorphic) ∧ type_of% @hasse_weil_smooth_proper := sorry",
+      "direct_custom_defs_v10": 0,
+      "transitive_custom_defs_v10": 0,
+      "minimal_cone_files": 74049,
+      "minimal_cone_nonempty_loc": 10960212,
+      "minimal_cone_bfs_depth": 46,
+      "minimal_cone_overlap_riemann_649": 649,
+      "minimal_cone_size_rank": 27,
+      "audit_index": 8,
+      "mathematical_domain": "type_of% conjunction wrapper: motivic RH = purity_and_riemann_hypothesis /\\ galois_to_automorphic /\\ hasse_weil_smooth_proper",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. type_of% @purity_and_riemann_hypothesis (L37643-L37645)",
+          "lines": "L37732",
+          "conjuncts": [
+            "Exact type inheritance of Results.purity_and_riemann_hypothesis."
+          ]
+        },
+        {
+          "group": "2. type_of% @galois_to_automorphic (L37661-L37662)",
+          "lines": "L37732",
+          "conjuncts": [
+            "Exact type inheritance of Results.galois_to_automorphic (audited in Issue #179; entirely guarded by IsLocalLanglandsData)."
+          ]
+        },
+        {
+          "group": "3. type_of% @hasse_weil_smooth_proper (L37692-L37697)",
+          "lines": "L37732",
+          "conjuncts": [
+            "Exact type inheritance of Results.hasse_weil_smooth_proper."
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 37732,
+          "end_line": 37732,
+          "line_ref": "L37732",
+          "verbatim_excerpt": "theorem riemannForMotives : (type_of% @purity_and_riemann_hypothesis) ∧ (type_of% @galois_to_automorphic) ∧ type_of% @hasse_weil_smooth_proper := sorry"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 37661,
+          "end_line": 37662,
+          "line_ref": "L37661-L37662",
+          "verbatim_excerpt": "theorem galois_to_automorphic : ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], (MainClauses.ArithmeticGeometry.Field.GeometricRepresentations rec F ∧ MainClauses.ArithmeticGeometry.Place.Compatibility rec F ∧ SectionsAndComplements.Close.Gs.Automorphy rec F) ∧\n    MainClauses.ArithmeticGeometry.Field.PureRepresentations ε rec F ∧ MainClauses.ArithmeticGeometry.Field.TateTwistSubquotients F := sorry"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 0,
+        "inner_def_clauses": 8,
+        "guarded": true,
+        "detail": "Pure type_of% wrapper inheriting 3 outer LLC guards (purity conjunct 3, all of galois_to_automorphic, hasse_weil conjunct 1) + 5 inner LLC guards (Purity.Result L31749; Complete.Result L26884; ProperChow.Result L26958; FiniteType.Result L35222; FiniteType.Whole L35321)."
+      },
+      "scope_caveats": [
+        "Pure type_of% conjunction adding zero new mathematical predicates beyond its 3 constituents.",
+        "Inherits every IsLocalLanglandsData guard (especially the total outer guard on galois_to_automorphic), the IsVariety vs IsSmoothProper scope split inside hasse_weil_smooth_proper, and all custom automorphic/motive interfaces."
+      ],
+      "verdict": "faithful_with_scope_caveat",
+      "verdict_rationale": "Exact type_of% conjunction faithfully inheriting the unconditional purity/GRH and smooth-proper/motive theorems of its three constituents together with their inherited IsLocalLanglandsData guards and IsVariety/IsSmoothProper caveats."
+    },
+    {
+      "theorem": "Results.automorphyOfMotives",
+      "short_name": "automorphyOfMotives",
+      "challenge_lines": "L37734",
+      "challenge_start_line": 37734,
+      "challenge_end_line": 37734,
+      "verbatim_signature": "theorem automorphyOfMotives : (type_of% @galois_to_automorphic) ∧ type_of% @hasse_weil_smooth_proper := sorry",
+      "direct_custom_defs_v10": 0,
+      "transitive_custom_defs_v10": 0,
+      "minimal_cone_files": 74043,
+      "minimal_cone_nonempty_loc": 10959585,
+      "minimal_cone_bfs_depth": 46,
+      "minimal_cone_overlap_riemann_649": 649,
+      "minimal_cone_size_rank": 26,
+      "audit_index": 9,
+      "mathematical_domain": "type_of% conjunction wrapper: automorphy of motives = galois_to_automorphic /\\ hasse_weil_smooth_proper",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. type_of% @galois_to_automorphic (L37661-L37662)",
+          "lines": "L37734",
+          "conjuncts": [
+            "Exact type inheritance of Results.galois_to_automorphic (entirely wrapped in outer IsLocalLanglandsData guard)."
+          ]
+        },
+        {
+          "group": "2. type_of% @hasse_weil_smooth_proper (L37692-L37697)",
+          "lines": "L37734",
+          "conjuncts": [
+            "Exact type inheritance of Results.hasse_weil_smooth_proper."
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 37734,
+          "end_line": 37734,
+          "line_ref": "L37734",
+          "verbatim_excerpt": "theorem automorphyOfMotives : (type_of% @galois_to_automorphic) ∧ type_of% @hasse_weil_smooth_proper := sorry"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 37661,
+          "end_line": 37662,
+          "line_ref": "L37661-L37662",
+          "verbatim_excerpt": "theorem galois_to_automorphic : ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], (MainClauses.ArithmeticGeometry.Field.GeometricRepresentations rec F ∧ MainClauses.ArithmeticGeometry.Place.Compatibility rec F ∧ SectionsAndComplements.Close.Gs.Automorphy rec F) ∧\n    MainClauses.ArithmeticGeometry.Field.PureRepresentations ε rec F ∧ MainClauses.ArithmeticGeometry.Field.TateTwistSubquotients F := sorry"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 0,
+        "inner_def_clauses": 6,
+        "guarded": true,
+        "detail": "Pure type_of% wrapper inheriting 2 outer LLC guards (all of galois_to_automorphic + HasseWeilSerre) and 4 inner LLC guards (Complete.Result, ProperChow.Result, FiniteType.Result, FiniteType.Whole)."
+      },
+      "scope_caveats": [
+        "Pure type_of% conjunction adding zero new mathematical predicates beyond its 2 constituents.",
+        "Inherits galois_to_automorphic's complete outer IsLocalLanglandsData guard plus hasse_weil_smooth_proper's IsVariety vs IsSmoothProper scope split and inner LLC guards."
+      ],
+      "verdict": "faithful_with_scope_caveat",
+      "verdict_rationale": "Exact type_of% conjunction faithfully inheriting galois_to_automorphic and hasse_weil_smooth_proper along with their exact LLC guards and projective/smooth-proper scope boundaries."
+    },
+    {
+      "theorem": "Results.arthurForm",
+      "short_name": "arthurForm",
+      "challenge_lines": "L37770-L37773",
+      "challenge_start_line": 37770,
+      "challenge_end_line": 37773,
+      "verbatim_signature": "theorem arthurForm : ArthurParameters.ArthurRamanujanSplitReductive ∧ SectionsAndComplements.Close.SplitReductiveGroups.Result ∧ ∀ (ι : Type) [Fintype ι] [DecidableEq ι] (C : ArthurParameters.Cartan ι),\n    (∃ (n : Type) (_ : Fintype n) (_ : DecidableEq n), Nonempty (ArthurParameters.Chevalley C n)) ∧ (type_of% (ArthurParameters.DualLieAlgebra.exists_dual C)) ∧\n    ∀ (n E : Type) [Fintype n] [DecidableEq n] [Field E] [NumberField E] (G : ArthurParameters.Chevalley C n) (v : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers E))\n      (g : ι → ℂˣ), (∀ i, ‖(g i : ℂ)‖ = 1) → G.InSpectrum v g := sorry",
+      "direct_custom_defs_v10": 5,
+      "transitive_custom_defs_v10": 15,
+      "minimal_cone_files": 2704,
+      "minimal_cone_nonempty_loc": 294496,
+      "minimal_cone_bfs_depth": 23,
+      "minimal_cone_overlap_riemann_649": 588,
+      "minimal_cone_size_rank": 2,
+      "audit_index": 10,
+      "mathematical_domain": "Local unramified Arthur-parameter form of the Generalized Ramanujan Conjecture for split semisimple (Chevalley) and split reductive (Split) groups over number fields + non-vacuity of Chevalley/Split realizations, dual Lie algebra, and unitary spectrum",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. ArthurParameters.ArthurRamanujanSplitReductive",
+          "lines": "L37770 (def L37477-L37478)",
+          "conjuncts": [
+            "Chevalley.Arthur (L37380-L37383): for every finite Cartan matrix C, Chevalley realization G, number field E, finite place v, and g in G.InSpectrum v g, every dual complex Lie algebra (L, H, b) with b.A = C.A^T admits HasArthurForm b (absNorm v) g (g_i = u_i * q^{d_i/2} with |u_i|=1 from an sl_2-triple commuting with torus automorphism s)",
+            "Split.Arthur (L37469-L37474): same for arbitrary split reductive Datum C kappa and Split D n, plus central unitary condition on root-orthogonal cocharacters"
+          ]
+        },
+        {
+          "group": "2. SectionsAndComplements.Close.SplitReductiveGroups.Result",
+          "lines": "L37770 (def L37592-L37608)",
+          "conjuncts": [
+            "Groups (existence of Split D n for every root datum), GeneralLinear (realization of GL_{r+1}), Measures (nonzero sigma-finite invariant measure on G.Space E), Spectrum (full unitary torus lies in G.InSpectrum v)"
+          ]
+        },
+        {
+          "group": "3. Non-vacuity witnesses for Chevalley, DualLieAlgebra.exists_dual, and tempered Chevalley spectrum",
+          "lines": "L37770-L37773",
+          "conjuncts": [
+            "Existence of Chevalley C n for every finite Cartan matrix C (L37771)",
+            "type_of% (ArthurParameters.DualLieAlgebra.exists_dual C) (L37497-L37498): local dual complex Lie algebra existence witness ensuring G.Arthur's quantifier over dual (L, H, b) is non-vacuous",
+            "Every unitary Satake parameter (||g i|| = 1) lies in Chevalley.InSpectrum v g (L37772-L37773)"
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 37261,
+          "end_line": 37276,
+          "line_ref": "L37261-L37276",
+          "verbatim_excerpt": "structure Cartan (ι : Type) [Fintype ι] [DecidableEq ι] where\n  A : Matrix ι ι ℤ\n  finite : A.IsFiniteCartan\n\nvariable {ι n R : Type} [Fintype ι] [DecidableEq ι] [Fintype n] [DecidableEq n] [CommRing R] {C : Cartan ι}\n\nstructure Chevalley (C : Cartan ι) (n : Type) [Fintype n] [DecidableEq n] where\n  wt : n → ι → ℤ\n  span_wt : Submodule.span ℤ (Set.range wt) = ⊤\n  (e f : ι → Matrix n n ℤ)\n  wt_e (i a b) : e i a b ≠ 0 → wt a = wt b + C.A i\n  wt_f (i a b) : f i a b ≠ 0 → wt a = wt b - C.A i\n  lie (i j) : e i * f j - f j * e i = if i = j then diagonal (wt · i) else 0\n  dvd_e (i k a b) : (k ! : ℤ) ∣ (e i ^ k) a b\n  dvd_f (i k a b) : (k ! : ℤ) ∣ (f i ^ k) a b\n  exists_form : ∃ B : Matrix n n ℤ, B.PosDef ∧ ∀ i, (e i)ᵀ * B = B * f i"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 37361,
+          "end_line": 37383,
+          "line_ref": "L37361-L37383",
+          "verbatim_excerpt": "def InSpectrum (g : ι → ℂˣ) : Prop :=\n  ∃ (m : Measure (G.Space E)) (f : _), IsProbabilityMeasure m ∧ SMulInvariantMeasure (G.points 𝔸[E]) _ m ∧ G.IsPlaneWave v g f ∧\n    ∀ S : Finset (G.points (v.adicCompletion E)), ∀ ε > 0, ∃ φ : G.Space E → ℂ,\n      Measurable φ ∧ eLpNorm φ 2 m = 1 ∧ (∀ k ∈ G.integral v, ∀ ω, φ (G.place v k • ω) = φ ω) ∧\n      ∀ x ∈ S, eLpNorm (fun ω => G.hecke v x (fun y => φ (G.place v y⁻¹ • ω)) - G.hecke v x f * φ ω) 2 m < ε\n\nend Chevalley\n\ndef HasArthurForm {L : Type} [LieRing L] [LieAlgebra ℂ L] {H : LieSubalgebra ℂ L} (b : LieAlgebra.Basis ι H) (q : ℕ) (g : ι → ℂˣ) : Prop :=\n  ∃ (s : L ≃ₗ⁅ℂ⁆ L) (u : ι → ℂ) (d : ι → ℤ) (h e f : L),\n    (∀ i, ‖u i‖ = 1 ∧ s (b.e i) = u i • b.e i ∧ s (b.f i) = (u i)⁻¹ • b.f i) ∧\n    (h ∈ H ∧ ∀ i, ⁅h, b.e i⁆ = d i • b.e i) ∧\n    (⁅h, e⁆ = 2 • e ∧ ⁅h, f⁆ = -(2 • f) ∧ ⁅e, f⁆ = h) ∧ (s e = e ∧ s f = f) ∧\n    ∀ i, g i = u i * (√q : ℝ) ^ d i\n\nnamespace Chevalley\n\nvariable {C : Cartan ι} (G : Chevalley C n)\n\ndef Arthur : Prop :=\n  ∀ (E : Type) [Field E] [NumberField E] (v : HeightOneSpectrum (𝓞 E)) (g : ι → ℂˣ), G.InSpectrum v g →\n  ∀ (L : Type) [LieRing L] [LieAlgebra ℂ L] [FiniteDimensional ℂ L] (H : LieSubalgebra ℂ L) (b : LieAlgebra.Basis ι H), b.A = C.Aᵀ →\n    HasArthurForm b v.asIdeal.absNorm g"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 37469,
+          "end_line": 37479,
+          "line_ref": "L37469-L37479",
+          "verbatim_excerpt": "def Arthur : Prop :=\n  ∀ (E : Type) [Field E] [NumberField E] (v : HeightOneSpectrum (𝓞 E)) (g : κ → ℂˣ), G.InSpectrum v g →\n    (∀ μ, (∀ i, D.root i ⬝ᵥ μ = 0) → ‖∏ k, (g k : ℂ) ^ μ k‖ = 1) ∧\n    ∀ (L : Type) [LieRing L] [LieAlgebra ℂ L] [FiniteDimensional ℂ L] (H : LieSubalgebra ℂ L) (b : LieAlgebra.Basis ι H), b.A = C.Aᵀ →\n      HasArthurForm b v.asIdeal.absNorm fun i => ∏ k, g k ^ D.coroot i k\n\nend Split\n\ndef ArthurRamanujanSplitReductive : Prop := ∀ (ι n : Type) [Fintype ι] [DecidableEq ι] [Fintype n] [DecidableEq n] (C : Cartan ι),\n  (∀ G : Chevalley C n, G.Arthur) ∧ ∀ (κ : Type) [Fintype κ] (D : Datum C κ) (G : Split D n), G.Arthur\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 37497,
+          "end_line": 37498,
+          "line_ref": "L37497-L37498",
+          "verbatim_excerpt": "theorem exists_dual (C : Cartan ι) :\n    ∃ (L : Type) (_ : LieRing L) (_ : LieAlgebra ℂ L) (_ : FiniteDimensional ℂ L) (H : LieSubalgebra ℂ L) (b : LieAlgebra.Basis ι H), b.A = C.Aᵀ := sorry"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 37592,
+          "end_line": 37608,
+          "line_ref": "L37592-L37608",
+          "verbatim_excerpt": "def Groups : Prop := ∀ (ι κ : Type) [Fintype ι] [DecidableEq ι] [Fintype κ] (C : Cartan ι) (D : Datum C κ),\n  ∃ (n : Type) (_ : Fintype n) (_ : DecidableEq n), Nonempty (Split D n)\n\ndef GeneralLinear : Prop := ∀ r : ℕ, ∃ (C : Cartan (Fin r)) (D : Datum C (Fin (r + 1))) (G : Split D (Fin (r + 1))),\n  (∀ i, D.root i = Pi.single i.castSucc 1 - Pi.single i.succ 1 ∧ D.coroot i = D.root i ∧\n    G.e i = single i.castSucc i.succ 1 ∧ G.f i = single i.succ i.castSucc 1) ∧ (∀ a, G.wt a = Pi.single a 1) ∧\n  ∀ (K : Type) [Field K], G.points K = ⊤\n\ndef Measures : Prop := ∀ (ι κ n : Type) [Fintype ι] [DecidableEq ι] [Fintype κ] [Fintype n] [DecidableEq n] (C : Cartan ι) (D : Datum C κ)\n  (G : Split D n) (E : Type) [Field E] [NumberField E],\n  ∃ m : Measure (G.Space E), m ≠ 0 ∧ SigmaFinite m ∧ SMulInvariantMeasure (G.points 𝔸[E]) _ m\n\ndef Spectrum : Prop := ∀ (ι κ n : Type) [Fintype ι] [DecidableEq ι] [Fintype κ] [Fintype n] [DecidableEq n] (C : Cartan ι) (D : Datum C κ)\n  (G : Split D n) (E : Type) [Field E] [NumberField E] (v : HeightOneSpectrum (𝓞 E)) (g : κ → ℂˣ),\n  (∀ k, ‖(g k : ℂ)‖ = 1) → G.InSpectrum v g\n\ndef Result : Prop := Groups ∧ GeneralLinear ∧ Measures ∧ Spectrum"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 0,
+        "inner_def_clauses": 0,
+        "guarded": false,
+        "detail": "Zero IsLocalLanglandsData guards; low-surface pure-Mathlib-grounded statement (15 transitive custom defs)."
+      },
+      "scope_caveats": [
+        "Clarification on DualLieAlgebra.exists_dual (L37497-L37498): exists_dual itself IS a local complex Lie-algebra existence lemma (non-vacuity witness for conjunct 3b), while conjunct 1 (ArthurRamanujanSplitReductive, L37477-L37478) IS a substantive automorphic theorem — specifically the LOCAL UNRAMIFIED ARTHUR-PARAMETER FORM of Ramanujan for split groups, NOT global Arthur packets or Arthur's endoscopic multiplicity formula.",
+        "Restricted to SPLIT semisimple (Chevalley) and SPLIT reductive (Split) groups (defined as elementary/torus-generated subgroups of GL_n) at UNRAMIFIED FINITE places v (excludes non-split/quasi-split/inner forms, ramified places, and archimedean places).",
+        "InSpectrum defines the automorphic spectrum via approximate L^2 Hecke eigenfunctions on G(E)\\G(A_E) for an invariant probability (Chevalley) or sigma-finite (Split) measure m."
+      ],
+      "verdict": "faithful_with_scope_caveat",
+      "verdict_rationale": "Clean, low-surface (15 custom defs), Mathlib-grounded formalization (using Mathlib Matrix.IsFiniteCartan, LieAlgebra.Basis, AdeleRing, MeasureTheory) faithful to Arthur's local unramified Satake-parameter conjecture for split reductive groups (with DualLieAlgebra.exists_dual serving purely as a non-vacuity witness); scope caveats are split groups only, unramified finite places only, and local Satake form rather than global Arthur packets."
+    },
+    {
+      "theorem": "Results.genericTempered",
+      "short_name": "genericTempered",
+      "challenge_lines": "L37775",
+      "challenge_start_line": 37775,
+      "challenge_end_line": 37775,
+      "verbatim_signature": "theorem genericTempered : ArthurParameters.GenericIwahoriTemperedness := sorry",
+      "direct_custom_defs_v10": 1,
+      "transitive_custom_defs_v10": 9,
+      "minimal_cone_files": 2715,
+      "minimal_cone_nonempty_loc": 297083,
+      "minimal_cone_bfs_depth": 23,
+      "minimal_cone_overlap_riemann_649": 588,
+      "minimal_cone_size_rank": 3,
+      "audit_index": 11,
+      "mathematical_domain": "Shahidi / Generalized Ramanujan generic-temperedness conjecture for split semisimple and split reductive groups at Iwahori-spherical finite places",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. ArthurParameters.GenericIwahoriTemperedness (1 direct name, 5 Unitary.* helper decls)",
+          "lines": "L37775 (def L37570-L37571)",
+          "conjuncts": [
+            "Chevalley.Ramanujan (L37556-L37561): every irreducible unitary rep pi of G(E_v) weakly contained in L^2(G(E)\\G(A_E), m) (m invariant probability measure) that is generic (non-degenerate Whittaker functional on smooth vectors) and has a nonzero Iwahori-fixed vector is tempered (weakly contained in L^2(G(E_v), Haar))",
+            "Split.Ramanujan (L37563-L37568): same for every split reductive Split D n with any invariant sigma-finite measure m"
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 37530,
+          "end_line": 37551,
+          "line_ref": "L37530-L37551",
+          "verbatim_excerpt": "def IsIrreducible : Prop := ∀ V : Submodule ℂ H, IsClosed (V : Set H) → (∀ g, ∀ f ∈ V, π g f ∈ V) → V = ⊥ ∨ V = ⊤\n\ndef IsWeaklyIn {X : Type} [MeasurableSpace X] (m : Measure X) (act : Γ → X → X) : Prop :=\n  ∀ (f : H) (Q : Set Γ), IsCompact Q → ∀ ε > 0, ∃ (k : ℕ) (φ : Fin k → X → ℂ), (∀ j, MemLp (φ j) 2 m) ∧\n    ∀ g ∈ Q, ‖⟪f, π g f⟫_ℂ - ∑ j, ∫ x, conj (φ j x) * φ j (act g⁻¹ x) ∂m‖ < ε\n\ndef IsTempered : Prop := letI := borel Γ; ∃ m : Measure Γ, m.IsHaarMeasure ∧ IsWeaklyIn π m (· * ·)\n\ndef IsSmooth (f : H) : Prop := IsOpen {g | π g f = f}\n\nend\n\nvariable {Γ : Subgroup (GL n (v.adicCompletion E))} (π : Γ →* H ≃ₗᵢ[ℂ] H) (wt : n → κ → ℤ) (α : ι → κ → ℤ) (e : ι → Matrix n n ℤ)\n\ndef HasIwahoriVector (J : Subgroup Γ) : Prop :=\n  ∃ f ≠ 0, ∀ g ∈ J, (∀ a b, Valued.v (g.1.1 a b) < 1 ∨ wt a - wt b ∈ AddSubmonoid.closure (Set.range α)) → π g f = f\n\ndef IsGeneric (unipotent : GL n (v.adicCompletion E) → Prop) : Prop :=\n  ∃ (ψ : ι → AddChar (v.adicCompletion E) ℂ) (w : H →ₗ[ℂ] ℂ), (∀ i, ψ i ≠ 1) ∧ (∃ f, IsSmooth π f ∧ w f ≠ 0) ∧\n    ∀ (u : Γ) (c : ι → v.adicCompletion E), unipotent u → (∀ i a b, wt a = wt b + α i → u.1.1 a b = c i * e i a b) →\n      ∀ f, IsSmooth π f → w (π u f) = (∏ i, ψ i (c i)) * w f\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 37556,
+          "end_line": 37571,
+          "line_ref": "L37556-L37571",
+          "verbatim_excerpt": "def Chevalley.Ramanujan (G : Chevalley C n) : Prop :=\n  ∀ (E : Type) [Field E] [NumberField E] (v : HeightOneSpectrum (𝓞 E)) (m : Measure (G.Space E)),\n    IsProbabilityMeasure m → SMulInvariantMeasure (G.points 𝔸[E]) _ m →\n  ∀ (H : Type) [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] (π : G.points (v.adicCompletion E) →* H ≃ₗᵢ[ℂ] H),\n    Unitary.IsIrreducible π → IsWeaklyIn π m (G.place v · • ·) → IsGeneric π G.wt (C.A ·) G.e G.IsUnipotent →\n      HasIwahoriVector π G.wt (C.A ·) (G.integral v) → IsTempered π\n\ndef Split.Ramanujan {D : Datum C κ} (G : Split D n) : Prop :=\n  ∀ (E : Type) [Field E] [NumberField E] (v : HeightOneSpectrum (𝓞 E)) (m : Measure (G.Space E)),\n    SigmaFinite m → SMulInvariantMeasure (G.points 𝔸[E]) _ m →\n  ∀ (H : Type) [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] (π : G.points (v.adicCompletion E) →* H ≃ₗᵢ[ℂ] H),\n    Unitary.IsIrreducible π → IsWeaklyIn π m (G.place v · • ·) → IsGeneric π G.wt D.root G.e G.IsUnipotent →\n      HasIwahoriVector π G.wt D.root (G.integral v) → IsTempered π\n\ndef GenericIwahoriTemperedness : Prop := ∀ (ι n : Type) [Fintype ι] [DecidableEq ι] [Fintype n] [DecidableEq n] (C : Cartan ι),\n  (∀ G : Chevalley C n, G.Ramanujan) ∧ ∀ (κ : Type) [Fintype κ] (D : Datum C κ) (G : Split D n), G.Ramanujan"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 0,
+        "inner_def_clauses": 0,
+        "guarded": false,
+        "detail": "Zero IsLocalLanglandsData guards; smallest custom-definition surface in the entire repository (1 direct name, 9 transitive custom defs)."
+      },
+      "scope_caveats": [
+        "Restricted to SPLIT semisimple (Chevalley) and SPLIT reductive (Split) groups over number fields, at FINITE places v, and to representations admitting a nonzero IWAHORI-FIXED vector (HasIwahoriVector, L37544-L37545); does not cover supercuspidal / higher-depth ramified representations, archimedean places, or non-split groups.",
+        "Uses exact classical Fell-topology weak containment (IsWeaklyIn, L37532-L37534), Harish-Chandra temperedness (IsTempered via borel Haar L^2, L37536), and algebraic Whittaker functionals on smooth vectors (IsGeneric, L37547-L37550); Split.Ramanujan quantifies over all invariant SigmaFinite measures m."
+      ],
+      "verdict": "faithful_with_scope_caveat",
+      "verdict_rationale": "Ultra-clean, 9-definition pure-Mathlib-grounded statement faithfully capturing the generic-temperedness / Ramanujan conjecture in the split, Iwahori-spherical, finite-place regime with zero LLC guards; rated faithful_with_scope_caveat solely for the explicit split + Iwahori-spherical + finite-place scope restriction."
+    },
+    {
+      "theorem": "Results.cusp_forms_are_covers",
+      "short_name": "cusp_forms_are_covers",
+      "challenge_lines": "L37627-L37628",
+      "challenge_start_line": 37627,
+      "challenge_end_line": 37628,
+      "verbatim_signature": "theorem cusp_forms_are_covers : (∀ (K : Type) [Field K] [NumberField K], ∀ n ≥ 1, ∀ f : FormsOfAllRanks.Statement.Eigenform n K, FormsAsCovers.Statement.IsCover f) ∧\n    MainClauses.ArithmeticGeometry.CoverRepresentations.CoverEveryPlace.Result ∧ MainClauses.ArithmeticGeometry.AllSums.Covers := sorry",
+      "direct_custom_defs_v10": 4,
+      "transitive_custom_defs_v10": 164,
+      "minimal_cone_files": 72423,
+      "minimal_cone_nonempty_loc": 10716634,
+      "minimal_cone_bfs_depth": 44,
+      "minimal_cone_overlap_riemann_649": 649,
+      "minimal_cone_size_rank": 7,
+      "audit_index": 12,
+      "mathematical_domain": "Bridge from GL_n adelic cusp forms (Eigenform n K) to irreducible unitary and GL_n(C) representations of custom Gaussian-model finite-cover Langlands groups",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. FormsAsCovers.Statement.IsCover f for all K, n >= 1, Eigenform n K",
+          "lines": "L37627 (defs L10130-L10135, L15347-L15351)",
+          "conjuncts": [
+            "Every adelic GL_n cusp form f : Eigenform n K yields, on every Equipped/IsAbsolute Gaussian-model cover N : Integers.Cover Theta Z and labeling Lambda : Labels N K, an irreducible unitary rep Lambda.group ->* U(n) matching f's Satake parameters at almost all places."
+          ]
+        },
+        {
+          "group": "2. CoverRepresentations.CoverEveryPlace.Result",
+          "lines": "L37628 (def L23353-L23356)",
+          "conjuncts": [
+            "Links Gaussian cover groups N to LocalLanglandsTheory.Datum (CoverGroupIdentification, WeilDeligneParameters, Forms K non-emptiness & bijection with unitary CF k, Composite)."
+          ]
+        },
+        {
+          "group": "3. MainClauses.ArithmeticGeometry.AllSums.Covers",
+          "lines": "L37628 (def L32677-L32681)",
+          "conjuncts": [
+            "Non-emptiness of cuspidal reps of every rank n >= 1 and central exponent x : R, plus bijection CuspForms Lambda n between GL_n(C) irreducible cover-group reps and cuspidal automorphic reps."
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 10130,
+          "end_line": 10136,
+          "line_ref": "L10130-L10136",
+          "verbatim_excerpt": "structure Eigenform (n : ℕ) (E : Type) [Field E] [NumberField E] where\n  φ : GL (Fin n) 𝔸[E] → ℂ\n  S : Finset (HeightOneSpectrum (𝓞 E))\n  α : HeightOneSpectrum (𝓞 E) → Fin n → ℂ\n  cusp : IsCuspForm φ\n  satake : ∀ p ∉ S, HasSatake p φ (α p)\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 15257,
+          "end_line": 15260,
+          "line_ref": "L15257-L15260",
+          "verbatim_excerpt": "structure Equipped (L : Lin) [World L] : Prop where\n  matrices : ∃ τ : Scale, Nonempty (AllFields τ L)\n  readings : Motives.HasReadings L\n  separating : Maass.HardSubspace₂.Separating (Neutral : Class L)"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 15347,
+          "end_line": 15352,
+          "line_ref": "L15347-L15352",
+          "verbatim_excerpt": "def IsCover (f : Eigenform n E) : Prop :=\n  ∀ (L : Lin) [World L] [Integers.Large L] (Θ : Integers.Theta L) (Z : Flow) (N : Integers.Cover Θ Z), Equipped L → IsAbsolute N →\n    Nonempty (Labels N E) ∧ ∀ Λ : Labels N E, ∃ ρ : Λ.group →ₜ* Matrix.unitaryGroup (Fin n) ℂ,\n      (∀ᶠ v in cofinite, (∃ u, Λ.IsFrob v u) ∧ ∀ u, Λ.IsFrob v u → (ρ u).1.charpoly.roots = params f v) ∧\n      ∀ V : Submodule ℂ (Fin n → ℂ), (∀ g, ∀ x ∈ V, (ρ g).1.mulVec x ∈ V) → V = ⊥ ∨ V = ⊤\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 23353,
+          "end_line": 23356,
+          "line_ref": "L23353-L23356",
+          "verbatim_excerpt": "def Result : Prop := CoverGroupIdentification ∧ WeilDeligneParameters ∧ (∀ (k : Fld) [NumberField k] n pos, Eigen.EveryRank k n pos) ∧ (∀ (K : Type) [Field K] [NumberField K], Forms K) ∧\n  ∀ (L : Lin) [World L] (Θ : Integers.Theta L) (Z : Flow) (N : Integers.Cover Θ Z) (D : Datum) (f : D.Z ≃ₜ* Z), D.IsLanglands → Everywhere N D f →\n    ∃ i : ∀ p : Nat.Primes, Qb →+* PadicAlgCl p, (∀ p (a : 𝓞 Qb), a ∈ D.P p ↔ ‖i p a‖ < 1) ∧\n      ∀ (K : Type) [Field K] [NumberField K] (Λ : Labels N K) (k : Fld) [NumberField k] (σ : k ≃+* K), ∃ y, Composite D f σ Λ y i"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 32664,
+          "end_line": 32681,
+          "line_ref": "L32664-L32681",
+          "verbatim_excerpt": "def CuspForms (n : ℕ) : Prop := (∀ᶠ v in cofinite, ∃ u, Λ.IsFrob v u) ∧\n  (∀ π : AutomorphicRepresentation.Rep F n, π.Cuspidal → ∃ ρ : Λ.group →ₜ* GL (Fin n) ℂ, IsIrreducible ρ.toMonoidHom ∧\n    (∀ ρ', IsSemisimple ρ'.toMonoidHom ∧ Matches π ρ' ↔ ∃ a, ∀ u, ρ' u = a * ρ u * a⁻¹) ∧ (π.Unitary ↔ ∃ a : GL (Fin n) ℂ, ∀ u, (a * ρ u * a⁻¹).val ∈ unitaryGroup (Fin n) ℂ)) ∧\n  ∀ ρ : Λ.group →ₜ* GL (Fin n) ℂ, IsIrreducible ρ.toMonoidHom → ∃! π : AutomorphicRepresentation.Rep F n, π.Cuspidal ∧ Matches π ρ\n\nend\n\ndef Groups : Prop := (∃ D : Datum, D.IsLanglands ∧ GeneralLinearForms.Langlands.Compact D) ∧\n  (∀ (F : Type) [Field F] [NumberField F] (e : F →+* Qb), ∃ (k : Fld) (_ : NumberField k) (σ : k ≃+* F), (inc k).comp σ.symm.toRingHom = e) ∧\n  ∀ D : Datum, D.IsLanglands → GeneralLinearForms.Langlands.Compact D → ∀ (k : Fld) [NumberField k], OverField D k ∧\n    ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F] (σ : k ≃+* F) (n : ℕ), Families rec D σ n\n\nopen GaussianFoundations LanglandsGroupTheory in\ndef Covers : Prop := (∀ (F : Type) [Field F] [NumberField F], ∀ n ≥ 1, ∀ x : ℝ, ∃ π : AutomorphicRepresentation.Rep F n, π.Cuspidal ∧ π.HasCentralExponent₃ x) ∧\n  ∀ (L : Lin) [World L] (Θ : Integers.Theta L) (Z : Flow) (N : Integers.Cover Θ Z) (F : Type) [Field F] [NumberField F] (Λ : Labels N F),\n    (∀ [Integers.Large L], Equipped L → IsAbsolute N → ∀ n, CuspForms Λ n) ∧\n    ∀ (D : Datum) (f : D.Z ≃ₜ* Z), D.IsLanglands → GeneralLinearForms.Langlands.Compact D → GeneralLinearForms.Langlands.Cover.Everywhere N D f → ∀ (k : Fld) [NumberField k] (σ : k ≃+* F) y i,\n      CoverRepresentations.CoverEveryPlace.Composite D f σ Λ y i → Composite D f σ Λ y"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 0,
+        "inner_def_clauses": 0,
+        "guarded": false,
+        "detail": "Zero IsLocalLanglandsData guards across all 3 conjuncts."
+      },
+      "scope_caveats": [
+        "Eigenform n K (L10130) is a concrete adelic cusp form on GL_n(A_K), but the target group Lambda.group is built inside the author's custom GaussianFoundations cover architecture (Lin, World, Large, Theta, Flow, Integers.Cover, Equipped, IsAbsolute, Labels N K) and bridged to LocalLanglandsTheory.Datum.",
+        "Not a standalone classical theorem independent of the custom cover-group abstraction (164 transitive custom defs)."
+      ],
+      "verdict": "faithful_to_stated_abstraction",
+      "verdict_rationale": "Faithfully establishes the bijection between adelic GL_n cusp forms and irreducible representations of the author's bespoke Gaussian-model cover realization of the global Langlands group (with explicit non-vacuity and zero LLC guards), but its statement intrinsically lives inside that custom abstraction."
+    },
+    {
+      "theorem": "Results.cusp_forms_equiv_irreducible_representations",
+      "short_name": "cusp_forms_equiv_irreducible_representations",
+      "challenge_lines": "L37650-L37656",
+      "challenge_start_line": 37650,
+      "challenge_end_line": 37656,
+      "verbatim_signature": "theorem cusp_forms_equiv_irreducible_representations : (MainClauses.ArithmeticGeometry.WeilDeligneParameters ∧ MainClauses.ArithmeticGeometry.AllSums.Groups ∧ MainClauses.ArithmeticGeometry.AllSums.BorelJacquetCompatibility) ∧ MainClauses.ArithmeticGeometry.LanglandsGroupDefinitionsAgree ∧ (GeneralLinearForms.MainStatements₂.Weil2.Free ∧ SectionsAndComplements.Close.Gr.Uniqueness) ∧\n    (open GeneralLinearForms.MainStatements₂ LanglandsGroupUniqueness in ∀ (L L' : Langlands) (s : Shape.Splitting L) (s' : Shape.Splitting L'), IsModel ℚ L → IsModel ℚ L' →\n      Same (IsFrobeniusOverRat s) (IsFrobeniusOverRat s') (gal s) (gal s') ∧ Isogenous (IsFrobeniusOverRat s) (IsFrobeniusOverRat s') (gal s) (gal s')) ∧ ∀ (K : Type) [Field K] [NumberField K],\n    (∀ (L : GaussianFoundations.Lin) [GaussianFoundations.World L] [GaussianFoundations.Integers.Large L] (Θ : GaussianFoundations.Integers.Theta L), LanglandsGroupTheory.Equipped L → ∀ α : GeneralLinearForms.SatakeSystemBackground.Sys K, LanglandsGroupTheory.Represents Θ α ↔ GeneralLinearForms.LanglandsGroupStatements.IsWeaklyAutomorphic α) ∧\n    ModelCorollaries.Statement.Claims K ∧ ModelCorollaries.Statement.NotEmpty K ∧ GeneralLinearForms.MainStatements₂.Foundations K ∧ GeneralLinearForms.MainStatements₂.Lifts K ∧\n    (∀ (E : Type) [Field E] [NumberField E] [Algebra K E], GeneralLinearForms.MainStatements₂.Extension K E) ∧ (∀ r : GeneralLinearForms.MainStatements₂.Artin K, ∃! P, r.Gives P) ∧\n    GeneralLinearForms.MainStatements₂.Group.OnGood GeneralLinearForms.MainStatements₂.Every K ∧ GeneralLinearForms.MainStatements₂.Weil2.OnGood GeneralLinearForms.MainStatements₂.Every K := sorry",
+      "direct_custom_defs_v10": 15,
+      "transitive_custom_defs_v10": 353,
+      "minimal_cone_files": 72769,
+      "minimal_cone_nonempty_loc": 10746749,
+      "minimal_cone_bfs_depth": 44,
+      "minimal_cone_overlap_riemann_649": 649,
+      "minimal_cone_size_rank": 9,
+      "audit_index": 13,
+      "mathematical_domain": "Existence & uniqueness up to isogeny of the conjectural global Langlands group L_F and global Weil group W_F, bijection between irreducible n-dim reps of L_F and cuspidal automorphic reps of GL_n(A_F), functorial lifts, and Strong Artin",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. Weil-Deligne Parameters, AllSums.Groups (inner LLC guard at L32674), Borel-Jacquet Compatibility & LanglandsGroupDefinitionsAgree",
+          "lines": "L37650",
+          "conjuncts": [
+            "WeilDeligneParameters (L23218)",
+            "AllSums.Groups (L32671-L32674): existence of compact Langlands Datum D, OverField D k bijection (cuspidal <-> irreducible, operations, base change, induction, Hecke characters) + inner LLC-guarded Families rec D sigma n",
+            "AllSums.BorelJacquetCompatibility (L33113-L33117)",
+            "LanglandsGroupDefinitionsAgree (L23516): equivalence of Langlands and Datum formalizations"
+          ]
+        },
+        {
+          "group": "2. Global Weil Group & Langlands Group Uniqueness up to Same/Isogenous",
+          "lines": "L37650-L37652",
+          "conjuncts": [
+            "MainStatements2.Weil2.Free (L21547-L21556): existence & uniqueness of global Weil group",
+            "SectionsAndComplements.Close.Gr.Uniqueness (L33415-L33418)",
+            "Same / Isogenous uniqueness for any two IsModel Q Langlands groups L, L' (L37651-L37652)"
+          ]
+        },
+        {
+          "group": "3. Per-Number-Field K Equivalence, Corollaries, Foundations, Lifts, Extensions, Strong Artin & Weil2 (8 conjuncts)",
+          "lines": "L37652-L37656",
+          "conjuncts": [
+            "LanglandsGroupTheory.Represents Theta alpha <-> IsWeaklyAutomorphic alpha (L37653)",
+            "ModelCorollaries.Statement.{Claims K, NotEmpty K} (L17957, L17847)",
+            "MainStatements2.{Foundations K, Lifts K, Extension K E} (L19842, L19880)",
+            "Strong Artin: forall r : Artin K, exists! P, r.Gives P (L37655)",
+            "MainStatements2.{Group.OnGood Every K, Weil2.OnGood Every K} (L21154, L21558)"
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 23218,
+          "end_line": 23218,
+          "line_ref": "L23218",
+          "verbatim_excerpt": "def MainClauses.ArithmeticGeometry.WeilDeligneParameters : Prop := MainClauses.ArithmeticGeometry.GlobalCorrespondence ∧ MainClauses.ArithmeticGeometry.WeilDeligneForm"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 23516,
+          "end_line": 23516,
+          "line_ref": "L23516",
+          "verbatim_excerpt": "def MainClauses.ArithmeticGeometry.LanglandsGroupDefinitionsAgree : Prop := MainClauses.ArithmeticGeometry.Words ∧ MainClauses.ArithmeticGeometry.AutomorphicFormDictionary ∧ (∀ L, MainClauses.ArithmeticGeometry.Param.Comparison L) ∧ MainClauses.ArithmeticGeometry.Param.OneGroup"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 32671,
+          "end_line": 32674,
+          "line_ref": "L32671-L32674",
+          "verbatim_excerpt": "def Groups : Prop := (∃ D : Datum, D.IsLanglands ∧ GeneralLinearForms.Langlands.Compact D) ∧\n  (∀ (F : Type) [Field F] [NumberField F] (e : F →+* Qb), ∃ (k : Fld) (_ : NumberField k) (σ : k ≃+* F), (inc k).comp σ.symm.toRingHom = e) ∧\n  ∀ D : Datum, D.IsLanglands → GeneralLinearForms.Langlands.Compact D → ∀ (k : Fld) [NumberField k], OverField D k ∧\n    ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F] (σ : k ≃+* F) (n : ℕ), Families rec D σ n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 33113,
+          "end_line": 33117,
+          "line_ref": "L33113-L33117",
+          "verbatim_excerpt": "def MainClauses.ArithmeticGeometry.AllSums.BorelJacquetCompatibility : Prop := ∀ (F : Type) [Field F] [NumberField F],\n  (∀ n ≥ 1, (∀ φ : FormsOfAllRanks.Statement.Eigenform n F, ∃! π : AutomorphicRepresentation.Rep F n, π.IsUnitaryCuspidalWithSatake (FormsAsCovers.Statement.params φ)) ∧\n    ∀ π : AutomorphicRepresentation.Rep F n, π.Cuspidal → π.Unitary → ∃ φ : FormsOfAllRanks.Statement.Eigenform n F, π.HasSatakeFamily (FormsAsCovers.Statement.params φ)) ∧\n  ∀ α : GeneralLinearForms.SatakeSystemBackground.Sys F, GeneralLinearForms.LanglandsGroupStatements.IsWeaklyAutomorphic α ↔\n    ∃ (r : ℕ) (m : Fin r → ℕ) (π : ∀ i, AutomorphicRepresentation.Rep F (m i)) (a : Fin r → GeneralLinearForms.SatakeSystemBackground.Sys F), (∀ i, (π i).IsUnitaryCuspidalWithSatake (a i)) ∧ ∀ᶠ v in cofinite, α v = ∑ i, a i v"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 33415,
+          "end_line": 33418,
+          "line_ref": "L33415-L33418",
+          "verbatim_excerpt": "def Uniqueness : Prop := ∀ D : Datum, D.IsLanglands → (GeneralLinearForms.Langlands.Compact D ↔ Nonempty (Splitting D)) ∧\n  (∀ D' : Datum, D'.IsLanglands → ∀ (S : Splitting D) (S' : Splitting D'), Same S.Frobenius S'.Frobenius S.γ S'.γ ∧ Isogenous S.Frobenius S'.Frobenius S.γ S'.γ) ∧\n  ∀ 𝒲 : Candidate, 𝒲.IsWeil → ∀ (k : Fld) [NumberField k], ((∃ w : Grp D k →* WeilForm.Weil 𝒲 k, WeilForm.IsTied D w) ↔ ∃ ν : Grp D k → ℂ, IsNorm 1 ν) ∧\n    (GeneralLinearForms.Langlands.Compact D → ∃ w : Grp D k →* WeilForm.Weil 𝒲 k, WeilForm.IsTied D w ∧ Function.Surjective w)"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 21547,
+          "end_line": 21556,
+          "line_ref": "L21547-L21556",
+          "verbatim_excerpt": "structure Free : Prop where\n  adeles (E N : Type) [Field E] [NumberField E] [Field N] [NumberField N] (f : E →+* N) : ∃! A, Induces f A\n  product (E : Type) [Field E] [NumberField E] (x : (Ad E)ˣ) : modulus (QuotientGroup.mk x : IdeleClass E).out = modulus x\n  characters (E : Type) [Field E] [NumberField E] : (∀ χ : IdeleClass E →ₜ* Circle, ∃! π, IsCharacter χ π) ∧ ∀ π : CuspidalRep E, π.n = 1 → ∃! χ, IsCharacter χ π\n  existence : ∃ F : Candidate, F.IsWeil\n  unique (F F' : Candidate) : F.IsWeil → F'.IsWeil → ∃ θ : F.W ≃ₜ* F'.W, F.Keeps F' θ\n  places (F : Candidate) : F.IsWeil → (∀ (p : ℕ) [Fact p.Prime] (e : Qbar →+* PadicAlgCl p), ∃ l, F.AtPrime e l) ∧\n    ∀ e : Qbar →+* ℂ, ∃ l : WeilReal →ₜ* F.W, ∀ g, F.height (l g) = logNorm g ∧ ∀ x, e (F.gal (l g) x) = if phase g = 0 then conj (e x) else e x\n  law (F : Candidate) (K N : Type) [Field K] [NumberField K] [Field N] [NumberField N] [Algebra K N] [IsGalois K N] (i : N →+* Qbar) (Q) :\n    F.IsWeil → (∀ σ τ : Gal(N/K), σ * τ = τ * σ) → F.ArtinLaw K i Q"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 0,
+        "inner_def_clauses": 1,
+        "guarded": true,
+        "detail": "Zero outer top-level IsLocalLanglandsData guards, but 1-hop inside conjunct 2 (AllSums.Groups at L32674) the abstract-[NumberField F] clause Families rec D sigma n is guarded by IsLocalLanglandsData a eps rec; all other 14 conjuncts and OverField D k are unguarded."
+      },
+      "scope_caveats": [
+        "Because the global Langlands group L_F is itself an open conjectural object with no canonical Mathlib definition, the theorem inherently relies on the author's custom axiomatizations (LocalLanglandsTheory.Datum, MainStatements2.Langlands, GaussianFoundations cover groups) plus 353 transitive custom defs.",
+        "Inner IsLocalLanglandsData guard at L32674 inside AllSums.Groups.",
+        "Note: LanglandsGroupDefinitionsAgree (L23516) and Gr.Uniqueness (L33415) explicitly prove internal coherence and uniqueness up to isogeny across the different custom Langlands-group models."
+      ],
+      "verdict": "faithful_to_stated_abstraction",
+      "verdict_rationale": "Coherently formalizes Langlands's conjectural global Langlands group and its bijection between irreducible representations and cuspidal automorphic forms (including Weil group, Artin reciprocity, functorial lifts, and isogeny uniqueness), but necessarily depends on custom axiomatizations of L_F (Datum / Langlands / Gaussian cover groups) plus an inner LLC guard at L32674."
+    },
+    {
+      "theorem": "Results.purity_and_riemann_hypothesis",
+      "short_name": "purity_and_riemann_hypothesis",
+      "challenge_lines": "L37643-L37645",
+      "challenge_start_line": 37643,
+      "challenge_end_line": 37645,
+      "verbatim_signature": "theorem purity_and_riemann_hypothesis : MainClauses.IntegralRep.Main ∧ FontaineMazurTheory.HasseWeilWithTrueFactors ∧\n    (∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], MainClauses.ArithmeticGeometry.Field.PureRepresentations ε rec F) ∧ (MainClauses.ArithmeticGeometry.FunctionalEquation ∧ MainClauses.ArithmeticGeometry.Purity.Result) ∧\n    ∀ (k : CharactersWithLocalConditions.Fld) [NumberField k], MainClauses.ArithmeticGeometry.Dict.AdicRepresentations k := sorry",
+      "direct_custom_defs_v10": 8,
+      "transitive_custom_defs_v10": 350,
+      "minimal_cone_files": 72478,
+      "minimal_cone_nonempty_loc": 10722560,
+      "minimal_cone_bfs_depth": 46,
+      "minimal_cone_overlap_riemann_649": 649,
+      "minimal_cone_size_rank": 8,
+      "audit_index": 14,
+      "mathematical_domain": "Purity of Frobenius weights, meromorphic continuation, functional equation, and Grand Riemann Hypothesis for integral, arithmetic, and pure geometric l-adic Galois representations over number fields",
+      "top_level_conjunct_groups": [
+        {
+          "group": "1. MainClauses.IntegralRep.Main (unconditional, arbitrary [NumberField K])",
+          "lines": "L37643 (def L18669-L18678)",
+          "conjuncts": [
+            "Basics, Purity (L18569-L18570), Riemann (L18591-L18592: critical-line zeros s.re = (W+1)/2 + prime-sum O(x^{(W+1)/2} log^2 x)), RiemannForPieces, FunctionalEquation (L18655-L18657: unique completed xi with xi(s)=eta*conj(xi(w+1-conj s)) & xi(s)=0 -> s.re=(w+1)/2), MeromorphicContinuation, Coefficients."
+          ]
+        },
+        {
+          "group": "2. FontaineMazurTheory.HasseWeilWithTrueFactors (unconditional, pure-Mathlib-anchored)",
+          "lines": "L37643 (def L7688-L7724)",
+          "conjuncts": [
+            "For every continuous pure weight-w arithmetic l-adic rep rho over arbitrary [NumberField F]: true inertia-invariant local charpolys Q_p at all places p, bounded l-adic factors beta, Gamma factors mu, conductor N, exact Tate pole order m, root number |eps|=1, entire xi with Euler product for Re(s)>1, xi(s)=eps*conj(xi(1-conj s)), and GRH (xi s = 0 -> s.re = 1/2)."
+          ]
+        },
+        {
+          "group": "3. Field.PureRepresentations (outer IsLocalLanglandsData guard)",
+          "lines": "L37644 (def L24284-L24285)",
+          "conjuncts": [
+            "Guarded by IsLocalLanglandsData a eps rec: every pure geometric rho over abstract [NumberField F] has automorphic IsLFunction + IsGaloisSide + pure dual."
+          ]
+        },
+        {
+          "group": "4. FunctionalEquation ∧ Purity.Result (inner LLC guard in Purity.Result L31749)",
+          "lines": "L37644 (defs L22436-L22439, L31748-L31749)",
+          "conjuncts": [
+            "FunctionalEquation (L22436, unguarded): PureFunctionalEquation & SemisimpleFunctionalEquation with GRH zero confinement",
+            "Purity.Result (L31748-L31749): unguarded Criterion F & Unramified F + inner LLC-guarded PureSystems / Systems / Pieces"
+          ]
+        },
+        {
+          "group": "5. Dict.AdicRepresentations (unconditional over Fld)",
+          "lines": "L37645 (def L22607-L22609)",
+          "conjuncts": [
+            "Equivalence between MainStatements2.Arithmetic and IsGeometric plus shifted Satake matching."
+          ]
+        }
+      ],
+      "key_predicate_definitions": [
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 7688,
+          "end_line": 7724,
+          "line_ref": "L7688-L7724",
+          "verbatim_excerpt": "def HasseWeilWithTrueFactors : Prop :=\n  ∀ (F E : Type) [Field F] [NumberField F] [Field E] [NumberField E] (ℓ : ℕ) [Fact ℓ.Prime]\n    (j : E →+* PadicAlgCl ℓ) (ι : PadicAlgCl ℓ →+* ℂ) (w r : ℕ)\n    (ρ : Gal(AlgebraicClosure F/F) →* GL (Fin r) (PadicAlgCl ℓ))\n    (S : Finset (HeightOneSpectrum (𝓞 F))) (P : HeightOneSpectrum (𝓞 F) → E[X]),\n    Continuous ρ →\n    (∀ 𝔭 ∉ S, ∀ 𝔓 : Ideal (𝓞 (AlgebraicClosure F)), 𝔓.IsMaximal → 𝔓.LiesOver 𝔭.asIdeal →\n      (∀ σ ∈ 𝔓.inertia Gal(AlgebraicClosure F/F), ρ σ = 1) ∧\n      ∀ σ : Gal(AlgebraicClosure F/F),\n        (∀ x : 𝓞 (AlgebraicClosure F), σ • x - x ^ Ideal.absNorm 𝔭.asIdeal ∈ 𝔓) →\n        (ρ σ⁻¹).val.charpoly = (P 𝔭).map j) →\n    (∀ 𝔭 ∉ S, ∀ n, IsIntegral ℤ ((P 𝔭).coeff n)) →\n    (∀ 𝔭 ∉ S, ∀ e : E →+* ℂ, ∀ α ∈ ((P 𝔭).map e).roots,\n      ‖α‖ = (Ideal.absNorm 𝔭.asIdeal : ℝ) ^ ((w : ℝ) / 2)) →\n    ∃ (Q : HeightOneSpectrum (𝓞 F) → (PadicAlgCl ℓ)[X]) (β : Multiset ℂ) (μ : Multiset ℕ) (N m : ℕ) (ε : ℂ) (ξ : ℂ → ℂ),\n      (∀ (𝔭 : HeightOneSpectrum (𝓞 F)) (𝔓 : Ideal (𝓞 (AlgebraicClosure F))) (σ : Gal(AlgebraicClosure F/F)),\n        𝔓.IsMaximal → 𝔓.LiesOver 𝔭.asIdeal →\n        (∀ x : 𝓞 (AlgebraicClosure F), σ • x - x ^ Ideal.absNorm 𝔭.asIdeal ∈ 𝔓) →\n        HasCharpolyOn (ρ σ⁻¹).val (fixedVectors ρ (𝔓.inertia Gal(AlgebraicClosure F/F))) (Q 𝔭)) ∧\n      (β.card ≤ r * Module.finrank ℚ F ∧ ∀ α ∈ β, ‖α‖ ≤ 1) ∧\n      (μ.card = r * Module.finrank ℚ F ∧ ∀ k ∈ μ, k ≤ w + 2 ∧ k % 2 = w % 2) ∧ 0 < N ∧ ‖ε‖ = 1 ∧\n      Differentiable ℂ ξ ∧\n      (∀ s : ℂ, 1 < s.re → ∃ L : ℂ, HasProd\n        (fun 𝔭 : {𝔭 : HeightOneSpectrum (𝓞 F) // (ℓ : 𝓞 F) ∉ 𝔭.asIdeal} => (((Q 𝔭.1).map ι).roots.map fun α =>\n          (1 - α * (Ideal.absNorm 𝔭.1.asIdeal : ℂ) ^ (-((w : ℂ) / 2) - s))⁻¹).prod) L ∧\n        ξ s = (s * (s - 1)) ^ m * (N : ℂ) ^ (s / 2) * (μ.map fun k : ℕ => Complex.Gammaℝ (s + (k : ℂ) / 2)).prod *\n          (β.map fun α => (1 - α * (ℓ : ℂ) ^ (-s))⁻¹).prod * L) ∧\n      (∀ s : ℂ, ξ s = ε * conj (ξ (1 - conj s))) ∧\n      (∀ s : ℂ, ξ s = 0 → s.re = 1 / 2) ∧\n      (Odd w → m = 0) ∧\n      ∀ (k n : ℕ) (W : ℕ → Submodule (PadicAlgCl ℓ) (Fin r → PadicAlgCl ℓ)),\n        w = 2 * k → W 0 = ⊥ → W n = ⊤ →\n        (∀ i < n, Minimal (fun U => W i < U ∧ ∀ σ, ∀ v ∈ U, (ρ σ).val *ᵥ v ∈ U) (W (i + 1))) →\n        m = Set.ncard {i | i < n ∧ ∀ σ, ∀ v ∈ W (i + 1), (ρ σ).val *ᵥ v -\n          algebraMap ℤ_[ℓ] (PadicAlgCl ℓ)\n            (cyclotomicCharacter (AlgebraicClosure F) ℓ σ.toRingEquiv) ^ (-(k : ℤ)) • v ∈ W i}\n"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 18569,
+          "end_line": 18592,
+          "line_ref": "L18569-L18592",
+          "verbatim_excerpt": "def Purity (K : Type) [Field K] [NumberField K] (ℓ : ℕ) [Fact ℓ.Prime] : Prop :=\n  ∀ (n : ℕ) (ρ : Rep K ℓ n), ρ.IsIntegral → ∀ c : ρ.Series, ∃ w, IsPure c w\n\nstructure IsPartialLFunctionPoleCleared {d : ℕ} (U : Rep K ℓ d) (ι : PadicAlgCl ℓ →+* ℂ) (S : Set (Place K)) (W m : ℕ) (F : ℂ → ℂ) : Prop where\n  hasProd (s : ℂ) : (W : ℝ) / 2 + 1 < s.re → U.HasEulerProduct ι S s (F s / (s - (W / 2 : ℕ) - 1) ^ m)\n  holomorphic : DifferentiableOn ℂ F {s | (W : ℝ) / 2 < s.re}\n  riemann (s : ℂ) : (W : ℝ) / 2 < s.re → F s = 0 → s.re = ((W : ℝ) + 1) / 2\n  count : ∃ C : ℝ, ∀ (t : ℝ) (T : Finset ℝ), (∀ γ ∈ T, |γ - t| ≤ 1) →\n    ∑ γ ∈ T, (analyticOrderNatAt F (((W : ℂ) + 1) / 2 + γ * .I) : ℝ) ≤ C * Real.log (2 + |t|)\n  pole : Even W → F ((W / 2 : ℕ) + 1) ≠ 0\n\ndef HasMeromorphicLFunction {d : ℕ} (U : Rep K ℓ d) (ι : PadicAlgCl ℓ →+* ℂ) (S : Set (Place K)) (W : ℕ) : Prop :=\n  ∃ L : ℂ → ℂ, MeromorphicOn L {s | (W : ℝ) / 2 < s.re} ∧ (∃ σ₀ : ℝ, ∀ s : ℂ, σ₀ < s.re → U.HasEulerProduct ι S s (L s)) ∧\n    ∀ s : ℂ, (W : ℝ) / 2 < s.re → 0 < meromorphicOrderAt L s → s.re = ((W : ℝ) + 1) / 2\n\nstructure ObeysRiemann {n : ℕ} (ρ : Rep K ℓ n) (W m : ℕ) : Prop where\n  partialL (S) : ρ.IsOmitted ρ S → ∃ F, ∀ ι, IsPartialLFunctionPoleCleared ρ ι S W m F\n  primeSum : ∃ a : Place K → ℤ, (∀ v σ, ρ.IsGood v → IsFrobenius v σ → (ρ.mat σ).trace = a v) ∧\n    (fun x : ℝ => (∑ᶠ v ∈ {v | ρ.IsGood v ∧ (norm v : ℝ) ≤ x}, a v * Real.log (norm v)) - m * x ^ (W / 2 + 1 : ℕ) / ((W / 2 : ℕ) + 1))\n      =O[atTop] fun x => x ^ (((W : ℝ) + 1) / 2) * Real.log x ^ 2\n  anySet (S : Set (Place K)) : S.Finite → (∀ v, LiesOver v ℓ → v ∈ S) → ∀ ι, HasMeromorphicLFunction ρ ι S W\n\ndef Riemann (K : Type) [Field K] [NumberField K] (ℓ : ℕ) [Fact ℓ.Prime] : Prop :=\n  ∀ (n : ℕ) (ρ : Rep K ℓ n) (W : ℕ), IsLeast {θ : ℝ | ρ.HasExponent θ} ((W : ℝ) / 2) → ∀ c : ρ.Series, ObeysRiemann ρ W (c.count (W / 2))"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 18655,
+          "end_line": 18678,
+          "line_ref": "L18655-L18678",
+          "verbatim_excerpt": "def FunctionalEquation (K : Type) [Field K] [NumberField K] (ℓ : ℕ) [Fact ℓ.Prime] : Prop :=\n  ∀ (n d : ℕ) (ρ : Rep K ℓ n) (U : Rep K ℓ d) (w : ℕ), ρ.IsIntegral → U.IsPiece ρ w → ∀ (c : U.Series) (ι S), ρ.IsOmitted U S →\n    ∃ D ξ, IsUniqueCompletion U ι S w (c.count (w / 2)) D ξ\n\ndef MeromorphicContinuation (K : Type) [Field K] [NumberField K] (ℓ : ℕ) [Fact ℓ.Prime] : Prop :=\n  ∀ (n : ℕ) (ρ : Rep K ℓ n) (θ : ℝ), ρ.HasExponent θ → ∀ (ι S), ρ.IsOmitted ρ S →\n    ∃ L : ℂ → ℂ, MeromorphicOn L Set.univ ∧ ∀ s : ℂ, θ + 1 < s.re → ρ.HasEulerProduct ι S s (L s)\n\ndef Coefficients (K : Type) [Field K] [NumberField K] (ℓ : ℕ) [Fact ℓ.Prime] : Prop :=\n  ∀ (E : Type) [Field E] [NumberField E] (m : (E →+* PadicAlgCl ℓ) → ℕ) (r : ∀ μ, Rep K ℓ (m μ)) (a : Place K → 𝓞 E) (θ C : ℝ),\n    DensityOne {v | (∀ μ σ, IsFrobenius v σ → ((r μ).mat σ).trace = μ (a v)) ∧ ∀ τ : E →+* ℂ, ‖τ (a v)‖ ≤ C * (norm v : ℝ) ^ θ} →\n    ∀ (n : ℕ) (ρ : Rep K ℓ n), ρ.IsDirectSum r → ρ.HasExponent θ ∧\n      ∀ μ (d : ℕ) (U : Rep K ℓ d), U.IsConstituent (r μ) → U.IsConstituent ρ ∧ ∃ w, ρ.HasWeight U w ∧ U.IsPiece ρ w\n\nstructure Theorems (K : Type) [Field K] [NumberField K] (ℓ : ℕ) [Fact ℓ.Prime] : Prop where\n  basics : Basics K ℓ\n  purity : Purity K ℓ\n  riemann : Riemann K ℓ\n  riemannForPieces : RiemannForPieces K ℓ\n  functionalEquation : FunctionalEquation K ℓ\n  meromorphicContinuation : MeromorphicContinuation K ℓ\n  coefficients : Coefficients K ℓ\n\ndef Main : Prop := ∀ (K : Type) [Field K] [NumberField K] (ℓ : ℕ) [Fact ℓ.Prime], Theorems K ℓ"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 24284,
+          "end_line": 24285,
+          "line_ref": "L24284-L24285",
+          "verbatim_excerpt": "def PureRepresentations : Prop := ∀ (ℓ r : ℕ) [Fact ℓ.Prime] (ι : PadicAlgCl ℓ ≃+* ℂ) (ρ : Gal(AlgebraicClosure F/F) →* GL (Fin r) (PadicAlgCl ℓ)) (w : ℤ),\n  Geometric ρ → IsPure ι ρ w → (∃ ψ D m, IsLFunction ε rec w ψ D m ∧ IsGaloisSide rec w ψ D m ι ρ) ∧ Geometric (dual ρ) ∧ IsPure ι (dual ρ) (-w)"
+        },
+        {
+          "file": "external/gln/Challenge.lean",
+          "start_line": 31748,
+          "end_line": 31749,
+          "line_ref": "L31748-L31749",
+          "verbatim_excerpt": "def Result : Prop := (∀ (F : Type) [Field F] [NumberField F], Criterion F ∧ Unramified F) ∧\n  ∀ a ε rec, LocalCorrespondence.IsLocalLanglandsData a ε rec → ∀ (F : Type) [Field F] [NumberField F], PureSystems ε rec F ∧ Systems ε rec F ∧ Pieces ε rec F"
+        }
+      ],
+      "is_local_langlands_data_guard": {
+        "outer_top_level_clauses": 1,
+        "inner_def_clauses": 1,
+        "guarded": true,
+        "detail": "1 outer guard on conjunct 3 (Field.PureRepresentations L37644) + 1 inner guard inside Purity.Result (L31749 for PureSystems/Systems/Pieces). Conjuncts 1 (IntegralRep.Main), 2 (HasseWeilWithTrueFactors), 4a (FunctionalEquation), 4b-unconditional (Purity.{Criterion,Unramified}), and 5 (Dict.AdicRepresentations) are unguarded."
+      },
+      "scope_caveats": [
+        "Conjuncts 1 (IntegralRep.Main) and 2 (HasseWeilWithTrueFactors) are unconditional and directly express purity of Frobenius weights, functional equations, and critical-line GRH over arbitrary number fields.",
+        "In HasseWeilWithTrueFactors (L7707-L7714), local Euler factors at places above l are asserted existentially via a bounded multiset beta (||alpha|| <= 1) rather than explicitly equated to Fontaine's D_pst Frobenius charpoly (which is supplied via Purity.Result / FunctionalEquation).",
+        "Conjunct 3 (outer) and Purity.Result's PureSystems/Systems/Pieces (inner, L31749) carry IsLocalLanglandsData guards; 350 transitive custom defs overall."
+      ],
+      "verdict": "faithful_with_scope_caveat",
+      "verdict_rationale": "Unconditional conjuncts IntegralRep.Main and HasseWeilWithTrueFactors directly formalize Frobenius-weight purity, functional equations, and motivic/Galois GRH over arbitrary number fields; caveats are the existential l-adic local factors beta in HasseWeilWithTrueFactors, 1 outer + 1 inner IsLocalLanglandsData guards, and custom automorphic/LocalFactors interfaces in conjuncts 3-5."
+    }
+  ],
+  "shtukas_discrepancy_resolution": {
+    "theorem": "Results.shtukas_definition",
+    "short_name": "shtukas_definition",
+    "challenge_lines": "L37755",
+    "challenge_start_line": 37755,
+    "challenge_end_line": 37755,
+    "verbatim_signature": "theorem shtukas_definition : AbelianMotives.Shtukas ∧ ∀ B : AbelianMotives.Base, (type_of% (GaussianFoundations.Crossings.κ_spec B.R.curve)) ∧ B.R.curve.square.thin.NeBot := sorry",
+    "direct_custom_defs_v10": 2,
+    "transitive_custom_defs_v10": 119,
+    "minimal_cone_files": 5609,
+    "minimal_cone_nonempty_loc": 619496,
+    "minimal_cone_bfs_depth": 29,
+    "minimal_cone_overlap_riemann_649": 649,
+    "minimal_cone_size_rank": 5,
+    "discrepancy_summary": "GitHub Issue #179 classifies Results.shtukas_definition (L37755) as non_standard_requires_expert_review, whereas docs/gln_stratum3_audit.md inadvertently labeled it faithful_to_classical. Verbatim inspection of Challenge.lean proves Issue #179's verdict is mathematically accurate and supersedes docs/gln_stratum3_audit.md.",
+    "recommended_canonical_verdict": "non_standard_requires_expert_review",
+    "superseded_label": "faithful_to_classical (docs/gln_stratum3_audit.md)",
+    "is_local_langlands_data_guard": {
+      "outer_top_level_clauses": 0,
+      "inner_def_clauses": 0,
+      "guarded": false
+    },
+    "verbatim_evidence": [
+      {
+        "file": "external/gln/Challenge.lean",
+        "start_line": 37755,
+        "end_line": 37755,
+        "line_ref": "L37755",
+        "verbatim_excerpt": "theorem shtukas_definition : AbelianMotives.Shtukas ∧ ∀ B : AbelianMotives.Base, (type_of% (GaussianFoundations.Crossings.κ_spec B.R.curve)) ∧ B.R.curve.square.thin.NeBot := sorry"
+      },
+      {
+        "file": "external/gln/Challenge.lean",
+        "start_line": 37222,
+        "end_line": 37223,
+        "line_ref": "L37222-L37223",
+        "verbatim_excerpt": "def Shtukas : Prop := ∃ (_ : NoisesExist) (B : Base) (S : ModelOverPrimes.Sites B.zones.D) (W : HeightedPlaceSystem), Nonempty (W.In S) ∧\n  Scaling.TheoremC W ∧ Statement.RepresentationHasShtuka W ∧ LangTheoremOverIntegers W ∧ ∀ m : Positive.Motive, m.IsPositive W"
+      },
+      {
+        "file": "external/gln/Challenge.lean",
+        "start_line": 28909,
+        "end_line": 28929,
+        "line_ref": "L28909-L28929",
+        "verbatim_excerpt": "structure Base where\n  L₀ : Lin\n  [baseModelZero : World L₀]\n  [sheaves₀ : Sheaves L₀]\n  [places₀ : Places L₀]\n  Θ : Integers.Theta L₀\n  F : Motives.Frobenii Θ.primes\n  ground : SlidingFunctions.Ground Θ F\n  spread : Motives.GaloisCurveConstruction.Spread Θ Θ.primes\n  Z : Flow\n  E : SlidingFunctions.Extension Θ F Z\n  packets : SlidingFunctions.HasPackets (ground.tower E)\n  L : Lin\n  [world : World L]\n  [sheaves : Sheaves L]\n  [places : Places L]\n  R : Integers.Realisation E.toCover L\n  zones : Zones L\n  mx : Mx zones\n  tied : Tied zones R.curve E.galois\n"
+      },
+      {
+        "file": "external/gln/Challenge.lean",
+        "start_line": 28377,
+        "end_line": 28378,
+        "line_ref": "L28377-L28378",
+        "verbatim_excerpt": "class NoisesExist : Prop where\n  nonempty {I : Index} {S : I → System} (φ : Fibre I S) : Nonempty (Noises φ)"
+      },
+      {
+        "file": "external/gln/Challenge.lean",
+        "start_line": 28665,
+        "end_line": 28690,
+        "line_ref": "L28665-L28690",
+        "verbatim_excerpt": "structure ShtukaOf (θ : ℝ) (tr : Spanned ρ →ₗ[ℤ_[ℓ]] ℤ_[ℓ]) (Z : ℝ → W.Boxes ℤ_[ℓ] (Spanned ρ)) (I : Index)\n    (s : I → ℝ) : Prop where\n  low : W.LowLattice (Z ∘ s) s\n  scale (m : I → ℝ) (n t : I → ℕ) : I.HasSize m 0 → I.Modulus n → t ≤ n →\n    (W.generic I).Same (fun i => Z (m i * s i) (n i) (t i)) fun i => Z (s i) (n i) (t i)\n  value (ω F) (Δ : I → ℝ) : FrobAt W ρ ω F → (W.fibre I ω Δ).IsLattice (Z ∘ s)\n  frobenius (ω F) (j : I → ℕ) : FrobAt W ρ ω F →\n    let s' i := (W.char (ω i) : ℝ) ^ j i * s i\n    let conj g := LinearMap.mulLeftRight ℤ_[ℓ] (matrixOf ρ g, matrixOf ρ g⁻¹)\n    (W.fibre I ω s).Bdd (Z ∘ s') (Z ∘ s) (fun i => conj (F i ^ j i)) 0 ∧\n    (W.fibre I ω s).Bdd (Z ∘ s) (Z ∘ s') (fun i => conj (F i ^ j i)⁻¹) 0\n  short : AtPrimes W ρ I fun a ω F => (W.fibre I ω s).Vec (Z ∘ s) (fun i => matrixOf ρ (F i)) (θ * a)\n  unique (Y : I → W.Boxes ℤ_[ℓ] (Spanned ρ)) : W.LowLattice Y s →\n    AtPrimes W ρ I (fun a ω F => (W.fibre I ω s).Vec Y (fun i => matrixOf ρ (F i)) (θ * a)) →\n    ∀ n t : I → ℕ, I.Modulus n → t ≤ n → (W.generic I).Same (fun i => Z (s i) (n i) (t i)) fun i => Y i (n i) (t i)\n  algebra : AtPrimes W ρ I fun _ ω _ => let φ := W.fibre I ω s\n    φ.Vec (Z ∘ s) 1 0 ∧ (∀ x y a b, φ.Vec (Z ∘ s) x a → φ.Vec (Z ∘ s) y b → φ.Vec (Z ∘ s) (x * y) (a + b)) ∧\n    ∀ x a, φ.Vec (Z ∘ s) x a ↔ φ.Bdd (Z ∘ s) (fun _ => W.β ℤ_[ℓ]) (fun i => tr ∘ₗ .mulRight ℤ_[ℓ] (x i)) a\n\ndef RepresentationHasShtuka : Prop := ∀ (ℓ : ℕ) [Fact ℓ.Prime] (K : Type) [Field K] [NumberField K] (V : Type) [AddCommGroup V]\n    [Module ℚ_[ℓ] V] [Module ℤ_[ℓ] V] [IsScalarTower ℤ_[ℓ] ℚ_[ℓ] V] [FiniteDimensional ℚ_[ℓ] V] [Nontrivial V]\n    (ρ : Representation ℚ_[ℓ] (NumberFieldGaloisGroup K) V) (C θ : ℝ), IsNumberFieldGaloisRepresentation ρ → ρ.IsSemisimpleRepresentation → 0 ≤ θ →\n  (∀ᶠ u : Place K in cofinite, ∀ σ, IsFrobeniusAt u σ → SmallTrace (ρ σ) (C * (ResidueFieldSize u : ℝ) ^ θ)) →\n  ∃ (tr : Spanned ρ →ₗ[ℤ_[ℓ]] ℤ_[ℓ]) (Z : ℝ → W.Boxes ℤ_[ℓ] (Spanned ρ)), (∀ x, tr x = LinearMap.trace ℚ_[ℓ] V x.1) ∧\n    ∀ (I : Index) (s : I → ℝ), (∀ i, 0 < s i) → ShtukaOf W ρ θ tr Z I s\n"
+      },
+      {
+        "file": "external/gln/Challenge.lean",
+        "start_line": 28702,
+        "end_line": 28710,
+        "line_ref": "L28702-L28710",
+        "verbatim_excerpt": "def LangTheoremOverIntegers [NoisesExist] (W : HeightedPlaceSystem) : Prop :=\n  ∀ (I : Index) (R O Q : Type) [CommRing R] [Adic R] [Ring O] [Algebra R O] [AddCommGroup Q] [Module R Q]\n    [Module.Free R Q] [Module.Finite R Q] (V : I → GalRep R O) (tr) (g : I → O →ₗ[R] Q) (ω : I → W.Place),\n    Shtuka.Small V tr → GoodPlace W V ω → (∀ᶠ i in I.𝒰, Function.Surjective (g i)) →\n    (∀ᶠ i in I.𝒰, ∀ z, g i z = 0 → Commute ((V i).ρ (W.frob (ω i))) z) → (W.fibre I ω 0).Closed (Z W V 1) g →\n    (∀ T > 0, ∃ ν₀, ∀ n t ν, I.PowSize R n ν → ν₀ ≤ ν → t ≤ n → I.PowSize R t T →\n      ∀ s : I → ℝ, (∀ i, 1 ≤ s i) → (∀ᶠ i in I.𝒰, s i ≤ W.char (ω i)) →\n      (W.fibre I ω 0).partMod (Z W V s) g n t = (W.fibre I ω 0).partMod (Z W V 1) g n t) →\n    ∃ (k : ℕ) (x : Fin k → I → O) (τ : Fin k → ℝ), ∀ T, (W.fibre I ω 0).Spans (Z W V 1) g x τ T"
+      },
+      {
+        "file": "external/gln/Challenge.lean",
+        "start_line": 16966,
+        "end_line": 16980,
+        "line_ref": "L16966-L16980",
+        "verbatim_excerpt": "structure IsLimit (v : L.Place) (κ : Measure Z) : Prop where\n  radon : Zeros.RadonOn {1}ᶜ κ\n  bounded {B C} : Zeros.Within univ B → Zeros.Within (tsupport B)ᶜ C → ∃ a, c.crossTail B C v a = 0\n  tendsto {P} : Zeros.Within {1}ᶜ P → Tendsto (fun α => c.crossLen α P v / mass α) c.square.thin (𝓝 (∫ z, P z ∂κ))\n\nstructure IsLocal (v : L.Place) (κ : Measure Z) : Prop extends c.IsLimit v κ where\n  len {B C} : Zeros.Within univ B → Zeros.Within (tsupport B)ᶜ C → c.crossLen B C v = ∫ z, (∫ σ, Z.exp σ * B σ * C (σ * z)) ∂κ\n  support {z} : z ≠ 1 → (z ∈ κ.support ↔ z ∈ c.stab v)\n  inv : κ.map (·⁻¹) = κ.withDensity fun z => .ofReal (Z.exp z)⁻¹\n  vanishes {B P C} : Zeros.Within univ B → Zeros.Within {1}ᶜ P → IsOpenProfile C →\n    (∀ x ∈ tsupport B, ∀ y ∈ tsupport P, c.Below (C (x * y)) (B x) (P y / Z.exp x)) → c.Vanishes C B v (∫ z, P z ∂κ)\n\ndef κ : L.Place → Measure Z := Classical.epsilon fun κ => Measurable κ ∧ (∀ v, Zeros.RadonOn {1}ᶜ (κ v)) ∧ ∀ᵐ v, c.IsLocal v (κ v)\n\ndef ord (p : Nat.Primes) (v : L.Place) : ℝ := (c.κ v).real (Z.pos ⁻¹' {Real.log p}) / Real.log p"
+      },
+      {
+        "file": "external/gln/Challenge.lean",
+        "start_line": 17008,
+        "end_line": 17008,
+        "line_ref": "L17008",
+        "verbatim_excerpt": "theorem κ_spec : Measurable c.κ ∧ (∀ v, RadonOn {1}ᶜ (c.κ v)) ∧ ∀ᵐ v, c.IsLocal v (c.κ v) := sorry"
+      }
+    ],
+    "mathematical_proof_of_non_standard_status": [
+      "1. Bespoke characteristic-0 'shtukas over Spec Z' (not Drinfeld/Lafforgue moduli stacks): AbelianMotives.Shtukas (L37222-L37223) is an existential packaging over author-invented Gaussian-model / ultrafilter / probabilistic noise structures (NoisesExist L28377, AbelianMotives.Base L28909-L28929 bundling Lin/World/Sheaves/Places/Theta/SlidingFunctions/Realisation/Zones/Mx/Tied, ModelOverPrimes.Sites, HeightedPlaceSystem L27988, Scaling.TheoremC L28577, ShtukaOf ultrafilter boxes L28665-L28682, LangTheoremOverIntegers L28702, and Positive.Motive L28596). There is no classical algebraic-geometric definition of shtukas over Spec Z (unlike Drinfeld's moduli stack Sht_r^I over a curve X/F_q) to which this could be 'faithful_to_classical'.",
+      "2. Internal Classical.epsilon_spec crossing-measure conjunct: Conjunct 2 wraps type_of% (GaussianFoundations.Crossings.κ_spec B.R.curve) ∧ B.R.curve.square.thin.NeBot. Verbatim at L17008, κ_spec asserts Measurable c.κ ∧ (∀ v, RadonOn {1}ᶜ (c.κ v)) ∧ ∀ᵐ v, c.IsLocal v (c.κ v), where Curve.κ (L16978) is defined by Classical.epsilon over Curve.IsLocal (L16971-L16976: crossing-tail Radon kernel conditions crossTail, crossLen, c.square.thin, c.stab, GraphBoxes.ℓ). In the solution repo (GaussianModel/Foundations/Motives/Crossings/Measure.lean:228), κ_spec is literally Classical.epsilon_spec (exists_local c).",
+      "3. Structural parity with Results.points_are_zeros_definition: Just like points_are_zeros_definition (L37753, immediately above it in Results/Definitions.lean), shtukas_definition exposes and validates a new author-proposed Gaussian-model definition rather than a standard textbook conjecture (119 transitive custom defs). Therefore Issue #179's verdict non_standard_requires_expert_review is the only mathematically honest label."
+    ]
+  }
+}

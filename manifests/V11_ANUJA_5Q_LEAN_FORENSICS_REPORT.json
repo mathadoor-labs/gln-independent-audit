@@ -1,0 +1,640 @@
+{
+  "schema_version": "1.1.0",
+  "audit_id": "gln-v11-lean-forensics",
+  "target_file": "external/gln/Challenge.lean",
+  "target_sha256": "7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d",
+  "target_lines": 37779,
+  "lean_toolchain": "leanprover/lean4:v4.34.1",
+  "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "formal_certificate_file": "v1_1_synthesis/lean_forensics/ToGLAndEpsilonWitnessCert.lean",
+  "formal_certificate_theorems_proved": 14,
+  "formal_certificate_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "formal_certificate_sorry_count": 0,
+  "formal_certificate_native_decide_count": 0,
+  "Q1_hasse_weil_smooth_proper": {
+    "headline_lines": "L37692-L37697",
+    "inherited_by": [
+      "Results.riemannForMotives (L37732)",
+      "Results.automorphyOfMotives (L37734)"
+    ],
+    "top_level_conjuncts": [
+      {
+        "conjunct": 1,
+        "name": "MainClauses.ArithmeticGeometry.Field.HasseWeilSerre",
+        "lines": "L24290-L24291",
+        "domain": "IsVariety d f (L9620-L9622: smooth projective)",
+        "llc_guarded": true,
+        "covers_non_projective_smooth_proper": false,
+        "detail": "Full all-places Field.IsLFunctionOfCohomology (L24268-24278) + Field.IsWeilSystem (L24196-24214) including projective Hodge decomposition (hodge using X -> Space F n, L24275) and projective integral-model Lefschetz point-counting (model/trace using Y -> Space (O F) n, L24207-24214)."
+      },
+      {
+        "conjunct": 2,
+        "name": "MainClauses.ArithmeticGeometry.Projector.Result",
+        "lines": "L24450-L24453",
+        "domain": "IsVariety d f (smooth projective over k : Fld)",
+        "llc_guarded": false,
+        "covers_non_projective_smooth_proper": false,
+        "detail": "IsRecs rec', LocalConstantsAreDeligne, local/archimedean components, WeilCoh, and Projector.{Endomorphisms, Correspondences, Traces} over IsVariety."
+      },
+      {
+        "conjunct": 3,
+        "name": "Chow.MotiveResult ∧ Chow.TensorResult",
+        "lines": "L26068, L26430-L26434",
+        "domain": "MotiveResult: IsVariety; TensorResult: IsVariety AND ProperChow.Variety (IsSmoothProper!)",
+        "llc_guarded": false,
+        "covers_non_projective_smooth_proper": true,
+        "detail": "Chow.TensorResult (L26433) asserts IsMotiveOf (L26406-26416) embedding EVERY ProperChow.Variety k (L26188-26192: SmoothOfRelativeDimension d f and IsProper f, NO projectivity!) as a direct summand of a projective modification C.Y.motive E via ProperChow.Chart, AND IsReciprocity (L26418-26426) assigning every motive a unique automorphic tensor-product family A (h X) w : AutomorphicTensorProduct.Isob k with Projector.IsLFunction and Projector.IsGaloisSide at all places."
+      },
+      {
+        "conjunct": 4,
+        "name": "Proper.GoodReduction ∧ Complete.Result ∧ ProperChow.Result ∧ FiniteType.Whole",
+        "lines": "L26765-26767, L26884-26885, L26957-26959, L35320-35321",
+        "domain": "IsSmoothProper (L26086), IsProper, and IsSeparatedOfFiniteType (L26524)",
+        "llc_guarded": "Mixed: unconditional on k : Fld clauses (Proper.GoodReduction, Complete.Endomorphisms, ProperChow.{Motive,Motives,Endomorphisms}); IsLocalLanglandsData-guarded on arbitrary [NumberField F] clauses (Complete.{EndomorphismsOver,Twists,TateTwistSubquotients,GoodReduction}, ProperChow.EndomorphismsOver, FiniteType.{Result,IsotypicParts}).",
+        "covers_non_projective_smooth_proper": true,
+        "sub_conjuncts": {
+          "Proper.GoodReduction (L26765-26767)": "Unconditional (no LLC guard) over k : Fld for ALL IsSmoothProper d f: Betti numbers + IsLFunctionOutside (HasGoodReduction d f) (L26760-26763), giving A : AutomorphicTensorProduct.Isob k, Proper.IsLFunction (L26685-26694) with automorphic D.linv = localLFactorInv A and D.eps = localEpsilonFactor A at ALL places (including bad places v in S), monic Z[X] Euler factors of weight <= i at all places, functional equation, analytic continuation, and purity/Satake/unramified/crystalline outside finite bad set S (where v in S -> not G v, hence every smooth-proper good-reduction place satisfies v notin S!).",
+          "Complete.Result (L26884-26885)": "Covers ALL IsSmoothProper d f: Complete.Endomorphisms (L26788, periodic endomorphisms -> Projector.IsAutomorphicMotive, unconditional), Complete.Traces (L26796), and under IsLocalLanglandsData for arbitrary [NumberField F]: Complete.EndomorphismsOver (L26836, periodic -> Rest.Proj.IsAutomorphicMotive), Complete.Twists (L26858, H^i(X)(m) automorphy + functional equation), Complete.TateTwistSubquotients (L26865), and Complete.GoodReduction (L26872-26882, independently traced by @itzikgolo on #235: yields Proper.IsLFunctionOverField L26724-26735 -> Field.IsLFunction.isobaric L24242 -> cuspidal automorphy).",
+          "ProperChow.Result (L26957-26959)": "Covers ALL IsSmoothProper d f: ProperChow.Motive (L26920: projective modification Chart X with down o up = id), ProperChow.Motives (L26939: arbitrary correspondence idempotents -> IsAutomorphicMotive), ProperChow.Endomorphisms (L26945) & ProperChow.EndomorphismsOver (L26951) REMOVING the IsPeriodic restriction of Complete.Endomorphisms!",
+          "FiniteType.Whole (L35320-35321)": "Covers ALL IsSeparatedOfFiniteType (WeightFiltration L35204, Constituents L35213, Nagata Compactifications L35245, EquivariantCompactifications L35293) and ALL IsProper schemes (Traces L35300, IsotypicParts L35308 -> decomposition into IsMotivicCuspForm L35182, each cuspidal automorphic and occurring in some smooth projective IsVariety)."
+        }
+      },
+      {
+        "conjunct": 5,
+        "name": "Base-change preservation of IsVariety to Qb",
+        "lines": "L37696-L37697",
+        "domain": "IsVariety d f",
+        "llc_guarded": false,
+        "covers_non_projective_smooth_proper": false,
+        "detail": "Pullback of smooth projective IsVariety d f from k : Fld to Qb preserves IsVariety d."
+      }
+    ],
+    "definitive_verdict": "NUANCED TWO-PART VERDICT (crediting both @Anuja-Khatri and @itzikgolo): (a) @Anuja-Khatri is 100% correct about Conjunct 1 alone (Field.HasseWeilSerre L24290): it quantifies strictly over IsVariety d f (smooth projective). (b) However, the theorem Results.hasse_weil_smooth_proper as a whole (and hence riemannForMotives L37732 and automorphyOfMotives L37734) DOES genuinely assert automorphy, all-place automorphic L-functions, functional equations, and motivic reciprocity for ALL non-projective smooth proper schemes (e.g. Hironaka 3-folds) via Conjunct 3 (Chow.TensorResult -> IsMotiveOf on ProperChow.Variety) and Conjunct 4 (Proper.GoodReduction L26765, Complete.{Endomorphisms,EndomorphismsOver,Twists,TateTwistSubquotients,GoodReduction} L26788-26885, ProperChow.{Motive,Motives,Endomorphisms,EndomorphismsOver} L26920-26959), and motivic cusp-form decomposition for arbitrary proper/separated-finite-type schemes via FiniteType.Whole (L35320). (c) Exact remaining projective-only omissions for non-projective IsSmoothProper: Proper.IsLFunctionOverField (L26724-26735) omits Field.IsLFunctionOfCohomology.hodge (L24275, which embeds X -> Space F n) and Field.IsWeilSystem.{model,count,trace} (L24205-24214, projective integral-model Lefschetz point-counting over finite fields); Complete.Endomorphisms restricts to IsPeriodic endomorphisms (lifted in ProperChow.Endomorphisms); and arbitrary-[NumberField F] clauses inside Complete.Result / ProperChow.Result / FiniteType.Whole are guarded by IsLocalLanglandsData (non-vacuous via Results.words)."
+  },
+  "Q2_IsLocalLanglandsData_pairing": {
+    "total_results_headlines": 29,
+    "direct_guarded_headlines_count": 12,
+    "direct_guarded_clauses_count": 15,
+    "direct_guarded_headlines": [
+      {
+        "theorem": "Results.words",
+        "lines": "L37621-L37625",
+        "direct_IsLocalLanglandsData_clauses": 2,
+        "asserts_LocalCorrespondence_LLC": true,
+        "one_hop_guarded_defs": [
+          {
+            "def": "MainClauses.ArithmeticGeometry.Existence",
+            "decl_line": 27568
+          },
+          {
+            "def": "MainClauses.ArithmeticGeometry.FlathDecomposition.Result",
+            "decl_line": 30884
+          }
+        ],
+        "is_type_of_alias_inheriting_guard": false
+      },
+      {
+        "theorem": "Results.ramanujan_selberg",
+        "lines": "L37630-L37632",
+        "direct_IsLocalLanglandsData_clauses": 1,
+        "asserts_LocalCorrespondence_LLC": false,
+        "one_hop_guarded_defs": [],
+        "is_type_of_alias_inheriting_guard": false
+      },
+      {
+        "theorem": "Results.riemann_hypothesis_standard_and_pairs",
+        "lines": "L37634-L37637",
+        "direct_IsLocalLanglandsData_clauses": 1,
+        "asserts_LocalCorrespondence_LLC": false,
+        "one_hop_guarded_defs": [
+          {
+            "def": "SectionsAndComplements.Close.Gu.Products",
+            "decl_line": 33538
+          }
+        ],
+        "is_type_of_alias_inheriting_guard": false
+      },
+      {
+        "theorem": "Results.base_change_induction_strong_artin",
+        "lines": "L37639-L37641",
+        "direct_IsLocalLanglandsData_clauses": 2,
+        "asserts_LocalCorrespondence_LLC": false,
+        "one_hop_guarded_defs": [
+          {
+            "def": "SectionsAndComplements.Close.Gu.Descents",
+            "decl_line": 33536
+          }
+        ],
+        "is_type_of_alias_inheriting_guard": false
+      },
+      {
+        "theorem": "Results.purity_and_riemann_hypothesis",
+        "lines": "L37643-L37645",
+        "direct_IsLocalLanglandsData_clauses": 1,
+        "asserts_LocalCorrespondence_LLC": false,
+        "one_hop_guarded_defs": [
+          {
+            "def": "MainClauses.ArithmeticGeometry.Purity.Result",
+            "decl_line": 31748
+          }
+        ],
+        "is_type_of_alias_inheriting_guard": false
+      },
+      {
+        "theorem": "Results.galois_to_automorphic",
+        "lines": "L37661-L37662",
+        "direct_IsLocalLanglandsData_clauses": 1,
+        "asserts_LocalCorrespondence_LLC": false,
+        "one_hop_guarded_defs": [],
+        "is_type_of_alias_inheriting_guard": false
+      },
+      {
+        "theorem": "Results.riemann_hypothesis_automorphic_and_sato_tate",
+        "lines": "L37664-L37670",
+        "direct_IsLocalLanglandsData_clauses": 2,
+        "asserts_LocalCorrespondence_LLC": false,
+        "one_hop_guarded_defs": [
+          {
+            "def": "SectionsAndComplements.Close.Gr.Result",
+            "decl_line": 33099
+          }
+        ],
+        "is_type_of_alias_inheriting_guard": false
+      },
+      {
+        "theorem": "Results.automorphic_to_galois",
+        "lines": "L37672-L37675",
+        "direct_IsLocalLanglandsData_clauses": 1,
+        "asserts_LocalCorrespondence_LLC": false,
+        "one_hop_guarded_defs": [
+          {
+            "def": "MainClauses.ArithmeticGeometry.Place.Result",
+            "decl_line": 32025
+          },
+          {
+            "def": "SectionsAndComplements.Close.Gs.Result",
+            "decl_line": 33809
+          }
+        ],
+        "is_type_of_alias_inheriting_guard": false
+      },
+      {
+        "theorem": "Results.arithmetic_representations_de_rham",
+        "lines": "L37677-L37679",
+        "direct_IsLocalLanglandsData_clauses": 1,
+        "asserts_LocalCorrespondence_LLC": false,
+        "one_hop_guarded_defs": [],
+        "is_type_of_alias_inheriting_guard": false
+      },
+      {
+        "theorem": "Results.artin_type_implies_artin",
+        "lines": "L37684-L37684",
+        "direct_IsLocalLanglandsData_clauses": 1,
+        "asserts_LocalCorrespondence_LLC": false,
+        "one_hop_guarded_defs": [],
+        "is_type_of_alias_inheriting_guard": false
+      },
+      {
+        "theorem": "Results.weights_zero_one_iff_abelian_varieties",
+        "lines": "L37686-L37690",
+        "direct_IsLocalLanglandsData_clauses": 1,
+        "asserts_LocalCorrespondence_LLC": false,
+        "one_hop_guarded_defs": [],
+        "is_type_of_alias_inheriting_guard": false
+      },
+      {
+        "theorem": "Results.hasse_weil_smooth_proper",
+        "lines": "L37692-L37697",
+        "direct_IsLocalLanglandsData_clauses": 1,
+        "asserts_LocalCorrespondence_LLC": false,
+        "one_hop_guarded_defs": [
+          {
+            "def": "MainClauses.ArithmeticGeometry.Complete.Result",
+            "decl_line": 26884
+          },
+          {
+            "def": "MainClauses.ArithmeticGeometry.ProperChow.Result",
+            "decl_line": 26957
+          },
+          {
+            "def": "MainClauses.ArithmeticGeometry.FiniteType.Whole",
+            "decl_line": 35320
+          }
+        ],
+        "is_type_of_alias_inheriting_guard": false
+      }
+    ],
+    "one_hop_extra_non_alias_headlines": [
+      "Results.cusp_forms_equiv_irreducible_representations",
+      "Results.functoriality_all_representations"
+    ],
+    "one_hop_guarded_headlines_count": 9,
+    "two_hop_extra_non_alias_headlines": [
+      "Results.eigenvalue_one_quarter_implies_artin (via Congruence.Belongs L31055 -> Quarter/Tie)"
+    ],
+    "type_of_alias_headlines_inheriting_guards": [
+      "Results.ramanujan",
+      "Results.riemannForMotives",
+      "Results.automorphyOfMotives",
+      "Results.grandRiemann",
+      "Results.eigenvalueOneQuarter"
+    ],
+    "sole_headline_asserting_LLC": "Results.words (L37621 -> LocalCorrespondence.LLC L8289)",
+    "total_pre_results_guarded_defs": 19,
+    "logical_verdict": "As a combined verified repository (all 29 Results.* targets in comparator.json), every IsLocalLanglandsData-guarded clause is NON-VACUOUS via modus ponens with Results.words (L37621 -> LocalCorrespondence.LLC L8289, whose 3rd conjunct proves exists a eps r, IsLocalLanglandsData a eps r, plus Henniart uniqueness at L8291-8292). However, any standalone citation of the 11 other directly guarded headlines (especially Results.galois_to_automorphic L37661, whose ENTIRE body is guarded), the 3 additional 1-hop/2-hop guarded headlines (cusp_forms_equiv_irreducible_representations, functoriality_all_representations, eigenvalue_one_quarter_implies_artin), or the 5 type_of% alias headlines is logically conditional and must pair with Results.words."
+  },
+  "Q3_Classical_epsilon_55_audit": {
+    "catalog_file": "v1_1_synthesis/lean_forensics/V11_EPSILON_55_CATALOG.json",
+    "total_occurrences": 55,
+    "total_distinct_qualified_defs": 55,
+    "matched_anuja_csv_52": 52,
+    "reached_from_29_results_headlines": 54,
+    "missing_from_anuja_csv_52": [
+      {
+        "index": 32,
+        "eps_line": 6226,
+        "decl_line": 6226,
+        "qualified_name": "RamanujanSelberg.satR",
+        "reached_from_results_29": false,
+        "tier": "TIER_B_HYPOTHESIS_OR_AXIOM_GUARDED"
+      },
+      {
+        "index": 54,
+        "eps_line": 27841,
+        "decl_line": 27841,
+        "qualified_name": "ShtukaTheory.complete",
+        "reached_from_results_29": true,
+        "tier": "TIER_A_GUARANTEED_OR_PROVED_INHABITED"
+      },
+      {
+        "index": 55,
+        "eps_line": 28265,
+        "decl_line": 28265,
+        "qualified_name": "ShtukaTheory.GalRep.frame",
+        "reached_from_results_29": true,
+        "tier": "TIER_C_UNGUARDED_OR_SPEC_SENSITIVE"
+      }
+    ],
+    "tier_counts": {
+      "TIER_A_GUARANTEED_OR_PROVED_INHABITED": 13,
+      "TIER_B_HYPOTHESIS_OR_AXIOM_GUARDED": 38,
+      "TIER_C_UNGUARDED_OR_SPEC_SENSITIVE": 4
+    },
+    "tier_C_flagged_entries": [
+      {
+        "index": 37,
+        "eps_line": 17344,
+        "qualified_name": "GaussianFoundations.Motives.average",
+        "witness_guarantee_status": "UNASSERTED_SPEC_IN_CHALLENGE_LEAN",
+        "analysis": "GENUINE TIER_C FLAG: @[irreducible] Harder-Narasimhan slope maximizer via Classical.epsilon over Bdl X. Unlike Curve.κ (κ_spec L17008) or Flag.joint (joint_and L11997), NO theorem or structure field in Challenge.lean asserts that a maximizing Y : L.SubspaceFlag exists for (D, w, s, m) at weighted (L17449 -> Frobenius.avg L17451) or av (L28990 -> Zones.hn L28994). On degenerate inputs (e.g. s <= 0) witness existence fails; spec-sensitive if read standalone."
+      },
+      {
+        "index": 46,
+        "eps_line": 25801,
+        "qualified_name": "MainClauses.ArithmeticGeometry.Chow.oneInt",
+        "witness_guarantee_status": "DEFINING_PREDICATE_UNASSERTED_ONLY_UNIT_LAWS_STATED",
+        "analysis": "HONEST TIER_C SPEC-GAP: oneInt selects x in IntegralAdicCohomology l X 0 with forall n, level x n = DerivedArrowOver.id _. While Chow.Pushforward (L26028) and Chow.Laws (L26063) constrain Chow.one = rat (oneInt l X) as the left unit of adicCupProduct and preserved by pull f 0, NO clause in Challenge.lean directly asserts the defining level-compatibility predicate forall n, level (oneInt l X) n = DerivedArrowOver.id _."
+      },
+      {
+        "index": 53,
+        "eps_line": 27636,
+        "qualified_name": "ShtukaTheory.AlgebraicPrime.frob",
+        "witness_guarantee_status": "PARTIAL_DOMAIN_ARCHIMEDEAN_UNINHABITED_AND_NONUNIQUE",
+        "analysis": "HONEST TIER_C FLAG: v.IsFrob requires v.p.Prime (L27632), so on Archimedean places (v.p = 0, permitted by HeightedPlaceSystem.char_spec L27999), v.IsFrob is False and Preworld.frob (L27978) returns arbitrary junk. Every headline statement guards call sites with p.Prime / K.Good p / GoodPrime / Galois.window (L27710, L28299, L28564, L28616, L28651), where Frobenius lifts exist mathematically (unique only up to inertia), though Challenge.lean omits an explicit headline lemma stating forall v, v.p.Prime -> v.IsFrob v.frob."
+      },
+      {
+        "index": 55,
+        "eps_line": 28265,
+        "qualified_name": "ShtukaTheory.GalRep.frame",
+        "witness_guarantee_status": "PARTIAL_DOMAIN_ULTRAFILTER_AND_CHOICE_SENSITIVE",
+        "analysis": "MISSED BY ANUJA'S 52-ROW CSV YET REACHED BY Results.shtukas_definition (L37755 -> Motive.Fixed L28621 & LangTheoremOverIntegers L28706 -> Shtuka.Z L28302 -> GalRep.shtuka L28282 -> GalRep.tensor L28280 -> V.frame L28265)! Under Shtuka.Small.frame (L28297), exists g, (V i).IsFrame e g holds for I.U-almost-all i (making V.IsFrame V.expo nonempty by Nat.sInf_mem on that ultrafilter set, and unconditionally for constant Motive.V via L28602). Flagged TIER_C because (a) outside the ultrafilter set V.expo = sInf empty = 0 returns junk, and (b) minimal frames g are NOT unique, so V.frame depends on the chosen epsilon witness."
+      }
+    ],
+    "lean_proved_entries": [
+      {
+        "index": 4,
+        "eps_line": 294,
+        "qualified_name": "SymplecticTransfer.Jn",
+        "lean_cert_theorem": "GLNAuditV11.exists_Jn_witness"
+      },
+      {
+        "index": 8,
+        "eps_line": 907,
+        "qualified_name": "AutomorphicRepresentationsGL.centralCharacterNegOne",
+        "lean_cert_theorem": "GLNAuditV11.exists_centralCharacterNegOne_of_irred"
+      },
+      {
+        "index": 9,
+        "eps_line": 925,
+        "qualified_name": "AutomorphicRepresentationsGL.toGL",
+        "lean_cert_theorem": "GLNAuditV11.exists_toGL_tilde / exists_toGL_blk / exists_toGL_partialLongWeyl"
+      },
+      {
+        "index": 25,
+        "eps_line": 1641,
+        "qualified_name": "AutomorphicRepresentationsGL.Hecke.loc",
+        "lean_cert_theorem": "GLNAuditV11.exists_hecke_loc_witness"
+      },
+      {
+        "index": 54,
+        "eps_line": 27841,
+        "qualified_name": "ShtukaTheory.complete",
+        "lean_cert_theorem": "GLNAuditV11.exists_complete_chart_of_equipartition"
+      }
+    ]
+  },
+  "Q4_SymplecticTransfer_glMeas": {
+    "glMeas_line": 78,
+    "matrixMeasurableSpace_line": 935,
+    "attribute_minus_instance_glMeas_lines": [
+      1275,
+      7992,
+      15507,
+      19655,
+      20238
+    ],
+    "probe_transcript_file": "v1_1_synthesis/lean_forensics/V11_GLMEAS_LEAN_PROBE.txt",
+    "live_kernel_scan": {
+      "probe_mode": "full_file_37779_lines_live_lean_v4_34_1_kernel_elaboration",
+      "challenge_sha256": "7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d",
+      "exit_code": 0,
+      "total_elaborated_constants": 19401,
+      "uses_Units_instMeasurableSpace_count": 0,
+      "uses_Units_instMeasurableSpace": [],
+      "uses_SymplecticTransfer_glMeas_count": 1,
+      "uses_SymplecticTransfer_glMeas": [
+        "AutomorphicRepresentationsGL.intN"
+      ],
+      "uses_matrixMeasurableSpace_count": 1,
+      "uses_matrixMeasurableSpace": [
+        "AutomorphicRepresentationsGL.PsiJ"
+      ],
+      "uses_SymplecticTransfer_fvMeas_count": 2,
+      "uses_SymplecticTransfer_fvMeas": [
+        "AutomorphicRepresentationsGL.hat",
+        "SymplecticTransfer.integralVectorHaar"
+      ],
+      "uses_borel_count": 28,
+      "target_kernel_constants": {
+        "SymplecticTransfer.glMeas": [
+          "MeasurableSpace",
+          "borel"
+        ],
+        "SymplecticTransfer.normalizedHaar": [
+          "MeasurableSpace",
+          "MeasureTheory.Measure",
+          "SymplecticTransfer.normalizedHaar._proof_1",
+          "MeasureTheory.Measure.IsHaarMeasure",
+          "MeasureTheory.Measure.instFunLike"
+        ],
+        "SymplecticTransfer.normalizedAddHaar": [
+          "MeasurableSpace",
+          "MeasureTheory.Measure",
+          "SymplecticTransfer.normalizedHaar._proof_1",
+          "MeasureTheory.Measure.IsAddHaarMeasure",
+          "MeasureTheory.Measure.instFunLike"
+        ],
+        "AutomorphicRepresentationsGL.matrixMeasurableSpace": [
+          "MeasurableSpace",
+          "borel"
+        ],
+        "AutomorphicRepresentationsGL.intN": [
+          "MeasureTheory.integral",
+          "Subtype.instMeasurableSpace",
+          "SymplecticTransfer.glMeas",
+          "SymplecticTransfer.normalizedHaar"
+        ],
+        "AutomorphicRepresentationsGL.PsiJ": [
+          "AutomorphicRepresentationsGL.intN",
+          "MeasureTheory.integral",
+          "AutomorphicRepresentationsGL.matrixMeasurableSpace",
+          "SymplecticTransfer.normalizedAddHaar"
+        ],
+        "AutomorphicRepresentationsGL.PsiE": [
+          "AutomorphicRepresentationsGL.intN"
+        ],
+        "AutomorphicRepresentation.IsAut": [],
+        "AutomorphicRepresentation.HasVanishingConstantTerms": [
+          "MeasureTheory.Measure",
+          "RamanujanSelberg.instMeasurableSpaceForallBlkAd",
+          "MeasureTheory.Measure.IsAddHaarMeasure",
+          "MeasureTheory.IsAddFundamentalDomain",
+          "MeasureTheory.integral",
+          "MeasureTheory.Measure.restrict"
+        ],
+        "GeneralLinearForms.MainStatements₂.Spectrum.AlmostAll": [
+          "MeasureTheory.Measure",
+          "GeneralLinearForms.MainStatements₂.Spectrum.borelG",
+          "MeasureTheory.Measure.IsHaarMeasure",
+          "MeasureTheory.ae",
+          "MeasureTheory.Measure.instFunLike"
+        ],
+        "GeneralLinearForms.MainStatements₂.Spectrum.IsL2": [
+          "MeasureTheory.Measure",
+          "RamanujanSelberg.instMeasurableSpaceQuotientGSubgroupRationalTimesCentre",
+          "Measurable",
+          "GeneralLinearForms.MainStatements₂.Spectrum.borelG",
+          "MeasureTheory.lintegral"
+        ],
+        "QuaternionForms.Local.Fields.action": [
+          "PadicAlgCl",
+          "QuaternionForms.WeilGroup",
+          "QuaternionForms.WeilGroup.gal"
+        ],
+        "QuaternionForms.Local.Fields.smul": [
+          "PadicAlgCl",
+          "QuaternionForms.WeilGroup"
+        ]
+      },
+      "mathlib_d13f23b7_default_synthesis": {
+        "TopologicalSpace_GL_Fin_n_Real": "Units.instTopologicalSpaceUnits",
+        "TopologicalSpace_GL_Fin_n_adicCompletion": "Units.instTopologicalSpaceUnits",
+        "TopologicalSpace_GL_Fin_n_AdeleRing": "Units.instTopologicalSpaceUnits",
+        "MeasurableSpace_GL_Fin_n_Real": "Units.instMeasurableSpace",
+        "BorelSpace_GL_Fin_n_Real": "FAILED (no Mathlib instance)",
+        "MeasurableSpace_adicCompletion": "FAILED (no Mathlib instance)",
+        "MeasurableSpace_AdeleRing": "FAILED (no Mathlib instance)",
+        "MeasurableSpace_GL_Fin_n_adicCompletion": "FAILED (no Mathlib instance)",
+        "MeasurableSpace_GL_Fin_n_AdeleRing": "FAILED (no Mathlib instance)"
+      },
+      "section_scoping_semantics_verified": "attribute [-instance] inside section ... end is section-scoped in Lean v4.34.1 and auto-restores SymplecticTransfer.glMeas upon `end`."
+    },
+    "lean_proved_theorems": [
+      "GLNAuditV11.isInducing_units_val_GL",
+      "GLNAuditV11.borel_GL_eq_units_instMeasurableSpace",
+      "GLNAuditV11.glMeas_borelSpace"
+    ],
+    "mathematical_and_elaborator_verdict": "100% BENIGN AND CANONICAL (0 instance diamonds, 0 Units.instMeasurableSpace uses in Challenge.lean!). (1) Live Lean v4.34.1 probe on Mathlib @ d13f23b7 proves Mathlib has NO MeasurableSpace on v.adicCompletion F or AdeleRing (O F) F, and even on GL (Fin n) R Units.instMeasurableSpace lacks BorelSpace. (2) Live Lean v4.34.1 proves attribute [-instance] inside section ... end is section-scoped and auto-restores glMeas upon end; none of the 5 disabled sections (L1275, L7992, L15507, L19655, L20238) ever synthesize Units.instMeasurableSpace (L7992 and L20238 define local borel _ instances). (3) Formally proved in ToGLAndEpsilonWitnessCert.lean (borel_GL_eq_units_instMeasurableSpace) that for every second-countable topological field K with BorelSpace K (R, C, Fv F v), borel (GL (Fin n) K) = Units.instMeasurableSpace propositionally as sigma-algebras. (4) On GL (Fin n) (Ad F), Units.val is NOT even a topological embedding (adelic topology embeds into M_n(Ad) x M_n(Ad)^op via Units.instTopologicalSpaceUnits), so borel _ is the canonical Borel sigma-algebra of the locally compact topological group GL_n(Ad F)."
+  },
+  "Q5_Cover_Compl": {
+    "Completes_lines": "L29041-L29048",
+    "nonempty_completes_line": 29050,
+    "Compl_line": 29052,
+    "credit_itzikgolo": "On #235 (Dec 31 2026), @itzikgolo proved Cover.completion_unique: any two A B : Completes v admit a unique isometric order-isomorphism e : A.L ~=o B.L with e (A.of x) = B.of x and rk (e a) = rk a, explicitly leaving open whether downstream constructions use extra structure.",
+    "exhaustive_downstream_chain": [
+      "Hop 0: Cover.Compl (L29052-29064) exposes ONLY CompleteLattice, RankLattice, BoundedLatticeHom of, len_of.",
+      "Hop 1 (SOLE direct consumer): ShtukaTheory.Model.Shares.Lat (L29147-29151) and @[irreducible] Shares.sub (L29155-29159).",
+      "Hop 2 (SOLE 2-hop consumer): ShtukaTheory.ModelOverPrimes.Site.Red / Site.red (L29218-29220).",
+      "Hop 3 (SOLE terminal consumer): ShtukaTheory.HeightedPlaceSystem.In.red_eq (L29260): exists e : Flag.Map ((W.R w D).L Omega) ((site w).Red D), Flag.Map.IsEmb e and forall X, e ((W.red w D).sub X) = (site w).red D (sub X).",
+      "Hop 4 (Headline): AbelianMotives.Shtukas (L37222) -> Results.shtukas_definition (L37755)."
+    ],
+    "lean_cert_theorem": "GLNAuditV11.cover_compl_red_eq_transport",
+    "verdict": "OPEN QUESTION CLOSED WITH FORMAL LEAN v4.34.1 PROOF (0 sorry, 0 native_decide). Zero downstream constructions in Challenge.lean inspect anything beyond (CompleteLattice, RankLattice.rk, of), and cover_compl_red_eq_transport formally proves that the sole terminal proposition HeightedPlaceSystem.In.red_eq (L29260) is logically equivalent (<->) under any rank-preserving order-isomorphism phi : A.L ~=o B.L intertwining A.of and B.of. No Results.* headline can depend on arbitrary choice inside Cover.Compl."
+  },
+  "Reading_Notes_1_2_3": {
+    "note_1_shadowed_bare_names": {
+      "anuja_reached_subset_count": 397,
+      "anuja_reached_subset_overlaps": 650,
+      "full_challenge_non_instance_stats": {
+        "distinct_leaf_bare_names_all_challenge": 3550,
+        "shadowed_leaf_bare_names_all_challenge": 694,
+        "total_extra_shadowed_occurrences_all_challenge": 1371,
+        "top_10_shadowed_names": [
+          {
+            "bare_name": "Result",
+            "count": 26
+          },
+          {
+            "bare_name": "act",
+            "count": 18
+          },
+          {
+            "bare_name": "map",
+            "count": 12
+          },
+          {
+            "bare_name": "IsFrobenius",
+            "count": 11
+          },
+          {
+            "bare_name": "Laws",
+            "count": 10
+          },
+          {
+            "bare_name": "IsLift",
+            "count": 9
+          },
+          {
+            "bare_name": "IsParameter",
+            "count": 9
+          },
+          {
+            "bare_name": "Lifts",
+            "count": 9
+          },
+          {
+            "bare_name": "Rep",
+            "count": 9
+          },
+          {
+            "bare_name": "Iso",
+            "count": 8
+          }
+        ]
+      },
+      "explanation": "Anuja's 397 shadowed bare names (650 overlaps) are measured over the 3,416 declarations reached from the 29 Results.* headlines; across all 37,779 lines (all non-instance decls) there are 694 shadowed leaf bare names. In Lean's kernel, namespaces completely disambiguate every declaration; shadowing affects only flat text-based grep/parsing."
+    },
+    "note_2_attribute_minus_instance": {
+      "exact_line_count": 916,
+      "distinct_disabled_instances": 42,
+      "total_disabled_instance_tokens": 1995,
+      "glMeas_disabled_lines": [
+        1275,
+        7992,
+        15507,
+        19655,
+        20238
+      ],
+      "top_10_disabled_instances": [
+        {
+          "instance": "instCommRingAdicCompletion",
+          "count": 204
+        },
+        {
+          "instance": "instSemiringAdicCompletion",
+          "count": 204
+        },
+        {
+          "instance": "instFieldAdicCompletion",
+          "count": 204
+        },
+        {
+          "instance": "instCommSemiringAdicCompletion",
+          "count": 204
+        },
+        {
+          "instance": "instValuedAdicCompletionWithZeroMultiplicativeInt",
+          "count": 204
+        },
+        {
+          "instance": "GeneralLinearForms.RamanujanBridge.ofRing",
+          "count": 203
+        },
+        {
+          "instance": "GeneralLinearForms.CompletedLFunctionComparison.ofGroup",
+          "count": 186
+        },
+        {
+          "instance": "GeneralLinearForms.RamanujanBridge.Ops.toMul",
+          "count": 93
+        },
+        {
+          "instance": "GeneralLinearForms.CompletedLFunctionComparison.Grp.toMul",
+          "count": 89
+        },
+        {
+          "instance": "GeneralLinearForms.RamanujanBridge.Ops.toAdd",
+          "count": 73
+        }
+      ],
+      "explanation": "Exact match with #235 (916 lines across 42 distinct instances). Generated by the single-file flattener at section; new_file boundaries to restore per-file instance isolation. Verified live in Lean v4.34.1 that attribute [-instance] inside section ... end is section-scoped and auto-restores upon end."
+    },
+    "note_3_hygiene_false_K_W": {
+      "hygiene_false_declarations": [
+        {
+          "line": 18091,
+          "text": "set_option hygiene false in scoped notation \"𝕂\" => PadicAlgCl p"
+        },
+        {
+          "line": 18093,
+          "text": "set_option hygiene false in scoped notation \"𝕎\" => WeilGroup p"
+        }
+      ],
+      "K_occurrences_all_file": [
+        {
+          "line": 18091,
+          "text": "set_option hygiene false in scoped notation \"𝕂\" => PadicAlgCl p"
+        },
+        {
+          "line": 18112,
+          "text": "instance action : MulSemiringAction 𝕎 𝕂 := .compHom _ gal"
+        },
+        {
+          "line": 18114,
+          "text": "instance (priority := high) smul : SMul 𝕎 𝕂 := action.toSMul"
+        }
+      ],
+      "W_occurrences_after_L18090_scoped_notation": [
+        {
+          "line": 18093,
+          "text": "set_option hygiene false in scoped notation \"𝕎\" => WeilGroup p"
+        },
+        {
+          "line": 18112,
+          "text": "instance action : MulSemiringAction 𝕎 𝕂 := .compHom _ gal"
+        },
+        {
+          "line": 18114,
+          "text": "instance (priority := high) smul : SMul 𝕎 𝕂 := action.toSMul"
+        }
+      ],
+      "W_occurrences_before_L18090_unrelated_WittVector_local_notation": 13,
+      "unintended_p_capture_count": 0,
+      "verdict": "100% BENIGN (0 unintended captures). Both hygiene-false scoped notations K => PadicAlgCl p (L18091) and W => WeilGroup p (L18093) are used on ONLY TWO lines in the entire 37,779-line file: L18112 (instance action : MulSemiringAction W K) and L18114 (instance smul : SMul W K), immediately following L18109 `variable {p : Nat} [hp : Fact p.Prime]`. Earlier W occurrences (L3034-3081, 13 lines) belong to an unrelated closed-section local notation `local notation \"W\" => WittVector p` without hygiene false."
+    }
+  }
+}
