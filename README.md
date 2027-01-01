@@ -1,46 +1,48 @@
-# Independent Audit of `constantterm/gln` (`v1.1.0`): Complete 29-Headline Statement-Faithfulness Closure, Three-Way Cross-Audit Reconciliation, Live Lean 4.34.1 Kernel Forensics, and 649-File RH Cone Certification
+# Independent Audit of `constantterm/gln` (`v1.2.0`): Complete 29-Headline Statement-Faithfulness Closure, Frame-Independence Verification, and Multi-Checker Certification of Seven Minimal Cones (1,129 Distinct Files)
 
 [![DOI (Concept — Always Latest)](https://zenodo.org/badge/DOI/10.5281/zenodo.25795464.svg)](https://doi.org/10.5281/zenodo.25795464)
 [![Zenodo v1.0.0](https://img.shields.io/badge/Zenodo%20v1.0.0-10.5281%2Fzenodo.25795465-blue.svg)](https://doi.org/10.5281/zenodo.25795465)
 [![PBOM Standard (Concept DOI)](https://img.shields.io/badge/PBOM%20Standard-10.5281%2Fzenodo.25561538-teal)](https://doi.org/10.5281/zenodo.25561538)
 [![PBOM v1.2.0 CI](https://img.shields.io/badge/PBOM-v1.2.0%20Draft%202020--12-blue)](schemas/pbom_schema_v1_2.json)
-[![Checkers: 7/7 PASS](https://img.shields.io/badge/Cone%20Checkers-7%2F7%20PASS%20(incl.%20con--ron%20%26%20nanoda)-brightgreen)](manifests/GLN_RIEMANN_MULTI_CHECKER_CERT.json)
+[![Checkers: 43/43 PASS](https://img.shields.io/badge/Seven%20Cones-43%2F43%20PASS%20(1%2C129%20Files)-brightgreen)](manifests/V12_GLN_6CONES_MULTI_CHECKER_CERT.json)
 [![Lean v4.34.1 Certs: 14/14](https://img.shields.io/badge/Lean%20v4.34.1%20Certs-14%2F14%200%20sorry-brightgreen)](lean_certs/ToGLAndEpsilonWitnessCert.lean)
 [![License: Apache-2.0 / CC-BY-4.0](https://img.shields.io/badge/License-Apache--2.0%20%2F%20CC--BY--4.0-green)](LICENSE)
 [![Third-Party Lean: 0](https://img.shields.io/badge/Third--Party%20.lean%20Files-0%20Redistributed-brightgreen)](ATTRIBUTION.md)
 
-> **Strict Three-Layer Attribution & Zero Third-Party Redistribution Notice:** This repository distributes **zero** third-party `.lean` source files from `constantterm/gln`, `AndrewVSutherland/alpoge-anon-claude`, or `lsernau/abc-lean` (`0 B` mutated upstream). All classical mathematics (Layer 1) and upstream Lean 4 formal proofs (Layer 2) belong strictly to their respective authors. The two standalone `.lean` files under [`lean_certs/`](lean_certs/) (`ToGLAndEpsilonWitnessCert.lean` and `glmeas_section_scoping_probe.lean`) are original Layer 3 Apache-2.0 verification certificates authored for this audit. This release complements concurrent verification work by Andrew V. Sutherland ([`math.mit.edu/~drew/gln/`](https://math.mit.edu/~drew/gln/)), `@LostInIntrospection` ([Issue #179](https://github.com/constantterm/gln/issues/179), [`lean4export-dag`](https://github.com/LostInIntrospection/lean4export-dag)), `@Anuja-Khatri` ([Issue #235](https://github.com/constantterm/gln/issues/235), [`consilience-gln-statement-map`](https://github.com/Anuja-Khatri/consilience-gln-statement-map)), and `@itzikgolo` (Issue #235 Dec 31 comments).
+> **Strict Three-Layer Attribution & Zero Third-Party Redistribution Notice:** This release kit distributes **zero** third-party `.lean` source files from `constantterm/gln`, `AndrewVSutherland/alpoge-anon-claude`, `lsernau/abc-lean`, or `Anuja-Khatri/consilience-gln-statement-map` (`0 B` mutated upstream). All classical mathematics (Layer 1) and upstream Lean 4 formal proofs / concurrent community audits (Layer 2) belong strictly to their respective authors. The two standalone `.lean` files under [`lean_certs/`](lean_certs/) (`ToGLAndEpsilonWitnessCert.lean` and `glmeas_section_scoping_probe.lean`) are original Layer 3 Apache-2.0 verification certificates authored for this audit.
 
 ---
 
-## What Is New in `v1.1.0` (Preserving All `v1.0.0` Measurements)
+## What Is New in `v1.2.0` (Preserving All `v1.0.0` and `v1.1.0` Measurements)
 
-1. **Upgraded LIFO / Unicode / `_root_.` & Polarity Analyzer + `29/29` Three-Way Cross-Reconciliation:**
-   - [`scripts/01_gln_statement_faithfulness_auditor_v1_1.py`](scripts/01_gln_statement_faithfulness_auditor_v1_1.py) tracks a true LIFO `namespace`/`section`/`noncomputable section`/`end` stack (`0` stack errors, depth `0`), Unicode identifiers (`160/160`), `_root_.` prefixes (`5/5`; `L11061` `class Smith` $\to$ `GaussianFoundations.Places.Smith`, `L11039` $\to$ `GaussianFoundations.Lin.Place`), and `deriving` instances: **`5,231 / 5,231` (`100.00%`)** declaration resolution (`5,202 + 29`) and **`521 / 521` (`100.00%`) `comparator.json` non-proof recall** (`518` explicit + `3` `deriving`).
-   - [`manifests/V11_THREE_WAY_RECONCILIATION_29.json`](manifests/V11_THREE_WAY_RECONCILIATION_29.json) aligns all `29` `Results.*` headlines across `mathadoor-labs` (`v1.0.0` $\to$ `v1.1.0`), `#179` (`@LostInIntrospection` Stage 2 DuckDB), and `#235` (`@Anuja-Khatri`): **`28/29`** exact direct-name match, **`29/29`** exact `IsLocalLanglandsData` guard match (`15 == 15`), and a proved two-sided methodological delta (implicit typeclass/dot-notation on `17/29` headlines vs. Lean 4's `Prop`-valued `structure` constructor barrier on `12/29` headlines).
+1. **Complete `6/6` Zero-RH-Overlap Compact Sub-Cones Certified (`1,129` Distinct Upstream Files, `43/43` Multi-Checker Passes):**
+   - [`manifests/V12_GLN_6CONES_MULTI_CHECKER_CERT.json`](manifests/V12_GLN_6CONES_MULTI_CHECKER_CERT.json) records full from-scratch CPU builds (Lean `v4.34.1`, pinned Mathlib `d13f23b7`, `0 MiB` GPU VRAM) and `6`-checker replay (`lean v4.34.1`, `leanchecker --from-export`, `leanchecker-paranoid`, Rust `nanoda_bin`, `con-leche --verified`, `con-ron --verified`) across all `6/6` zero-RH-overlap compact sub-cones:
+     - **Batch 1 (`4` pairwise-disjoint cones, PBOM `501255c1c2427bac`):** `HyperellipticCurve` (`9` files), `DualLieAlgebra` (`27` files), `PCurvature.GrothendieckKatz.Independence.Varieties` (`29` files), and `CoveringTowers.Exact.Example.Main` (`91` files) — `156` files, `20,520` LOC, `13` headline declarations, `24/24` PASS.
+     - **Batch 2 (`2` pairwise-disjoint cones, PBOM `b80f58b638374bb1`):** `ProPReciprocityLaw.Descent.Examples` (`141` files) and `CoveringTowers.Main` (`267` files) — `408` files, `55,944` LOC, `10` headline declarations, `12/12` PASS.
+     - **Transparent deduplication:** Deducting the sole two non-empty intersections (`78` shared between `CoveringTowers.Main` and `CoveringTowers.Exact.Example.Main` + `6` shared between `ProPReciprocityLaw.Descent.Examples` and `HyperellipticCurve` = `84` overlap files, `11,304` LOC) yields **`480` deduplicated unique zero-RH upstream files** (`65,160` LOC, `23` headline declarations, `36/36` PASS, `0` files overlapping the RH cone).
+     - **Grand Total (`7` Certified Cones):** Combined with the `649`-file RH cone (`7/7` PASS, `74,580` LOC, `5` certified targets), our independently kernel-certified upstream footprint reaches **`1,129` distinct upstream `.lean` files (`0.87%`), `139,740` LOC, `28` certified target declarations, and `43/43` multi-checker passes** — all strictly under standard axioms `{propext, Classical.choice, Quot.sound}` only.
 
-2. **Complete `29/29` Self-Contained Verbatim Statement-Fidelity Catalog & `8.68×` Bimodal Cone Map:**
-   - Building directly on `@LostInIntrospection`'s `15` verbatim headlines (`#179`, `0` overlap), [`manifests/V11_REMAINING14_VERBATIM_AUDIT.json`](manifests/V11_REMAINING14_VERBATIM_AUDIT.json) audits the remaining `14` `Results.*` headlines (`1` `faithful_to_classical` on `p_curvature_theorem`, `11` `faithful_with_scope_caveat` incl. `arthurForm` local unramified Arthur-parameter Ramanujan clarification, `2` `faithful_to_stated_abstraction`) and resolves the `Results.shtukas_definition` (`L37755`) discrepancy to `non_standard_requires_expert_review`. Table 4 of the monograph assembles the unified `29/29` canonical catalog (`14` `faithful_to_classical` + `11` `faithful_with_scope_caveat` + `3` `faithful_to_stated_abstraction` + `1` `non_standard_requires_expert_review` = `29`) with an explicit rubric-alignment note.
-   - [`manifests/V11_PER_HEADLINE_CONE_SIZES.json`](manifests/V11_PER_HEADLINE_CONE_SIZES.json) maps exact minimal cones for all `29` headlines: `6` Tier-1 headlines (`1,955–8,340` files; `Results.periodRings` at `8,340` files is the sole full headline with `0` overlap with the `649`-file RH cone) separated by an **`8.68×` cliff** from `23` Tier-2 headlines (`72,423–125,262` files).
+2. **Full Closure of All Four Tier-C `Classical.epsilon` Sites & Independent Audit of `frame_independence/` (`shtukas_all_frames`):**
+   - Verified all `5` upstream solution-file witness anchors located by A. Khatri (`@Anuja-Khatri`; full three-layer attribution in [`ATTRIBUTION.md`](ATTRIBUTION.md)) directly in `constantterm/gln@9924a353b78b`: `Degree.lean:85,91`, `Existence.lean:110`, `CupProductLimit.lean:49`, `Frobenius.lean:171`, and `GaloisLevels.lean:354`.
+   - [`manifests/FRAME_INDEPENDENCE_AUDIT.json`](manifests/FRAME_INDEPENDENCE_AUDIT.json) records our independent read-only audit of `Anuja-Khatri/consilience-gln-statement-map/tree/main/frame_independence` (commit `d7a33b66`, building on `@itzikgolo`'s `lang_iff_all_frames` route):
+     - **Locally re-verified from scratch (Lean `v4.34.1`, `-j 2`, `0 MiB` GPU VRAM):** All `133/133` transitive `gln` dependency modules (`17,932` LOC) + `FrameAudit.lean` (`0` errors, `0` warnings, `0/12` static bypass vectors), live `#print axioms` = `[propext, Classical.choice, Quot.sound]` on `ZAt_frame`, `isPositive_iff_all_frames`, and `lang_iff_all_frames`, and live `leanchecker FrameAudit` exit `0`.
+     - **Statically and upstream build-log audited (`FrameAuditHeadline.lean`, `5,609`-module closure):** Verified `0/12` static bypass hits, verbatim statement preservation against `Challenge.lean:37222-37223`, direct composition of our locally re-verified equivalences, and upstream `build.log` (`14534 jobs`, standard axioms only, `11,081`-constant compiled-term walk confirming all `5/5` uses of `GalRep.frame`).
 
-3. **Live `37,779`-Line Lean `v4.34.1` Kernel Forensics + `14/14` Zero-`sorry` Theorems Answering All 5 `#235` Questions & 3 Reading Notes:**
-   - [`lean_certs/ToGLAndEpsilonWitnessCert.lean`](lean_certs/ToGLAndEpsilonWitnessCert.lean): **`14/14` zero-`sorry`, zero-`native_decide` theorems** (standard axioms `{propext, Classical.choice, Quot.sound}` only) verified against pinned Mathlib `d13f23b7` (`PBOM_GLN_AUDIT_V1_1_v1_2.json`, `tree_sha256` `c99534efffbcaaed...`).
-   - Full-file live elaboration of all `37,779` lines (`19,401` kernel constants, [`manifests/V11_GLMEAS_LEAN_PROBE.txt`](manifests/V11_GLMEAS_LEAN_PROBE.txt)): **`0` uses of `Units.instMeasurableSpace` (`0` instance diamonds)**, `1` use of `SymplecticTransfer.glMeas` (`AutomorphicRepresentationsGL.intN`), section-scoped `attribute [-instance]` (`5` sites), and formal proof `borel_GL_eq_units_instMeasurableSpace`.
-   - **Q1 (`hasse_weil_smooth_proper`):** Credits `@Anuja-Khatri` (projective `HasseWeilSerre` `L24290`) and `@itzikgolo` (`Complete.GoodReduction`/`Proper.GoodReduction`), adds `Chow.TensorResult` (`L26430`), `ProperChow.Result` (`L26957`, removing `IsPeriodic`), and `FiniteType.Whole` (`L35320`), isolating the exact `2` projective-only omissions (`hodge` & integral-model Lefschetz counting).
-   - **Q2 (`IsLocalLanglandsData`):** `12` direct headlines (`15` clauses) + `2` 1-hop + `1` 2-hop + `5` `type_of%` aliases; sole existential witness `Results.words` $\to$ `LocalCorrespondence.LLC` (`L8289`).
-   - **Q3 (`55/55` `Classical.epsilon` catalog, [`manifests/V11_EPSILON_55_CATALOG.json`](manifests/V11_EPSILON_55_CATALOG.json)):** `54/55` reached (`ShtukaTheory.complete` `L27841` and `GalRep.frame` `L28265` reached by `shtukas_definition`; `satR` `L6226` unreached); `13` Tier A (`7` Lean-proved incl. all `3/3` `toGL` call sites & `centralCharacterNegOne` $c=\pm 1$), `38` Tier B, and `4` honest Tier C flags (`Motives.average`, `Chow.oneInt`, `AlgebraicPrime.frob`, `GalRep.frame`).
-   - **Q5 (`Cover.Compl` `L29052`):** Credits `@itzikgolo`'s `Cover.completion_unique` and proves `cover_compl_red_eq_transport` (`0 sorry`) over the unique 4-hop chain to `red_eq` (`L29260`).
-   - **Reading Notes 1–3:** Exact `916` `attribute [-instance]` / `42` instances (`1,995` removals), `429 + 87 = 516` `sorry`s, shadowed bare names (`397` reached / `694` full-file), and `𝕂`/`𝕎` `hygiene false` (`L18091, L18093`) proved `100%` benign (`2` lines `L18112, L18114`, `0` unintended captures).
+3. **Adelic Lusin–Souslin Borel Closure, `Results.words` Guard Narrowing, `#236` `public import` Reachability, and `stmt-v5` Reconciliation:**
+   - **Adelic Borel agreement (`SymplecticTransfer.glMeas`):** Records the Lusin–Souslin Polish-space closure (A. Khatri; Kechris Theorem 15.1) establishing `borel(GL_n(Ad F)) = Units.instMeasurableSpace` even where `Units.val` fails to be a topological embedding.
+   - **Guard scope refinement (`Results.words`):** Records the exact narrowing (A. Khatri) that `10` of the `11` other directly guarded headlines carry unguarded conjuncts, leaving `Results.galois_to_automorphic` as the sole headline depending on `Results.words` as a whole.
+   - **Chronological `55` count & `public import` reachability (`#236`):** Credits `@Impius-Lab` for first noting the raw `55` `Classical.epsilon` count and `"enable_nanoda": false`, while proving `Top8` (`Results.All`) transitively reaches `5,183/5,183` (`100.00%`) of `AbcConjecture/` (`154` cross-directory imports incl. Lean 4.34 `public import`, reaching `Effective.Main` in `15` hops) and `939/939` (`100.00%`) of `ZilberPink/` (`97` cross-directory imports).
+   - **Statement-layer `v5` reconciliation (`#179`):** Records reconciliation with `@LostInIntrospection`'s `gln-2e2c0bfdd88e-stmt-v5` (`13,861` declarations, `434,232` edges from the `246,247,412`-edge Stage 2 graph, `inductive -> ctor` links directly bridging the `Prop`-valued `structure` barrier, and `3,858/3,858` `comparator.json` roots incorporating `@CYBELYSIA`'s `19` extra challenge seeds).
 
-4. **Preserved `v1.0.0` Verified Baseline (`constantterm/gln@9924a353b78b`):**
-   - Complete `129,497`-file DAG (`100.00%` reachability, `16,369,610` non-empty LOC, `1` comment-only line, `0/12` static anti-cheat hits outside `Challenge.lean`), three-way git-blob lineage (`9/9` Lake pins & `4` exact blobs with `alpoge-anon-claude`), and `7/7` multi-checker certification of the `649`-file RH cone (`74,580` LOC, `1,410.66 MB` export, `118,226 = 118,222 + 4` decls, `con-ron --verified` `96.22s`, Rust `nanoda_bin` `136.89s`, PBOM `0e7907628efdf9c8...`).
+4. **Preserved `v1.0.0` + `v1.1.0` Verified Baseline:**
+   - `129,497`-file DAG (`100.00%` reachability, `16,369,610` LOC, `1` comment-only line, `0/12` static bypass hits), three-way git-blob lineage (`9/9` Lake pins, `4` exact blobs), `5,231/5,231` LIFO/Unicode/`_root_.` parser (`521/521` `comparator.json` non-proof recall), `29/29` unified verbatim statement-faithfulness catalog (`14 + 11 + 3 + 1 = 29`), live `37,779`-line Lean `v4.34.1` kernel scan (`19,401` constants, `0` `Units.instMeasurableSpace` uses), and `14/14` zero-`sorry` formal Lean `v4.34.1` theorems (`ToGLAndEpsilonWitnessCert.lean`).
 
 ---
 
 ## One-Command Independent Verification
 
 ```bash
-sha256sum -c SHA256SUMS.txt && python3 scripts/verify_v1_1_paper_numbers.py --require-cert
+sha256sum -c SHA256SUMS && python3 scripts/verify_v1_2_paper_numbers.py --require-cert
 ```
 
 ## Citation
@@ -48,13 +50,13 @@ sha256sum -c SHA256SUMS.txt && python3 scripts/verify_v1_1_paper_numbers.py --re
 Please cite the **Zenodo Concept DOI** (`10.5281/zenodo.25795464`), which always resolves to the latest version (see [`CITATION.cff`](./CITATION.cff)):
 
 ```bibtex
-@misc{aksoy2026glnaudit,
+@misc{aksoy2027glnaudit,
   author       = {Aksoy, Kas{\i}m Emre},
-  title        = {Independent Audit of constantterm/gln (v1.1.0): Complete 29-Headline Statement-Faithfulness Closure, Three-Way Cross-Audit Reconciliation, Live Lean 4.34.1 Kernel Forensics, and Multi-Checker Certification of Its 649-File Riemann Hypothesis Cone},
-  year         = {2026},
-  month        = dec,
+  title        = {Independent Audit of constantterm/gln (v1.2.0): Complete 29-Headline Statement-Faithfulness Closure, Frame-Independence Verification, and Multi-Checker Certification of Seven Minimal Cones (1,129 Distinct Files)},
+  year         = {2027},
+  month        = jan,
   publisher    = {Zenodo},
-  version      = {1.1.0},
+  version      = {1.2.0},
   doi          = {10.5281/zenodo.25795464},
   url          = {https://doi.org/10.5281/zenodo.25795464},
   note         = {Concept DOI (always resolves to latest release); Version 1.0.0 archival record: 10.5281/zenodo.25795465}

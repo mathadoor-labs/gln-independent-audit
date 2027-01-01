@@ -1,0 +1,576 @@
+{
+  "schema": "gln_v1_2_six_zero_rh_cones_cert_v1",
+  "upstream_repo": "constantterm/gln",
+  "upstream_commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "lean_toolchain": "leanprover/lean4:v4.34.1",
+  "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "gpu_vram_mib": 0,
+  "upstream_bytes_mutated": 0,
+  "batch_1_4cones": {
+    "cones_certified": 4,
+    "upstream_files": 156,
+    "nonempty_loc": 20520,
+    "certified_headline_decls": 13,
+    "exported_declarations_sum": 182398,
+    "checker_runs_passed": "24/24",
+    "pbom_file": "PBOM_B4_GLN_4CONES_v1_2.json",
+    "pbom_tree_sha256": "501255c1c2427bac7148dbbd9d6299a2fc4c1542a92e287f0c9bfdbe593d8c6b",
+    "wall_seconds": 2549.0
+  },
+  "batch_2_2cones": {
+    "cones_certified": 2,
+    "upstream_files": 408,
+    "nonempty_loc": 55944,
+    "certified_headline_decls": 10,
+    "exported_declarations_sum": 161806,
+    "checker_runs_passed": "12/12",
+    "pbom_file": "PBOM_B4_GLN_6CONES_EXT_v1_2.json",
+    "pbom_tree_sha256": "b80f58b638374bb1ce08f6d69419d94403712728f1225a9e2978bf5a29450908",
+    "wall_seconds": 1989.29
+  },
+  "combined_6cones_zero_rh": {
+    "cones_certified": 6,
+    "raw_sum_files": 564,
+    "overlap_files_deducted": 84,
+    "pairwise_nonzero_overlaps": {
+      "AnabelianGeometry.SectionConjecture.Examples.HyperellipticCurve \u2229 AnabelianGeometry.ProPReciprocityLaw.Descent.Examples": 6,
+      "AnabelianGeometry.CoveringTowers.Exact.Example.Main \u2229 AnabelianGeometry.CoveringTowers.Main": 78
+    },
+    "unique_upstream_files": 480,
+    "raw_sum_nonempty_loc": 76464,
+    "unique_nonempty_loc": 65160,
+    "overlap_nonempty_loc": 11304,
+    "certified_headline_decls": 23,
+    "exported_declarations_sum": 344204,
+    "export_mb_sum": 3149.68,
+    "lake_build_elapsed_sum_s": 882.82,
+    "checker_elapsed_sum_s": 2219.55,
+    "checker_runs_passed": "36/36",
+    "all_6_cones_6_of_6_pass": true,
+    "overlap_with_riemann_649_files": 0,
+    "axioms_union": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "standard_axioms_only": true
+  },
+  "grand_total_with_rh_649_cone": {
+    "cones_certified": 7,
+    "rh_cone_files": 649,
+    "rh_cone_nonempty_loc": 74580,
+    "rh_cone_certified_decls": 5,
+    "rh_cone_checkers_passed": "7/7",
+    "distinct_upstream_files": 1129,
+    "distinct_upstream_share_pct": 0.87,
+    "distinct_nonempty_loc": 139740,
+    "total_certified_decls": 28,
+    "total_multi_checker_passes": "43/43",
+    "standard_axioms_only": true
+  },
+  "subcones": [
+    {
+      "slug": "cone_01_hyperelliptic_curve",
+      "root_module": "AnabelianGeometry.SectionConjecture.Examples.HyperellipticCurve",
+      "parent_headline": "Results.section_conjecture_theorem",
+      "file_count": 9,
+      "nonempty_loc": 1328,
+      "bfs_max_depth": 5,
+      "overlap_with_riemann_649": 0,
+      "certified_declarations": [
+        "SectionsAndComplements.witness_exists_smooth_proper_curve_two_le_genus",
+        "SectionsAndComplements.witness",
+        "SectionsAndComplements.HyperellipticExample.two_le_genus_curve",
+        "SectionsAndComplements.HyperellipticExample.valuative"
+      ],
+      "certified_declarations_count": 4,
+      "lake_build_elapsed_s": 32.54,
+      "export": {
+        "export_file": "cone_01_hyperelliptic_curve.ndjson",
+        "export_mb": 453.7,
+        "declarations_exported": 49995,
+        "non_quot_declarations_exported": 49991,
+        "quot_declarations_exported": 4,
+        "export_sha256": "ceff023f531d7fbee8b6f22c27fc0a63341896c7b26acd681beaa0f3f67836a8"
+      },
+      "checkers_passed": "6/6",
+      "axioms_observed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "standard_axioms_only": true,
+      "checkers": [
+        {
+          "checker": "lean4_v4_34_1",
+          "checker_family": "lean4-cpp",
+          "status": "PASS",
+          "elapsed_s": 2.55,
+          "peak_rss_mib": 6701.89,
+          "binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550"
+        },
+        {
+          "checker": "leanchecker_from_export",
+          "checker_family": "lean4-cpp-export",
+          "status": "PASS",
+          "elapsed_s": 85.1,
+          "peak_rss_mib": 817.12,
+          "binary_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+        },
+        {
+          "checker": "leanchecker_paranoid",
+          "checker_family": "lean4-cpp-paranoid",
+          "status": "PASS",
+          "elapsed_s": 101.78,
+          "peak_rss_mib": 887.35,
+          "binary_sha256": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6"
+        },
+        {
+          "checker": "nanoda_rust",
+          "checker_family": "rust-nanoda",
+          "status": "PASS",
+          "elapsed_s": 52.2,
+          "peak_rss_mib": 577.31,
+          "binary_sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8"
+        },
+        {
+          "checker": "con_leche_verified",
+          "checker_family": "formally-verified-con-leche",
+          "status": "PASS",
+          "elapsed_s": 42.98,
+          "peak_rss_mib": 740.5,
+          "binary_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193"
+        },
+        {
+          "checker": "con_ron_verified",
+          "checker_family": "formally-verified-con-ron",
+          "status": "PASS",
+          "elapsed_s": 54.57,
+          "peak_rss_mib": 1389.0,
+          "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef"
+        }
+      ],
+      "checker_elapsed_sum_s": 339.18,
+      "peak_rss_mib": 6701.89
+    },
+    {
+      "slug": "cone_02_dual_lie_algebra",
+      "root_module": "GaussianModel.ArthurParameters.DualGroup.DualLieAlgebra",
+      "parent_headline": "Results.arthurForm",
+      "file_count": 27,
+      "nonempty_loc": 3712,
+      "bfs_max_depth": 13,
+      "overlap_with_riemann_649": 0,
+      "certified_declarations": [
+        "ArthurParameters.DualLieAlgebra.exists_dual",
+        "ArthurParameters.DualLieAlgebra.exists_basis"
+      ],
+      "certified_declarations_count": 2,
+      "lake_build_elapsed_s": 57.88,
+      "export": {
+        "export_file": "cone_02_dual_lie_algebra.ndjson",
+        "export_mb": 179.31,
+        "declarations_exported": 29949,
+        "non_quot_declarations_exported": 29945,
+        "quot_declarations_exported": 4,
+        "export_sha256": "71b3666b4c427903c86ce7ed801b5f2ccea783dcea580859606236a935fbf6f5"
+      },
+      "checkers_passed": "6/6",
+      "axioms_observed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "standard_axioms_only": true,
+      "checkers": [
+        {
+          "checker": "lean4_v4_34_1",
+          "checker_family": "lean4-cpp",
+          "status": "PASS",
+          "elapsed_s": 2.69,
+          "peak_rss_mib": 6717.61,
+          "binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550"
+        },
+        {
+          "checker": "leanchecker_from_export",
+          "checker_family": "lean4-cpp-export",
+          "status": "PASS",
+          "elapsed_s": 16.99,
+          "peak_rss_mib": 426.11,
+          "binary_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+        },
+        {
+          "checker": "leanchecker_paranoid",
+          "checker_family": "lean4-cpp-paranoid",
+          "status": "PASS",
+          "elapsed_s": 20.77,
+          "peak_rss_mib": 404.18,
+          "binary_sha256": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6"
+        },
+        {
+          "checker": "nanoda_rust",
+          "checker_family": "rust-nanoda",
+          "status": "PASS",
+          "elapsed_s": 11.34,
+          "peak_rss_mib": 193.18,
+          "binary_sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8"
+        },
+        {
+          "checker": "con_leche_verified",
+          "checker_family": "formally-verified-con-leche",
+          "status": "PASS",
+          "elapsed_s": 13.78,
+          "peak_rss_mib": 282.66,
+          "binary_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193"
+        },
+        {
+          "checker": "con_ron_verified",
+          "checker_family": "formally-verified-con-ron",
+          "status": "PASS",
+          "elapsed_s": 19.39,
+          "peak_rss_mib": 601.97,
+          "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef"
+        }
+      ],
+      "checker_elapsed_sum_s": 84.96,
+      "peak_rss_mib": 6717.61
+    },
+    {
+      "slug": "cone_03_pcurvature_varieties",
+      "root_module": "PCurvature.GrothendieckKatz.Independence.Varieties",
+      "parent_headline": "Results.p_curvature_theorem",
+      "file_count": 29,
+      "nonempty_loc": 3844,
+      "bfs_max_depth": 5,
+      "overlap_with_riemann_649": 0,
+      "certified_declarations": [
+        "GrothendieckKatz.independenceOnVarieties",
+        "GrothendieckKatz.independenceOverFunctionFields",
+        "GrothendieckKatz.lieAlgebraIsSubspace"
+      ],
+      "certified_declarations_count": 3,
+      "lake_build_elapsed_s": 72.0,
+      "export": {
+        "export_file": "cone_03_pcurvature_varieties.ndjson",
+        "export_mb": 449.37,
+        "declarations_exported": 49873,
+        "non_quot_declarations_exported": 49869,
+        "quot_declarations_exported": 4,
+        "export_sha256": "ce581a6cc5a560cc9253dcbe3c35ab78e03efcf2c1b3c55a372c4bbf20ccfe15"
+      },
+      "checkers_passed": "6/6",
+      "axioms_observed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "standard_axioms_only": true,
+      "checkers": [
+        {
+          "checker": "lean4_v4_34_1",
+          "checker_family": "lean4-cpp",
+          "status": "PASS",
+          "elapsed_s": 2.69,
+          "peak_rss_mib": 6713.04,
+          "binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550"
+        },
+        {
+          "checker": "leanchecker_from_export",
+          "checker_family": "lean4-cpp-export",
+          "status": "PASS",
+          "elapsed_s": 113.99,
+          "peak_rss_mib": 814.14,
+          "binary_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+        },
+        {
+          "checker": "leanchecker_paranoid",
+          "checker_family": "lean4-cpp-paranoid",
+          "status": "PASS",
+          "elapsed_s": 122.57,
+          "peak_rss_mib": 885.58,
+          "binary_sha256": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6"
+        },
+        {
+          "checker": "nanoda_rust",
+          "checker_family": "rust-nanoda",
+          "status": "PASS",
+          "elapsed_s": 53.68,
+          "peak_rss_mib": 577.47,
+          "binary_sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8"
+        },
+        {
+          "checker": "con_leche_verified",
+          "checker_family": "formally-verified-con-leche",
+          "status": "PASS",
+          "elapsed_s": 41.05,
+          "peak_rss_mib": 744.38,
+          "binary_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193"
+        },
+        {
+          "checker": "con_ron_verified",
+          "checker_family": "formally-verified-con-ron",
+          "status": "PASS",
+          "elapsed_s": 53.84,
+          "peak_rss_mib": 1403.43,
+          "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef"
+        }
+      ],
+      "checker_elapsed_sum_s": 387.82,
+      "peak_rss_mib": 6713.04
+    },
+    {
+      "slug": "cone_04_covering_towers_example",
+      "root_module": "AnabelianGeometry.CoveringTowers.Exact.Example.Main",
+      "parent_headline": "Results.section_conjecture_theorem",
+      "file_count": 91,
+      "nonempty_loc": 11636,
+      "bfs_max_depth": 8,
+      "overlap_with_riemann_649": 0,
+      "certified_declarations": [
+        "MainClauses.AnabelianReciprocity.Tower.normalisationExampleTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.Exact.Example.exists_not_isOfFinOrder_multiplier",
+        "MainClauses.AnabelianReciprocity.Tower.Exact.Example.exists_surjective_conjugation",
+        "MainClauses.AnabelianReciprocity.Tower.Exact.Example.hasNonzeroWeights_family"
+      ],
+      "certified_declarations_count": 4,
+      "lake_build_elapsed_s": 181.74,
+      "export": {
+        "export_file": "cone_04_covering_towers_example.ndjson",
+        "export_mb": 396.96,
+        "declarations_exported": 52581,
+        "non_quot_declarations_exported": 52577,
+        "quot_declarations_exported": 4,
+        "export_sha256": "9696a4f9118f4a4fb1c7475355af68052aa6c94186e41640971fb6083c57c082"
+      },
+      "checkers_passed": "6/6",
+      "axioms_observed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "standard_axioms_only": true,
+      "checkers": [
+        {
+          "checker": "lean4_v4_34_1",
+          "checker_family": "lean4-cpp",
+          "status": "PASS",
+          "elapsed_s": 2.6,
+          "peak_rss_mib": 6763.48,
+          "binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550"
+        },
+        {
+          "checker": "leanchecker_from_export",
+          "checker_family": "lean4-cpp-export",
+          "status": "PASS",
+          "elapsed_s": 51.34,
+          "peak_rss_mib": 748.93,
+          "binary_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+        },
+        {
+          "checker": "leanchecker_paranoid",
+          "checker_family": "lean4-cpp-paranoid",
+          "status": "PASS",
+          "elapsed_s": 60.48,
+          "peak_rss_mib": 793.1,
+          "binary_sha256": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6"
+        },
+        {
+          "checker": "nanoda_rust",
+          "checker_family": "rust-nanoda",
+          "status": "PASS",
+          "elapsed_s": 36.12,
+          "peak_rss_mib": 530.7,
+          "binary_sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8"
+        },
+        {
+          "checker": "con_leche_verified",
+          "checker_family": "formally-verified-con-leche",
+          "status": "PASS",
+          "elapsed_s": 31.6,
+          "peak_rss_mib": 593.86,
+          "binary_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193"
+        },
+        {
+          "checker": "con_ron_verified",
+          "checker_family": "formally-verified-con-ron",
+          "status": "PASS",
+          "elapsed_s": 42.56,
+          "peak_rss_mib": 1219.83,
+          "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef"
+        }
+      ],
+      "checker_elapsed_sum_s": 224.7,
+      "peak_rss_mib": 6763.48
+    },
+    {
+      "slug": "cone_05_prop_descent_examples",
+      "root_module": "AnabelianGeometry.ProPReciprocityLaw.Descent.Examples",
+      "parent_headline": "Results.section_conjecture_theorem",
+      "file_count": 141,
+      "nonempty_loc": 21095,
+      "bfs_max_depth": 10,
+      "overlap_with_riemann_649": 0,
+      "certified_declarations": [
+        "MainClauses.AnabelianReciprocity.ProP.exists_isGeometric",
+        "MainClauses.AnabelianReciprocity.ProP.exists_not_isGeometric",
+        "MainClauses.AnabelianReciprocity.ProP.exists_isCurve",
+        "MainClauses.AnabelianReciprocity.ProP.exists_extension_of_curve",
+        "MainClauses.AnabelianReciprocity.ProP.directProduct_not_isGeometric"
+      ],
+      "certified_declarations_count": 5,
+      "lake_build_elapsed_s": 213.18,
+      "export": {
+        "export_file": "cone_05_prop_descent_examples.ndjson",
+        "export_mb": 806.26,
+        "declarations_exported": 82031,
+        "non_quot_declarations_exported": 82027,
+        "quot_declarations_exported": 4,
+        "export_sha256": "d1f5fab92f3eb0f6f7f4278c8141e1dcb92a2d9a99f1f635fe67ce3e08ae892d"
+      },
+      "checkers_passed": "6/6",
+      "axioms_observed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "standard_axioms_only": true,
+      "checkers": [
+        {
+          "checker": "lean4_v4_34_1",
+          "checker_family": "lean4-cpp",
+          "status": "PASS",
+          "elapsed_s": 2.94,
+          "peak_rss_mib": 6831.38,
+          "binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550"
+        },
+        {
+          "checker": "leanchecker_from_export",
+          "checker_family": "lean4-cpp-export",
+          "status": "PASS",
+          "elapsed_s": 166.19,
+          "peak_rss_mib": 1387.72,
+          "binary_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+        },
+        {
+          "checker": "leanchecker_paranoid",
+          "checker_family": "lean4-cpp-paranoid",
+          "status": "PASS",
+          "elapsed_s": 201.14,
+          "peak_rss_mib": 1563.35,
+          "binary_sha256": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6"
+        },
+        {
+          "checker": "nanoda_rust",
+          "checker_family": "rust-nanoda",
+          "status": "PASS",
+          "elapsed_s": 117.28,
+          "peak_rss_mib": 1044.21,
+          "binary_sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8"
+        },
+        {
+          "checker": "con_leche_verified",
+          "checker_family": "formally-verified-con-leche",
+          "status": "PASS",
+          "elapsed_s": 52.06,
+          "peak_rss_mib": 1228.16,
+          "binary_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193"
+        },
+        {
+          "checker": "con_ron_verified",
+          "checker_family": "formally-verified-con-ron",
+          "status": "PASS",
+          "elapsed_s": 82.84,
+          "peak_rss_mib": 2387.31,
+          "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef"
+        }
+      ],
+      "checker_elapsed_sum_s": 622.45,
+      "peak_rss_mib": 6831.38
+    },
+    {
+      "slug": "cone_06_covering_towers_main",
+      "root_module": "AnabelianGeometry.CoveringTowers.Main",
+      "parent_headline": "Results.section_conjecture_theorem",
+      "file_count": 267,
+      "nonempty_loc": 34849,
+      "bfs_max_depth": 10,
+      "overlap_with_riemann_649": 0,
+      "certified_declarations": [
+        "MainClauses.AnabelianReciprocity.Tower.metabelianTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.liftingTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.limitTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.outerActionTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.exampleTheorem"
+      ],
+      "certified_declarations_count": 5,
+      "lake_build_elapsed_s": 325.48,
+      "export": {
+        "export_file": "cone_06_covering_towers_main.ndjson",
+        "export_mb": 864.08,
+        "declarations_exported": 79775,
+        "non_quot_declarations_exported": 79771,
+        "quot_declarations_exported": 4,
+        "export_sha256": "305d2077ccfac2c54090af8aa8d6e289698169368bb1e59525129ae07e9d1b12"
+      },
+      "checkers_passed": "6/6",
+      "axioms_observed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "standard_axioms_only": true,
+      "checkers": [
+        {
+          "checker": "lean4_v4_34_1",
+          "checker_family": "lean4-cpp",
+          "status": "PASS",
+          "elapsed_s": 3.09,
+          "peak_rss_mib": 6902.09,
+          "binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550"
+        },
+        {
+          "checker": "leanchecker_from_export",
+          "checker_family": "lean4-cpp-export",
+          "status": "PASS",
+          "elapsed_s": 137.75,
+          "peak_rss_mib": 1456.38,
+          "binary_sha256": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+        },
+        {
+          "checker": "leanchecker_paranoid",
+          "checker_family": "lean4-cpp-paranoid",
+          "status": "PASS",
+          "elapsed_s": 169.08,
+          "peak_rss_mib": 1647.65,
+          "binary_sha256": "cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6"
+        },
+        {
+          "checker": "nanoda_rust",
+          "checker_family": "rust-nanoda",
+          "status": "PASS",
+          "elapsed_s": 105.0,
+          "peak_rss_mib": 1043.01,
+          "binary_sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8"
+        },
+        {
+          "checker": "con_leche_verified",
+          "checker_family": "formally-verified-con-leche",
+          "status": "PASS",
+          "elapsed_s": 57.19,
+          "peak_rss_mib": 1247.11,
+          "binary_sha256": "a6380d68b4fb364189821dd4692569c11536de0a1e3aaefea06028c0d67bb193"
+        },
+        {
+          "checker": "con_ron_verified",
+          "checker_family": "formally-verified-con-ron",
+          "status": "PASS",
+          "elapsed_s": 88.33,
+          "peak_rss_mib": 2399.22,
+          "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef"
+        }
+      ],
+      "checker_elapsed_sum_s": 560.44,
+      "peak_rss_mib": 6902.09
+    }
+  ]
+}

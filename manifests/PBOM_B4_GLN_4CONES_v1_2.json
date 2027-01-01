@@ -1,0 +1,287 @@
+{
+  "pbom_spec_version": "1.2.0",
+  "generated_utc": "2026-12-31T03:16:24Z",
+  "in_toto_predicate_type": "https://mathadoor-labs.github.io/schemas/pbom/v1.2",
+  "artifact": {
+    "name": "gln-b4-4-compact-zero-rh-cones",
+    "version": "1.0.0",
+    "description": "Formal proof package PBOM generated deterministically from cones.",
+    "doi": null,
+    "repository_url": null,
+    "swhid": null,
+    "privacy_redacted": false,
+    "root_modules": [
+      "AnabelianGeometry.SectionConjecture.Examples.HyperellipticCurve",
+      "GaussianModel.ArthurParameters.DualGroup.DualLieAlgebra",
+      "PCurvature.GrothendieckKatz.Independence.Varieties",
+      "AnabelianGeometry.CoveringTowers.Exact.Example.Main"
+    ],
+    "certified_declarations": [
+      "SectionsAndComplements.witness_exists_smooth_proper_curve_two_le_genus",
+      "SectionsAndComplements.witness",
+      "SectionsAndComplements.HyperellipticExample.two_le_genus_curve",
+      "SectionsAndComplements.HyperellipticExample.valuative",
+      "ArthurParameters.DualLieAlgebra.exists_dual",
+      "ArthurParameters.DualLieAlgebra.exists_basis",
+      "GrothendieckKatz.independenceOnVarieties",
+      "GrothendieckKatz.independenceOverFunctionFields",
+      "GrothendieckKatz.lieAlgebraIsSubspace",
+      "MainClauses.AnabelianReciprocity.Tower.normalisationExampleTheorem",
+      "MainClauses.AnabelianReciprocity.Tower.Exact.Example.exists_not_isOfFinOrder_multiplier",
+      "MainClauses.AnabelianReciprocity.Tower.Exact.Example.exists_surjective_conjugation",
+      "MainClauses.AnabelianReciprocity.Tower.Exact.Example.hasNonzeroWeights_family"
+    ],
+    "source_file_count": 160,
+    "nonempty_loc": 20554,
+    "max_dag_depth": 0,
+    "tree_sha256": "501255c1c2427bac7148dbbd9d6299a2fc4c1542a92e287f0c9bfdbe593d8c6b",
+    "canonicalization": {
+      "digest_algorithm": "SHA-256",
+      "path_separator": "/",
+      "path_unicode_normalization": "NFC",
+      "sort_order": "utf8_bytes_asc",
+      "line_endings": "LF",
+      "hex_case": "lowercase",
+      "symlinks_excluded": true,
+      "record_format": "path_utf8 || 0x00 || file_sha256_hex || 0x0A"
+    }
+  },
+  "toolchain": {
+    "prover": "lean4",
+    "version": "leanprover/lean4:v4.34.1",
+    "compiler_flags": [
+      "autoImplicit=false"
+    ],
+    "os_arch": "linux-x86_64"
+  },
+  "licensing": {
+    "layers": [
+      {
+        "scope": "Upstream Lean proof files (src/**/*.lean)",
+        "spdx_id": "Apache-2.0",
+        "copyright_holders": [
+          "Anonymous (constantterm/gln)"
+        ],
+        "notice_file": null,
+        "notes": "Upstream license terms and NOTICE preserved verbatim."
+      },
+      {
+        "scope": "PBOM manifest & verification wrappers (AuditCheck.lean, verify_all.sh, pbom.json)",
+        "spdx_id": "Apache-2.0",
+        "copyright_holders": [
+          "Kasım Emre Aksoy"
+        ],
+        "notice_file": null,
+        "notes": "Original extraction and verification tooling."
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "name": "mathlib",
+      "source_url": "https://github.com/leanprover-community/mathlib4",
+      "pinned_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "spdx_id": "Apache-2.0",
+      "inherited": false
+    },
+    {
+      "name": "plausible",
+      "source_url": "https://github.com/leanprover-community/plausible",
+      "pinned_rev": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "LeanSearchClient",
+      "source_url": "https://github.com/leanprover-community/LeanSearchClient",
+      "pinned_rev": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "importGraph",
+      "source_url": "https://github.com/leanprover-community/import-graph",
+      "pinned_rev": "e928b72544873815af278d38681b31c0293588e3",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "proofwidgets",
+      "source_url": "https://github.com/leanprover-community/ProofWidgets4",
+      "pinned_rev": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "aesop",
+      "source_url": "https://github.com/leanprover-community/aesop",
+      "pinned_rev": "355695d523e41d0554926416cba2a2b3544fbbc9",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "Qq",
+      "source_url": "https://github.com/leanprover-community/quote4",
+      "pinned_rev": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "batteries",
+      "source_url": "https://github.com/leanprover-community/batteries",
+      "pinned_rev": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "Cli",
+      "source_url": "https://github.com/leanprover/lean4-cli",
+      "pinned_rev": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+      "spdx_id": "MIT",
+      "inherited": true
+    }
+  ],
+  "verification": {
+    "kernel_checkers": [
+      {
+        "checker_name": "lean4-kernel",
+        "checker_family": "lean4-cpp+lean4-paranoid+rust-nanoda+verified-con-leche+verified-con-ron",
+        "checker_version": "leanprover/lean4:v4.34.1",
+        "checker_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+        "status": "PASS",
+        "axioms_observed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "standard_axioms_only": true,
+        "elapsed_seconds": 2549.0
+      }
+    ],
+    "static_anticheat": {
+      "sorry": 0,
+      "admit": 0,
+      "custom_axiom": 0,
+      "native_decide": 0,
+      "unsafe": 0,
+      "implemented_by": 0,
+      "extern": 0,
+      "debug_skip_kernel_tc": 0,
+      "csimp": 0,
+      "partial_def": 0,
+      "unsafe_cast": 0,
+      "add_decl_without_checking": 0,
+      "clean": true
+    },
+    "semantic_non_vacuity": {
+      "vacuous_prop_true": 0,
+      "vacuous_prop_false": 0,
+      "statement_audit_status": "CLEAN",
+      "scope_note": "Syntactic screening only; semantic faithfulness requires human or bridge-theorem statement review."
+    }
+  },
+  "contributors": {
+    "human_contributors": [
+      {
+        "name": "Kasım Emre Aksoy",
+        "orcid": "0009-0009-9200-5274",
+        "affiliation": "Independent Researcher, Istanbul, Türkiye",
+        "credit_roles": [
+          "Data curation",
+          "Software",
+          "Validation",
+          "Writing - original draft"
+        ]
+      }
+    ],
+    "automated_tools": [
+      {
+        "tool_name": "pbom_gen_v1_2.py",
+        "version_or_model": "1.2.0",
+        "role": "Deterministic cross-OS DAG hashing, SPDX layer inspection, static anti-cheat/vacuity screening, and optional three-layer lineage validation",
+        "deterministic": true
+      }
+    ]
+  },
+  "upstream_mathematical_lineage": {
+    "attribution_model": "three-layer-academic",
+    "no_priority_claim_statement": "This PBOM v1.2.0 manifest documents a scoped, read-only independent minimal-cone extraction and 6-checker multi-kernel verification of four zero-RH-overlap compact sub-cones of constantterm/gln@9924a353b78b. Zero mathematical priority or formalization authorship is claimed over Layer 1 classical mathematics or Layer 2 upstream Lean 4 formalizations.",
+    "citation_provenance_warning": "All Layer 1 bibliographic records below correspond to primary classical publications and verified Crossref DOIs (inherited from the audited v1.1 GLN lineage registry). Inline comments in upstream Lean files are not treated as authoritative bibliographic sources.",
+    "layer1_original_mathematics": [
+      {
+        "title": "Problems in the theory of automorphic forms",
+        "authors": [
+          "Robert P. Langlands"
+        ],
+        "year": 1970,
+        "doi": "10.1007/BFb0079065",
+        "publication_venue": "Lecture Notes in Mathematics 170, Springer",
+        "citation_verified_via": "Crossref DOI 10.1007/BFb0079065",
+        "role_in_proof": "Langlands dual group and dual Lie algebra foundations underlying Arthur parameter duality"
+      },
+      {
+        "title": "Nilpotent connections and the monodromy theorem: Applications of a result of Turrittin",
+        "authors": [
+          "Nicholas M. Katz"
+        ],
+        "year": 1970,
+        "doi": "10.1007/BF02684688",
+        "publication_venue": "Publications Mathématiques de l'IHÉS 39",
+        "citation_verified_via": "Crossref DOI 10.1007/BF02684688",
+        "role_in_proof": "Grothendieck-Katz p-curvature conjecture and independence of Lie-algebraic obstructions on algebraic varieties"
+      },
+      {
+        "title": "Brief an G. Faltings (27 June 1983)",
+        "authors": [
+          "Alexander Grothendieck"
+        ],
+        "year": 1983,
+        "publication_venue": "Geometric Galois Actions, Vol. 1, London Mathematical Society Lecture Note Series 242, Cambridge University Press (1997)",
+        "citation_verified_via": "Classical primary letter & LMS LNS 242 published edition",
+        "role_in_proof": "Formulation of the anabelian section conjecture for smooth proper hyperbolic curves and covering towers"
+      }
+    ],
+    "layer2_formalization_and_audits": [
+      {
+        "role": "proof_discovery_and_formalization",
+        "authors": [
+          "Anonymous (constantterm)"
+        ],
+        "repository_url": "https://github.com/constantterm/gln",
+        "pinned_commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+        "spdx_id": "Apache-2.0",
+        "notes": "Upstream 129,497-file Lean v4.34.1 / Mathlib d13f23b7 formalization from which the four zero-RH-overlap compact sub-cones (9 + 27 + 29 + 91 = 156 upstream files) were extracted verbatim without modification."
+      },
+      {
+        "role": "library_foundation",
+        "authors": [
+          "The Mathlib Community"
+        ],
+        "repository_url": "https://github.com/leanprover-community/mathlib4",
+        "pinned_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+        "spdx_id": "Apache-2.0",
+        "notes": "Provides canonical algebraic geometry, Lie algebra, differential/p-curvature, and group theory foundations shared with constantterm/gln@9924a353b78b."
+      }
+    ],
+    "layer3_extraction_and_verification_scope": {
+      "scope_summary": "Independent minimal-cone extraction and 6-checker multi-kernel certification (lean4 v4.34.1, leanchecker --from-export, leanchecker-paranoid, Rust nanoda_bin, verified con-leche, verified con-ron) of the 4 smallest zero-RH-overlap sub-cones of constantterm/gln@9924a353b78b (156 upstream files, 13 certified headline declarations, 0 files overlapping the 649-file RH cone).",
+      "extraction_method": "Exact transitive BFS import-cone extraction from V11_PER_HEADLINE_CONE_SIZES.json / gln_import_dag_cache.json with byte-identical SHA-256 verification and 0 B mutation to external/gln and cone_gln_riemann.",
+      "checker_families_count": 4,
+      "statement_audit_method": "Upstream declaration-signature inspection of all 13 target declarations combined with #print axioms enforcement (strictly subset of {propext, Classical.choice, Quot.sound}) and full NDJSON export replay across 6 independent checker executions per cone.",
+      "upstream_bytes_mutated": 0
+    }
+  },
+  "conflict_of_interest_disclosure": {
+    "has_conflict_of_interest": false,
+    "statement": "Independent self-funded research; no financial, employment, or commercial affiliation with the authors of constantterm/gln or any AI vendor.",
+    "funding_sources": [
+      "Self-funded independent research"
+    ],
+    "commercial_affiliations": [
+      "None"
+    ],
+    "ai_vendor_affiliations": [
+      "None"
+    ]
+  }
+}

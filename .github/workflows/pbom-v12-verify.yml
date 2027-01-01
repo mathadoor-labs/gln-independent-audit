@@ -1,4 +1,4 @@
-name: PBOM v1.2.0 & GL(n) Audit v1.1.0 Integrity CI
+name: PBOM v1.2.0 & GL(n) Audit v1.2.0 Integrity CI
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  verify-pbom-v12-and-audit-v11:
+  verify-pbom-v12-and-audit-v12:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -21,8 +21,8 @@ jobs:
       - name: Install jsonschema for Draft 2020-12 validation
         run: python3 -m pip install --quiet jsonschema
 
-      - name: Verify SHA256SUMS.txt
-        run: sha256sum -c SHA256SUMS.txt
+      - name: Verify SHA256SUMS
+        run: sha256sum -c SHA256SUMS
 
       - name: Verify zero third-party .lean redistribution and zero host-path leaks
         run: |
@@ -50,32 +50,43 @@ jobs:
           print("ZERO_THIRD_PARTY_LEAN_AND_ZERO_HOST_LEAKS_OK")
           PY
 
-      - name: Validate both PBOM v1.2.0 manifests against Draft 2020-12 schema and cert invariants
+      - name: Validate all PBOM v1.2.0 manifests against Draft 2020-12 schema and cert invariants
         run: |
           python3 - <<'PY'
           import json, pathlib, jsonschema
           schema = json.loads(pathlib.Path("schemas/pbom_schema_v1_2.json").read_text())
           validator = jsonschema.Draft202012Validator(schema)
-          for fname in ("pbom_cone_gln_riemann_v1_2.json", "PBOM_GLN_AUDIT_V1_1_v1_2.json"):
-              pbom = json.loads(pathlib.Path("manifests", fname).read_text())
+          pbom_paths = [
+              pathlib.Path("PBOM_GLN_AUDIT_V1_2_0.json"),
+              pathlib.Path("manifests/pbom_cone_gln_riemann_v1_2.json"),
+              pathlib.Path("manifests/PBOM_GLN_AUDIT_V1_1_v1_2.json"),
+              pathlib.Path("manifests/PBOM_B4_GLN_4CONES_v1_2.json"),
+              pathlib.Path("manifests/PBOM_B4_GLN_6CONES_EXT_v1_2.json"),
+          ]
+          for pp in pbom_paths:
+              pbom = json.loads(pp.read_text())
               errs = [e.message for e in validator.iter_errors(pbom)]
-              assert not errs, f"{fname} schema errors: {errs}"
+              assert not errs, f"{pp} schema errors: {errs}"
               assert pbom["pbom_spec_version"] == "1.2.0"
               ac = pbom["verification"]["static_anticheat"]
               assert ac["clean"] is True
               for k, v in ac.items():
                   if k != "clean":
-                      assert type(v) is int and v == 0, f"{fname} anti-cheat non-zero: {k}={v}"
+                      assert type(v) is int and v == 0, f"{pp} anti-cheat non-zero: {k}={v}"
               assert pbom["verification"]["semantic_non_vacuity"]["statement_audit_status"] == "CLEAN"
               assert pbom["upstream_mathematical_lineage"]["attribution_model"] == "three-layer-academic"
               assert pbom["upstream_mathematical_lineage"]["layer3_extraction_and_verification_scope"]["upstream_bytes_mutated"] == 0
-          cert = json.loads(pathlib.Path("manifests/GLN_RIEMANN_MULTI_CHECKER_CERT.json").read_text())
-          assert cert["multi_checker"]["all_passed"] is True
-          assert cert["multi_checker"]["nanoda_gap_closed"] is True
-          assert cert["multi_checker"]["standard_axioms_only"] is True
-          assert cert["cone"]["exact_mathlib_root_RiemannHypothesis_identity"] is True
-          print("DUAL_PBOM_V12_AND_MULTI_CHECKER_CERT_CI_PASS")
+          cert_rh = json.loads(pathlib.Path("manifests/GLN_RIEMANN_MULTI_CHECKER_CERT.json").read_text())
+          assert cert_rh["multi_checker"]["all_passed"] is True
+          assert cert_rh["multi_checker"]["nanoda_gap_closed"] is True
+          assert cert_rh["multi_checker"]["standard_axioms_only"] is True
+          assert cert_rh["cone"]["exact_mathlib_root_RiemannHypothesis_identity"] is True
+          cert_6 = json.loads(pathlib.Path("manifests/V12_GLN_6CONES_MULTI_CHECKER_CERT.json").read_text())
+          assert cert_6["combined_6cones_zero_rh"]["all_6_cones_6_of_6_pass"] is True
+          assert cert_6["grand_total_with_rh_649_cone"]["distinct_upstream_files"] == 1129
+          assert cert_6["grand_total_with_rh_649_cone"]["total_multi_checker_passes"] == "43/43"
+          print("ALL_5_PBOM_V12_AND_SEVEN_CONE_CERT_CI_PASS")
           PY
 
-      - name: Run deterministic v1.1.0 paper-number verifier
-        run: python3 scripts/verify_v1_1_paper_numbers.py --require-cert
+      - name: Run deterministic v1.2.0 paper-number verifier
+        run: python3 scripts/verify_v1_2_paper_numbers.py --require-cert

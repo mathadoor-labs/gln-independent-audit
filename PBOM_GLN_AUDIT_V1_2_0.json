@@ -1,0 +1,388 @@
+{
+  "pbom_spec_version": "1.2.0",
+  "generated_utc": "2027-01-01T06:15:15Z",
+  "in_toto_predicate_type": "https://mathadoor-labs.github.io/schemas/pbom/v1.2",
+  "artifact": {
+    "name": "gln_independent_audit_v1_2_0",
+    "version": "1.2.0",
+    "description": "Formal proof package PBOM generated deterministically from lean_certs.",
+    "doi": "10.5281/zenodo.25795464",
+    "repository_url": "https://github.com/mathadoor-labs/gln-independent-audit",
+    "swhid": null,
+    "privacy_redacted": false,
+    "root_modules": [
+      "ToGLAndEpsilonWitnessCert",
+      "glmeas_section_scoping_probe"
+    ],
+    "certified_declarations": [
+      "GLNAuditV11.exists_toGL_tilde",
+      "GLNAuditV11.toGL_tilde_spec",
+      "GLNAuditV11.exists_toGL_blk",
+      "GLNAuditV11.toGL_blk_spec",
+      "GLNAuditV11.exists_toGL_partialLongWeyl",
+      "GLNAuditV11.toGL_partialLongWeyl_spec",
+      "GLNAuditV11.exists_Jn_witness",
+      "GLNAuditV11.exists_centralCharacterNegOne_of_irred",
+      "GLNAuditV11.exists_hecke_loc_witness",
+      "GLNAuditV11.exists_complete_chart_of_equipartition",
+      "GLNAuditV11.isInducing_units_val_GL",
+      "GLNAuditV11.borel_GL_eq_units_instMeasurableSpace",
+      "GLNAuditV11.glMeas_borelSpace",
+      "GLNAuditV11.cover_compl_red_eq_transport"
+    ],
+    "source_file_count": 2,
+    "nonempty_loc": 759,
+    "max_dag_depth": 0,
+    "tree_sha256": "c99534efffbcaaed9e904998d593bd57fda43864898d2f80eaac7dd8283c104c",
+    "canonicalization": {
+      "digest_algorithm": "SHA-256",
+      "path_separator": "/",
+      "path_unicode_normalization": "NFC",
+      "sort_order": "utf8_bytes_asc",
+      "line_endings": "LF",
+      "hex_case": "lowercase",
+      "symlinks_excluded": true,
+      "record_format": "path_utf8 || 0x00 || file_sha256_hex || 0x0A"
+    }
+  },
+  "toolchain": {
+    "prover": "lean4",
+    "version": "leanprover/lean4:v4.34.1",
+    "compiler_flags": [
+      "autoImplicit=false"
+    ],
+    "os_arch": "linux-x86_64"
+  },
+  "licensing": {
+    "layers": [
+      {
+        "scope": "Upstream Lean proof files (src/**/*.lean)",
+        "spdx_id": "Apache-2.0",
+        "copyright_holders": [
+          "Kasım Emre Aksoy (original Layer-3 Lean verification certificates; 0 third-party .lean files)"
+        ],
+        "notice_file": null,
+        "notes": "Upstream license terms and NOTICE preserved verbatim."
+      },
+      {
+        "scope": "PBOM manifest & verification wrappers (AuditCheck.lean, verify_all.sh, pbom.json)",
+        "spdx_id": "Apache-2.0",
+        "copyright_holders": [
+          "Kasım Emre Aksoy"
+        ],
+        "notice_file": null,
+        "notes": "Original extraction and verification tooling."
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "name": "mathlib",
+      "source_url": "https://github.com/leanprover-community/mathlib4",
+      "pinned_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "spdx_id": "Apache-2.0",
+      "inherited": false
+    },
+    {
+      "name": "plausible",
+      "source_url": "https://github.com/leanprover-community/plausible",
+      "pinned_rev": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "LeanSearchClient",
+      "source_url": "https://github.com/leanprover-community/LeanSearchClient",
+      "pinned_rev": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "importGraph",
+      "source_url": "https://github.com/leanprover-community/import-graph",
+      "pinned_rev": "e928b72544873815af278d38681b31c0293588e3",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "proofwidgets",
+      "source_url": "https://github.com/leanprover-community/ProofWidgets4",
+      "pinned_rev": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "aesop",
+      "source_url": "https://github.com/leanprover-community/aesop",
+      "pinned_rev": "355695d523e41d0554926416cba2a2b3544fbbc9",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "Qq",
+      "source_url": "https://github.com/leanprover-community/quote4",
+      "pinned_rev": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "batteries",
+      "source_url": "https://github.com/leanprover-community/batteries",
+      "pinned_rev": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+      "spdx_id": "Apache-2.0",
+      "inherited": true
+    },
+    {
+      "name": "Cli",
+      "source_url": "https://github.com/leanprover/lean4-cli",
+      "pinned_rev": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+      "spdx_id": "MIT",
+      "inherited": true
+    }
+  ],
+  "verification": {
+    "kernel_checkers": [
+      {
+        "checker_name": "lean4-kernel",
+        "checker_family": "lean4-cpp",
+        "checker_version": "leanprover/lean4:v4.34.1",
+        "checker_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+        "status": "PASS",
+        "axioms_observed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "standard_axioms_only": true,
+        "elapsed_seconds": null
+      }
+    ],
+    "static_anticheat": {
+      "sorry": 0,
+      "admit": 0,
+      "custom_axiom": 0,
+      "native_decide": 0,
+      "unsafe": 0,
+      "implemented_by": 0,
+      "extern": 0,
+      "debug_skip_kernel_tc": 0,
+      "csimp": 0,
+      "partial_def": 0,
+      "unsafe_cast": 0,
+      "add_decl_without_checking": 0,
+      "clean": true
+    },
+    "semantic_non_vacuity": {
+      "vacuous_prop_true": 0,
+      "vacuous_prop_false": 0,
+      "statement_audit_status": "CLEAN",
+      "scope_note": "Syntactic screening only; semantic faithfulness requires human or bridge-theorem statement review."
+    }
+  },
+  "contributors": {
+    "human_contributors": [
+      {
+        "name": "Kasım Emre Aksoy",
+        "orcid": "0009-0009-9200-5274",
+        "affiliation": "Independent Researcher, Istanbul, Türkiye",
+        "credit_roles": [
+          "Data curation",
+          "Software",
+          "Validation",
+          "Writing - original draft"
+        ]
+      }
+    ],
+    "automated_tools": [
+      {
+        "tool_name": "pbom_gen_v1_2.py",
+        "version_or_model": "1.2.0",
+        "role": "Deterministic cross-OS DAG hashing, SPDX layer inspection, static anti-cheat/vacuity screening, and optional three-layer lineage validation",
+        "deterministic": true
+      }
+    ]
+  },
+  "upstream_mathematical_lineage": {
+    "attribution_model": "three-layer-academic",
+    "no_priority_claim_statement": "This PBOM v1.2.0 manifest documents a scoped, read-only independent audit (v1.2.0), complete 29-headline statement-faithfulness closure, three-way cross-audit reconciliation, live Lean v4.34.1 kernel forensics (14/14 zero-sorry witness/transport theorems), independent read-only audit of frame_independence/, and multi-checker certification of seven minimal cones totaling 1,129 distinct upstream files (43/43 checker passes) from constantterm/gln@9924a353b78b. Zero mathematical priority or formalization authorship is claimed over Layer 1 classical mathematics or Layer 2 upstream Lean 4 formalizations and community proofs.",
+    "citation_provenance_warning": "All Layer 1 bibliographic records below were verified against primary publisher/registry metadata (Crossref, arXiv, Zenodo, and GitHub commit hashes). Inline comments in upstream Lean files are not treated as authoritative bibliographic sources.",
+    "layer1_original_mathematics": [
+      {
+        "title": "Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse",
+        "authors": [
+          "Bernhard Riemann"
+        ],
+        "year": 1859,
+        "publication_venue": "Monatsberichte der Königlichen Preußischen Akademie der Wissenschaften zu Berlin",
+        "citation_verified_via": "Classical historical primary record (Nov 1859)",
+        "role_in_proof": "Formulation of the Riemann hypothesis (_root_.RiemannHypothesis) for the Riemann zeta function"
+      },
+      {
+        "title": "Problems in the theory of automorphic forms",
+        "authors": [
+          "Robert P. Langlands"
+        ],
+        "year": 1970,
+        "doi": "10.1007/BFb0079065",
+        "publication_venue": "Lecture Notes in Mathematics 170, Springer",
+        "citation_verified_via": "Crossref DOI 10.1007/BFb0079065",
+        "role_in_proof": "Langlands reciprocity and functoriality program for GL_n"
+      },
+      {
+        "title": "On the estimation of Fourier coefficients of modular forms",
+        "authors": [
+          "Atle Selberg"
+        ],
+        "year": 1965,
+        "doi": "10.1090/pspum/008/0182610",
+        "publication_venue": "Proceedings of Symposia in Pure Mathematics, Vol. VIII, AMS",
+        "citation_verified_via": "Crossref DOI 10.1090/pspum/008/0182610",
+        "role_in_proof": "Selberg eigenvalue 1/4 conjecture for congruence subgroups"
+      },
+      {
+        "title": "Nilpotent connections and the monodromy theorem: Applications of a result of Turrittin",
+        "authors": [
+          "Nicholas M. Katz"
+        ],
+        "year": 1970,
+        "doi": "10.1007/BF02684688",
+        "publication_venue": "Publications Mathématiques de l'IHÉS 39",
+        "citation_verified_via": "Crossref DOI 10.1007/BF02684688",
+        "role_in_proof": "Grothendieck-Katz p-curvature conjecture"
+      },
+      {
+        "title": "Brief an G. Faltings",
+        "authors": [
+          "Alexandre Grothendieck"
+        ],
+        "year": 1997,
+        "doi": "10.1017/CBO9780511758874.004",
+        "publication_venue": "Geometric Galois Actions, Vol. 1, LMS Lecture Note Series 242, Cambridge University Press",
+        "citation_verified_via": "Crossref DOI 10.1017/CBO9780511758874.004",
+        "role_in_proof": "Grothendieck anabelian section conjecture, hyperbolic curves, and pro-p covering towers"
+      },
+      {
+        "title": "Geometric Galois representations",
+        "authors": [
+          "Jean-Marc Fontaine",
+          "Barry Mazur"
+        ],
+        "year": 1995,
+        "publication_venue": "Elliptic Curves, Modular Forms, & Fermat's Last Theorem (Hong Kong, 1993), International Press",
+        "citation_verified_via": "Primary conference volume record (1995)",
+        "role_in_proof": "Fontaine-Mazur conjecture on geometric l-adic Galois representations"
+      },
+      {
+        "title": "Classical Descriptive Set Theory",
+        "authors": [
+          "Alexander S. Kechris"
+        ],
+        "year": 1995,
+        "doi": "10.1007/978-1-4612-4190-4",
+        "publication_venue": "Graduate Texts in Mathematics 156, Springer",
+        "citation_verified_via": "Crossref DOI 10.1007/978-1-4612-4190-4",
+        "role_in_proof": "Lusin-Souslin theorem (Theorem 15.1) establishing Borel agreement for continuous injections between Polish spaces GL_n(Ad F) and M_n(Ad F)"
+      },
+      {
+        "title": "Une preuve simple des conjectures de Langlands pour GL(n) sur un corps p-adique",
+        "authors": [
+          "Guy Henniart"
+        ],
+        "year": 2000,
+        "doi": "10.1007/s002220050012",
+        "publication_venue": "Inventiones mathematicae 139",
+        "citation_verified_via": "Crossref DOI 10.1007/s002220050012",
+        "role_in_proof": "Local Langlands correspondence and uniqueness characterization (LocalCorrespondence.LLC)"
+      }
+    ],
+    "layer2_formalization_and_audits": [
+      {
+        "role": "proof_discovery_and_formalization",
+        "authors": [
+          "Anonymous (constantterm)"
+        ],
+        "repository_url": "https://github.com/constantterm/gln",
+        "pinned_commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+        "spdx_id": "Apache-2.0",
+        "notes": "Upstream 129,497-file Lean v4.34.1 / Mathlib d13f23b7 formalization targeting 29 Results.* headline declarations; zero upstream .lean files redistributed (0 B mutated)."
+      },
+      {
+        "role": "independent_audit",
+        "authors": [
+          "Andrew V. Sutherland",
+          "Levent Alpöge et al."
+        ],
+        "automated_assistants": [
+          "Claude"
+        ],
+        "repository_url": "https://github.com/AndrewVSutherland/alpoge-anon-claude",
+        "pinned_commit": "d4095ece07abc1a29b3b774a14932f72dc158b13",
+        "spdx_id": "Apache-2.0",
+        "notes": "Forensic cross-lineage baseline (9/9 lake-manifest pins, 4 exact git blobs); concurrent MIT cluster verification at https://math.mit.edu/~drew/gln/."
+      },
+      {
+        "role": "formal_rewrite",
+        "authors": [
+          "Luke Sernau"
+        ],
+        "automated_assistants": [
+          "Claude"
+        ],
+        "repository_url": "https://github.com/lsernau/abc-lean",
+        "pinned_commit": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+        "spdx_id": "Apache-2.0",
+        "notes": "Apples-to-apples baseline for Theorems.Riemann (542 files, 101,270 LOC) compared against constantterm/gln's 649-file (74,580 LOC) GaussianFoundations.Main.riemann cone."
+      },
+      {
+        "role": "independent_audit",
+        "authors": [
+          "LostInIntrospection"
+        ],
+        "repository_url": "https://github.com/LostInIntrospection/lean4export-dag",
+        "pinned_commit": "826eaa7574e472522fc43fe85a6c72e1d68a3898",
+        "spdx_id": "NOASSERTION",
+        "notes": "Concurrent Issue #179 Stage 2 DuckDB kernel-export analysis (246,247,412 edges), initial 15/29 verbatim headline + 6 deep-leaf audits, and clean-room gln-2e2c0bfdd88e-stmt-v5 graph (13,861 decls, 434,232 edges, 3,858/3,858 roots incorporating @CYBELYSIA's 19 extra challenge seeds)."
+      },
+      {
+        "role": "independent_audit",
+        "authors": [
+          "Anuja Khatri (The Consilience, theconsilience.io)"
+        ],
+        "repository_url": "https://github.com/Anuja-Khatri/consilience-gln-statement-map",
+        "pinned_commit": "d7a33b66ca750fbb4177092bde112ab16c490652",
+        "spdx_id": "NOASSERTION",
+        "notes": "Concurrent Issue #235 statement map, 52-row epsilon_values.csv, Lusin-Souslin adelic Borel closure, Results.words guard narrowing, 4 solution-file witness anchors, and Lean v4.34.1 frame_independence/ proof (isPositive_iff_all_frames, lang_iff_all_frames after @itzikgolo, AbelianMotives.shtukas_all_frames); independently audited read-only with zero file redistribution."
+      },
+      {
+        "role": "library_foundation",
+        "authors": [
+          "The Mathlib Community"
+        ],
+        "repository_url": "https://github.com/leanprover-community/mathlib4",
+        "pinned_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+        "spdx_id": "Apache-2.0",
+        "notes": "Provides canonical _root_.RiemannHypothesis, DirichletCharacter, UpperHalfPlane, Laplacian, NumberField, Scheme, PowerSeries, BorelSpace, and Lattice/BoundedOrder/OrderIso primitives."
+      }
+    ],
+    "layer3_extraction_and_verification_scope": {
+      "scope_summary": "v1.2.0 unified independent audit manifest sealing our two original Layer-3 Apache-2.0 Lean v4.34.1 certificates (ToGLAndEpsilonWitnessCert.lean, glmeas_section_scoping_probe.lean; 14/14 zero-sorry theorems, verified by lean4-cpp v4.34.1) and cross-referencing all three multi-checker minimal-cone PBOM v1.2.0 seals totaling 1,129 distinct upstream files and 43/43 checker passes (pbom_cone_gln_riemann_v1_2.json 649 files 7/7 PASS, PBOM_B4_GLN_4CONES_v1_2.json 156 files 24/24 PASS, PBOM_B4_GLN_6CONES_EXT_v1_2.json 408 files 12/12 PASS; 480 deduplicated zero-RH files after 84-file overlap deduction), plus our independent read-only Lean v4.34.1 replay of FrameAudit.lean (133 upstream modules) and static/log audit of FrameAuditHeadline.lean (FRAME_INDEPENDENCE_AUDIT.json).",
+      "extraction_method": "Read-only AST/LIFO parsing, full-file Lean v4.34.1 kernel elaboration probe, original Layer-3 Apache-2.0 Lean witness/transport proofs, isolated read-only Lean v4.34.1 replay of FrameAudit.lean, and exact transitive BFS cone extraction across 7 minimal cones (0 third-party .lean files redistributed, 0 B mutated).",
+      "checker_families_count": 1,
+      "statement_audit_method": "Upgraded LIFO/Unicode/_root_. + 1-2 hop polarity scanner (5,231/5,231 decls, 521/521 comparator non-proof recall), 29/29 verbatim clause inspection, live Lean v4.34.1 elaborator + 14/14 formal witness/Borel/transport proofs, and independent read-only audit of all 4 Tier C solution witness lemmas and frame_independence/.",
+      "upstream_bytes_mutated": 0
+    }
+  },
+  "conflict_of_interest_disclosure": {
+    "has_conflict_of_interest": false,
+    "statement": "Independent self-funded research; no financial, employment, or commercial affiliation with the authors of constantterm/gln, alpoge-anon-claude, abc-lean, or any AI vendor.",
+    "funding_sources": [
+      "Self-funded independent research"
+    ],
+    "commercial_affiliations": [
+      "None"
+    ],
+    "ai_vendor_affiliations": [
+      "None"
+    ]
+  }
+}

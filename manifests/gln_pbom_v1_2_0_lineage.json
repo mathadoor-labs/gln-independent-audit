@@ -1,0 +1,185 @@
+{
+  "upstream_mathematical_lineage": {
+    "attribution_model": "three-layer-academic",
+    "no_priority_claim_statement": "This PBOM v1.2.0 manifest documents a scoped, read-only independent audit (v1.2.0), complete 29-headline statement-faithfulness closure, three-way cross-audit reconciliation, live Lean v4.34.1 kernel forensics (14/14 zero-sorry witness/transport theorems), independent read-only audit of frame_independence/, and multi-checker certification of seven minimal cones totaling 1,129 distinct upstream files (43/43 checker passes) from constantterm/gln@9924a353b78b. Zero mathematical priority or formalization authorship is claimed over Layer 1 classical mathematics or Layer 2 upstream Lean 4 formalizations and community proofs.",
+    "citation_provenance_warning": "All Layer 1 bibliographic records below were verified against primary publisher/registry metadata (Crossref, arXiv, Zenodo, and GitHub commit hashes). Inline comments in upstream Lean files are not treated as authoritative bibliographic sources.",
+    "layer1_original_mathematics": [
+      {
+        "title": "Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse",
+        "authors": [
+          "Bernhard Riemann"
+        ],
+        "year": 1859,
+        "publication_venue": "Monatsberichte der Königlichen Preußischen Akademie der Wissenschaften zu Berlin",
+        "citation_verified_via": "Classical historical primary record (Nov 1859)",
+        "role_in_proof": "Formulation of the Riemann hypothesis (_root_.RiemannHypothesis) for the Riemann zeta function"
+      },
+      {
+        "title": "Problems in the theory of automorphic forms",
+        "authors": [
+          "Robert P. Langlands"
+        ],
+        "year": 1970,
+        "doi": "10.1007/BFb0079065",
+        "publication_venue": "Lecture Notes in Mathematics 170, Springer",
+        "citation_verified_via": "Crossref DOI 10.1007/BFb0079065",
+        "role_in_proof": "Langlands reciprocity and functoriality program for GL_n"
+      },
+      {
+        "title": "On the estimation of Fourier coefficients of modular forms",
+        "authors": [
+          "Atle Selberg"
+        ],
+        "year": 1965,
+        "doi": "10.1090/pspum/008/0182610",
+        "publication_venue": "Proceedings of Symposia in Pure Mathematics, Vol. VIII, AMS",
+        "citation_verified_via": "Crossref DOI 10.1090/pspum/008/0182610",
+        "role_in_proof": "Selberg eigenvalue 1/4 conjecture for congruence subgroups"
+      },
+      {
+        "title": "Nilpotent connections and the monodromy theorem: Applications of a result of Turrittin",
+        "authors": [
+          "Nicholas M. Katz"
+        ],
+        "year": 1970,
+        "doi": "10.1007/BF02684688",
+        "publication_venue": "Publications Mathématiques de l'IHÉS 39",
+        "citation_verified_via": "Crossref DOI 10.1007/BF02684688",
+        "role_in_proof": "Grothendieck-Katz p-curvature conjecture"
+      },
+      {
+        "title": "Brief an G. Faltings",
+        "authors": [
+          "Alexandre Grothendieck"
+        ],
+        "year": 1997,
+        "doi": "10.1017/CBO9780511758874.004",
+        "publication_venue": "Geometric Galois Actions, Vol. 1, LMS Lecture Note Series 242, Cambridge University Press",
+        "citation_verified_via": "Crossref DOI 10.1017/CBO9780511758874.004",
+        "role_in_proof": "Grothendieck anabelian section conjecture, hyperbolic curves, and pro-p covering towers"
+      },
+      {
+        "title": "Geometric Galois representations",
+        "authors": [
+          "Jean-Marc Fontaine",
+          "Barry Mazur"
+        ],
+        "year": 1995,
+        "publication_venue": "Elliptic Curves, Modular Forms, & Fermat's Last Theorem (Hong Kong, 1993), International Press",
+        "citation_verified_via": "Primary conference volume record (1995)",
+        "role_in_proof": "Fontaine-Mazur conjecture on geometric l-adic Galois representations"
+      },
+      {
+        "title": "Classical Descriptive Set Theory",
+        "authors": [
+          "Alexander S. Kechris"
+        ],
+        "year": 1995,
+        "doi": "10.1007/978-1-4612-4190-4",
+        "publication_venue": "Graduate Texts in Mathematics 156, Springer",
+        "citation_verified_via": "Crossref DOI 10.1007/978-1-4612-4190-4",
+        "role_in_proof": "Lusin-Souslin theorem (Theorem 15.1) establishing Borel agreement for continuous injections between Polish spaces GL_n(Ad F) and M_n(Ad F)"
+      },
+      {
+        "title": "Une preuve simple des conjectures de Langlands pour GL(n) sur un corps p-adique",
+        "authors": [
+          "Guy Henniart"
+        ],
+        "year": 2000,
+        "doi": "10.1007/s002220050012",
+        "publication_venue": "Inventiones mathematicae 139",
+        "citation_verified_via": "Crossref DOI 10.1007/s002220050012",
+        "role_in_proof": "Local Langlands correspondence and uniqueness characterization (LocalCorrespondence.LLC)"
+      }
+    ],
+    "layer2_formalization_and_audits": [
+      {
+        "role": "proof_discovery_and_formalization",
+        "authors": [
+          "Anonymous (constantterm)"
+        ],
+        "repository_url": "https://github.com/constantterm/gln",
+        "pinned_commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+        "spdx_id": "Apache-2.0",
+        "notes": "Upstream 129,497-file Lean v4.34.1 / Mathlib d13f23b7 formalization targeting 29 Results.* headline declarations; zero upstream .lean files redistributed (0 B mutated)."
+      },
+      {
+        "role": "independent_audit",
+        "authors": [
+          "Andrew V. Sutherland",
+          "Levent Alpöge et al."
+        ],
+        "automated_assistants": [
+          "Claude"
+        ],
+        "repository_url": "https://github.com/AndrewVSutherland/alpoge-anon-claude",
+        "pinned_commit": "d4095ece07abc1a29b3b774a14932f72dc158b13",
+        "spdx_id": "Apache-2.0",
+        "notes": "Forensic cross-lineage baseline (9/9 lake-manifest pins, 4 exact git blobs); concurrent MIT cluster verification at https://math.mit.edu/~drew/gln/."
+      },
+      {
+        "role": "formal_rewrite",
+        "authors": [
+          "Luke Sernau"
+        ],
+        "automated_assistants": [
+          "Claude"
+        ],
+        "repository_url": "https://github.com/lsernau/abc-lean",
+        "pinned_commit": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+        "spdx_id": "Apache-2.0",
+        "notes": "Apples-to-apples baseline for Theorems.Riemann (542 files, 101,270 LOC) compared against constantterm/gln's 649-file (74,580 LOC) GaussianFoundations.Main.riemann cone."
+      },
+      {
+        "role": "independent_audit",
+        "authors": [
+          "LostInIntrospection"
+        ],
+        "repository_url": "https://github.com/LostInIntrospection/lean4export-dag",
+        "pinned_commit": "826eaa7574e472522fc43fe85a6c72e1d68a3898",
+        "spdx_id": "NOASSERTION",
+        "notes": "Concurrent Issue #179 Stage 2 DuckDB kernel-export analysis (246,247,412 edges), initial 15/29 verbatim headline + 6 deep-leaf audits, and clean-room gln-2e2c0bfdd88e-stmt-v5 graph (13,861 decls, 434,232 edges, 3,858/3,858 roots incorporating @CYBELYSIA's 19 extra challenge seeds)."
+      },
+      {
+        "role": "independent_audit",
+        "authors": [
+          "Anuja Khatri (The Consilience, theconsilience.io)"
+        ],
+        "repository_url": "https://github.com/Anuja-Khatri/consilience-gln-statement-map",
+        "pinned_commit": "d7a33b66ca750fbb4177092bde112ab16c490652",
+        "spdx_id": "NOASSERTION",
+        "notes": "Concurrent Issue #235 statement map, 52-row epsilon_values.csv, Lusin-Souslin adelic Borel closure, Results.words guard narrowing, 4 solution-file witness anchors, and Lean v4.34.1 frame_independence/ proof (isPositive_iff_all_frames, lang_iff_all_frames after @itzikgolo, AbelianMotives.shtukas_all_frames); independently audited read-only with zero file redistribution."
+      },
+      {
+        "role": "library_foundation",
+        "authors": [
+          "The Mathlib Community"
+        ],
+        "repository_url": "https://github.com/leanprover-community/mathlib4",
+        "pinned_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+        "spdx_id": "Apache-2.0",
+        "notes": "Provides canonical _root_.RiemannHypothesis, DirichletCharacter, UpperHalfPlane, Laplacian, NumberField, Scheme, PowerSeries, BorelSpace, and Lattice/BoundedOrder/OrderIso primitives."
+      }
+    ],
+    "layer3_extraction_and_verification_scope": {
+      "scope_summary": "v1.2.0 unified independent audit manifest sealing our two original Layer-3 Apache-2.0 Lean v4.34.1 certificates (ToGLAndEpsilonWitnessCert.lean, glmeas_section_scoping_probe.lean; 14/14 zero-sorry theorems, verified by lean4-cpp v4.34.1) and cross-referencing all three multi-checker minimal-cone PBOM v1.2.0 seals totaling 1,129 distinct upstream files and 43/43 checker passes (pbom_cone_gln_riemann_v1_2.json 649 files 7/7 PASS, PBOM_B4_GLN_4CONES_v1_2.json 156 files 24/24 PASS, PBOM_B4_GLN_6CONES_EXT_v1_2.json 408 files 12/12 PASS; 480 deduplicated zero-RH files after 84-file overlap deduction), plus our independent read-only Lean v4.34.1 replay of FrameAudit.lean (133 upstream modules) and static/log audit of FrameAuditHeadline.lean (FRAME_INDEPENDENCE_AUDIT.json).",
+      "extraction_method": "Read-only AST/LIFO parsing, full-file Lean v4.34.1 kernel elaboration probe, original Layer-3 Apache-2.0 Lean witness/transport proofs, isolated read-only Lean v4.34.1 replay of FrameAudit.lean, and exact transitive BFS cone extraction across 7 minimal cones (0 third-party .lean files redistributed, 0 B mutated).",
+      "checker_families_count": 1,
+      "statement_audit_method": "Upgraded LIFO/Unicode/_root_. + 1-2 hop polarity scanner (5,231/5,231 decls, 521/521 comparator non-proof recall), 29/29 verbatim clause inspection, live Lean v4.34.1 elaborator + 14/14 formal witness/Borel/transport proofs, and independent read-only audit of all 4 Tier C solution witness lemmas and frame_independence/.",
+      "upstream_bytes_mutated": 0
+    }
+  },
+  "conflict_of_interest_disclosure": {
+    "has_conflict_of_interest": false,
+    "statement": "Independent self-funded research; no financial, employment, or commercial affiliation with the authors of constantterm/gln, alpoge-anon-claude, abc-lean, or any AI vendor.",
+    "funding_sources": [
+      "Self-funded independent research"
+    ],
+    "commercial_affiliations": [
+      "None"
+    ],
+    "ai_vendor_affiliations": [
+      "None"
+    ]
+  }
+}

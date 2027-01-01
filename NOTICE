@@ -1,17 +1,20 @@
-constantterm/gln Independent Audit & PBOM v1.2.0 Verification Kit (v1.1.0)
-Copyright 2026 Kasım Emre Aksoy (ORCID: 0009-0009-9200-5274)
+constantterm/gln Independent Audit & PBOM v1.2.0 Verification Kit (v1.2.0)
+Copyright 2026-2027 Kasım Emre Aksoy (ORCID: 0009-0009-9200-5274)
 
 Original audit scripts, JSON manifests, verification certificates, CI workflows,
 and the two standalone Layer-3 Lean verification files under lean_certs/
 (ToGLAndEpsilonWitnessCert.lean and glmeas_section_scoping_probe.lean) are
 licensed under the Apache License, Version 2.0 (SPDX: Apache-2.0).
-The companion expository manuscript is licensed under Creative Commons Attribution 4.0
-International (SPDX: CC-BY-4.0).
+The companion expository monograph is licensed under Creative Commons Attribution
+4.0 International (SPDX: CC-BY-4.0).
 
 This repository distributes ZERO third-party upstream .lean source files.
-All upstream Lean 4 formalizations referenced by commit hash and SHA-256 checksum remain
-the property of their respective authors under their original Apache-2.0 licenses:
+All upstream Lean 4 formalizations and concurrent community Lean proofs
+referenced by commit hash and SHA-256 checksum remain the property of their
+respective authors under their original licenses:
   - constantterm/gln @ 9924a353b78b2920c20fdf585ae0e302d6206451 (Apache-2.0)
   - AndrewVSutherland/alpoge-anon-claude @ d4095ece07abc1a29b3b774a14932f72dc158b13 (Apache-2.0)
   - lsernau/abc-lean @ 6b1a33c1a32933e35fb9584b09ac00f74f4eea16 (Apache-2.0)
   - leanprover-community/mathlib4 @ d13f23b723b8a846827a245b89c10fc7d3f11612 (Apache-2.0)
+  - Anuja-Khatri/consilience-gln-statement-map @ d7a33b66ca750fbb4177092bde112ab16c490652 (NOASSERTION; independently audited read-only, zero files redistributed)
+  - LostInIntrospection/lean4export-dag @ 826eaa7574e472522fc43fe85a6c72e1d68a3898 (NOASSERTION; reconciled read-only)
